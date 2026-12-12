@@ -1,0 +1,49 @@
+# Arcade - Reward Studio custom actions in plain Skript (no addons needed).
+#
+# How it works: in the Reward Studio (/minigame rewards) add a reward of the type
+# "Custom action / script hook" and give it an action id, for example vip_crate.
+# When a player earns it, the arcade runs this console command:
+#
+#   arcadehook <action> <player> <uuid> <game> <match> <place> <test|live> [key=value ...]
+#
+# This file defines that command. Put it in plugins/Skript/scripts/ and run /sk reload arcade-rewards.
+# The arcade only reports the reward as delivered when this command exists and finishes.
+# "test" means it was sent from the Test button: show something, but grant nothing real.
+
+command /arcadehook <text> <text> <text> <text> <text> <integer> <text> [<text>]:
+    executable by: console
+    trigger:
+        set {_action} to arg-1
+        set {_player} to arg-2
+        set {_game} to arg-4
+        set {_place} to arg-6
+        set {_mode} to arg-7
+        set {_params} to arg-8
+
+        # 1. a custom reward: a crate key from another plugin (change the command to your crate plugin)
+        if {_action} is "vip_crate":
+            if {_mode} is "test":
+                send "&e[Test] %{_player}% would get a VIP crate key." to console
+                stop
+            execute console command "crate key give %{_player}% vip 1"
+
+        # 2. a server announcement
+        if {_action} is "announce_win":
+            broadcast "&6&l%{_player}% &ewon &6%{_game}%&e!"
+
+        # 3. your own statistic, kept by Skript
+        if {_action} is "count_win":
+            if {_mode} is "live":
+                add 1 to {arcade::wins::%{_player}%}
+            send "&a%{_player}% now has %{arcade::wins::%{_player}%} ? 0% arcade wins." to console
+
+        # 4. a parameter from the Reward Studio, for example tier=gold
+        if {_action} is "tier_reward":
+            if {_params} contains "tier=gold":
+                execute console command "give %{_player}% gold_ingot 5"
+            else:
+                execute console command "give %{_player}% iron_ingot 5"
+
+        # 5. hand the win to another plugin by its own command
+        if {_action} is "rankup_point":
+            execute console command "points give %{_player}% 1"

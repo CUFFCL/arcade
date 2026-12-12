@@ -1,0 +1,207 @@
+# Earlier bundled default values, per file and key (generated from the project history).
+# When a server's file still holds one of these exact values the line was never customised, so the
+# current default is used instead. Customised lines are always kept.
+"messages.yml":
+  "command.help-admin":
+  - - "<gold>Staff:</gold> <white>/minigame start <game> [arena]</white>, <white>stop [id]</white>, <white>schedule <game></white>, <white>next <seconds></white>, <white>overtime [id]</white>, <white>kick <player></white>"
+    - "<white>/minigame setup</white> <gray>(create/edit/validate/test/clone/enable/disable/delete)</gray>, <white>arena list</white>, <white>debug</white>, <white>reload</white>, <white>version</white>"
+    - "<white>/minigame qa</white> <gray>- visual QA previews (staging only)</gray>"
+  - - "<gold>Staff:</gold> <white>/minigame start <game> [arena]</white>, <white>stop [id]</white>, <white>schedule <game></white>, <white>next <seconds></white>, <white>overtime [id]</white>, <white>kick <player></white>"
+    - "<white>/minigame setup</white> <gray>(create/edit/validate/test/clone/enable/disable/delete)</gray>, <white>arena list</white>, <white>debug</white>, <white>reload</white>"
+    - "<white>/minigame qa</white> <gray>- visual QA previews (staging only)</gray>"
+  - - "<gold>Staff:</gold> <white>/minigame start <game> [arena]</white>, <white>stop [id]</white>, <white>schedule <game></white>, <white>next <seconds></white>, <white>overtime [id]</white>, <white>kick <player></white>"
+    - "<white>/minigame setup</white> <gray>(create/edit/validate/test/clone/enable/disable/delete)</gray>, <white>arena list</white>, <white>debug</white>, <white>reload</white>"
+  - - "<gold>Staff:</gold> <white>/minigame start <game> [arena]</white>, <white>stop [id]</white>, <white>schedule <game></white>, <white>next <seconds></white>, <white>kick <player></white>"
+    - "<white>/minigame setup</white> <gray>(create/edit/validate/test/clone/enable/disable/delete)</gray>, <white>arena list</white>, <white>debug</white>, <white>reload</white>"
+  "arena.list-line":
+  - "<white><arena></white> <dark_gray>•</dark_gray> <gray><game> in <world></gray> <status><gray><busy></gray>"
+  "setup-menu.arena-lore":
+  - - "<gray>Game <white><game></white></gray>"
+    - "<gray>World <white><world></white></gray>"
+    - "<gray>Enabled <white><enabled></white></gray>"
+    - "<gray>Valid <white><valid></white></gray>"
+    - ""
+    - "<yellow>Click to <action></yellow>"
+  "command.help":
+  - - "<gold><bold><brand></bold></gold>"
+    - "<white>/minigames</white> <gray>- open the arcade menu</gray>"
+    - "<white>/join [game]</white> <gray>- join the current event</gray>"
+    - "<white>/minigame leave</white> <gray>- leave the queue or match</gray>"
+    - "<white>/minigame stats</white> <gray>- your statistics</gray>"
+    - "<white>/minigame cinematics <on|first|off></white> <gray>- intro preference</gray>"
+    - "<white>/minigame effects <low|normal|high></white> <gray>- visual intensity</gray>"
+    - "<white>/minigame sounds|invites <on|off></white> <gray>- toggles</gray>"
+  "qa.sound-unknown":
+  - "<red>Unknown sound '<soundkey>'. Use an id like voice.simon_says or a key like arcade:simon.jump.</red>"
+  "games.hot_potato.instruction":
+  - "<white>Hit someone to pass the potato</white>"
+  - "<white>Hit another player to pass the potato</white>"
+  "games.pulse_tiles.instruction":
+  - "<white>Stand on the called colour</white>"
+  "games.hexfall.instruction":
+  - "<white>Keep moving • tiles fall behind you</white>"
+  - "<white>Keep moving and don't fall</white>"
+  "games.beacon_blitz.instruction":
+  - "<white>Stand in the active beacon to score</white>"
+  - "<white>Capture the active beacon</white>"
+  "games.core_collapse.instruction":
+  - "<white>Jump over the shockwave rings</white>"
+  - "<white>Jump over the shockwaves</white>"
+  "games.meteor_panic.instruction":
+  - "<white>Stay out of the marked zones</white>"
+  - "<white>Avoid the marked impact zones</white>"
+  "games.void_gaze.instruction":
+  - "<white>Hide from the Eye • keep moving</white>"
+  - "<white>Hide from the Eye and keep moving</white>"
+  "games.rift_run.instruction":
+  - "<white>Run into the correct rift</white>"
+  - "<white>Reach the correct rift</white>"
+  "games.time_bomb.instruction":
+  - "<white>Grab clocks before yours hits zero</white>"
+  - "<white>Grab time before your clock hits zero</white>"
+  - "<white>Collect time before your clock reaches zero</white>"
+  "games.simon_says.instruction":
+  - "<white>Only obey SIMON SAYS commands</white>"
+  - "<white>Only obey commands that start with SIMON SAYS</white>"
+  "loading.bossbar":
+  - "<aqua><bold>LOADING PLAYERS...</bold></aqua> <white><bar></white> <gray><ready>/<total></gray>"
+  "cinematic.skip-bar":
+  - "<light_purple>SKIP INTRO</light_purple> <white><votes>/<required></white> <dark_gray>• sneak twice or /minigame skip</dark_gray>"
+  "countdown.bossbar":
+  - "<white>Get ready: <bold><game></bold></white>"
+  "games.simon_says.next-difficulty":
+  - "<gray>Next Difficulty:</gray> <difficulty> <dark_gray>(soon)</dark_gray>"
+  "games.simon_says.bossbar-ready":
+  - "<difficulty> <gray>#<n> • listen...</gray>"
+  "games.core_collapse.intro-2":
+  - "<white>Shockwaves roll out across the floor</white>"
+  "games.core_collapse.intro-3":
+  - "<white><bold>JUMP</bold></white> <gray>as they reach you</gray>"
+  "qa.sound-pack":
+  - "<aqua>Played <white><id></white> from the resource pack: <white><soundkey></white> (<ticks> ticks). Heard nothing? Your client does not have the pack.</aqua>"
+  "qa.sound-fallback":
+  - "<aqua>Played <white><id></white> as vanilla fallback <white><soundkey></white> (<ticks> ticks) - <reason>.</aqua>"
+  "setup-menu.wand":
+  - "<gold>Get Setup Wand</gold>"
+  "setup-menu.wand-lore":
+  - - "<gray>Select corners and record points.</gray>"
+  "hud.overtime":
+  - "<gold><bold>⚡ OVERTIME</bold></gold>"
+  "invite.box":
+  - - "<dark_gray><strikethrough>                                                  </strikethrough>"
+    - "<gold><bold>⚡ <event_title> ⚡</bold></gold>"
+    - "<icon> <game_title>"
+    - "<gray><tagline></gray>"
+    - "<white>Rewards:</white>"
+    - "  <yellow>⛃ <currency> <currency_name></yellow>"
+    - "  <aqua>★ <bp_xp> Battle Pass XP</aqua>"
+    - "<token_line>"
+    - "<join_button>"
+    - "<gray>Starts in <white><seconds>s</white> • <white><joined></white> joined</gray>"
+    - "<dark_gray><strikethrough>                                                  </strikethrough>"
+  "invite.reminder":
+  - "<gold>⚡</gold> <white><game></white> <gray>starts in <white><seconds>s</white> • <white><joined></white> joined</gray> <join_button>"
+  "match.eliminated-broadcast":
+  - "<red>☠</red> <reason> <dark_gray>• <gray><remaining> left</gray></dark_gray>"
+  "victory.title":
+  - "<gold><bold>🏆 VICTORY 🏆</bold></gold>"
+  "victory.title-self":
+  - "<gold><bold>🏆 YOU WIN! 🏆</bold></gold>"
+  "results.header":
+  - - "<dark_gray><strikethrough>                                                  </strikethrough>"
+    - "<gold><bold>🏆 <game> RESULTS</bold></gold>"
+  "results.streak":
+  - "<gold>🔥 Event streak <white><streak></white> <gray>(+<bonus>% event XP)</gray></gold>"
+  "results.streak-mystery":
+  - "<light_purple><bold>🔥 Streak <streak>! Mystery reward earned!</bold></light_purple>"
+  "setup.check-warn":
+  - "  <yellow>⚠</yellow> <white><label></white> <gray>- <detail></gray>"
+  "games.common.overtime-title":
+  - "<gold><bold>⚡ OVERTIME ⚡</bold></gold>"
+  "games.hot_potato.icon":
+  - "<#ff9f1c>♨</#ff9f1c>"
+  "games.hot_potato.overtime-title":
+  - "<gold><bold>⚡ OVERTIME ⚡</bold></gold>"
+  "games.hot_potato.sudden-death-title":
+  - "<red><bold>⚡ SUDDEN DEATH ⚡</bold></red>"
+  "games.hot_potato.actionbar-holder":
+  - "<gold><bold>♨ HOT POTATO</bold></gold> <white><time>s</white> <yellow>• hit someone!</yellow>"
+  "games.pulse_tiles.overtime-title":
+  - "<aqua><bold>⚡ FINAL PULSE ⚡</bold></aqua>"
+  "games.hexfall.overtime-title":
+  - "<red><bold>⚡ FLOOR MELTDOWN ⚡</bold></red>"
+  "games.beacon_blitz.overtime-title":
+  - "<gold><bold>⚡ OVERTIME ⚡</bold></gold>"
+  "games.core_collapse.overtime-title":
+  - "<light_purple><bold>⚡ CRITICAL MELTDOWN ⚡</bold></light_purple>"
+  "games.core_collapse.instability":
+  - "<light_purple><bold>⚠ CORE INSTABILITY</bold></light_purple>"
+  "games.meteor_panic.icon":
+  - "<gold>☄</gold>"
+  "games.meteor_panic.overtime-title":
+  - "<red><bold>⚠ EXTINCTION EVENT ⚠</bold></red>"
+  "games.meteor_panic.marker":
+  - "<red><bold>☄ <n></bold></red>"
+  "games.meteor_panic.incoming":
+  - "<red><bold>☄ INCOMING</bold></red> <gray>(<count>)</gray>"
+  "games.meteor_panic.extinction-title":
+  - "<red><bold>⚠ EXTINCTION ⚠</bold></red>"
+  "games.meteor_panic.actionbar-danger":
+  - "<red><bold>⚠ GET OUT OF THE MARKER!</bold></red>"
+  "games.simon_says.icon":
+  - "<dark_red>☠</dark_red>"
+  "games.simon_says.overtime-title":
+  - "<dark_red><bold>⚡ SIMON'S FINAL ROUND ⚡</bold></dark_red>"
+  "games.simon_says.bell":
+  - "<gold><bold>🔔 BELL</bold></gold>"
+  "games.simon_says.strike-title":
+  - "<red><bold>⚠ STRIKE <strikes>/<max></bold></red>"
+  "games.void_gaze.overtime-title":
+  - "<dark_purple><bold>👁 FINAL GAZE</bold></dark_purple>"
+  "games.void_gaze.visible":
+  - "<red><bold>⚠ IT CAN SEE YOU - HIDE!</bold></red>"
+  "games.rift_run.overtime-title":
+  - "<light_purple><bold>⚡ RIFT OVERLOAD ⚡</bold></light_purple>"
+  "games.time_bomb.icon":
+  - "<yellow>⏱</yellow>"
+  "games.time_bomb.overtime-title":
+  - "<gold><bold>⏱ OVERTIME</bold></gold>"
+  "games.time_bomb.big-clock":
+  - "<yellow><bold>⏱ TIME BOMB</bold></yellow>"
+  "games.time_bomb.big-clock-collapse":
+  - "<red><bold>⏱ TIME IS COLLAPSING</bold></red>"
+  "games.time_bomb.timer-ok":
+  - "<yellow><bold>⏱ <time> SEC</bold></yellow>"
+  "games.time_bomb.timer-low":
+  - "<gold><bold>⏱ <time> SEC</bold></gold>"
+  "games.time_bomb.timer-critical":
+  - "<red><bold>⏱ <time> SEC</bold></red>"
+  "games.time_bomb.winner-time":
+  - "<gold><bold>⏱ <time> SEC</bold></gold> <gray>- the last clock ticking</gray>"
+  "setup.step-incomplete":
+  - "<red>This step is not complete yet.</red>"
+  "setup.test-started":
+  - "<green>Test session <id> started on <arena>. Only you are in it; no rewards or stats.</green>"
+"games.yml":
+  "games.simon_says.tuning.still-grace-ticks":
+  - !!int "8"
+  "games.void_gaze.tuning.camp-warning-ticks":
+  - !!int "40"
+  "games.beacon_blitz.tuning.contested-scores":
+  - !!bool "false"
+  "games.simon_says.tuning.type-chars-per-tick":
+  - !!int "2"
+"config.yml":
+  "session.loading-max-seconds":
+  - !!int "5"
+  "cinematics.skip-threshold":
+  - !!float "0.7"
+  "cinematics.max-seconds":
+  - !!int "8"
+  "effects.particle-budget-per-tick":
+  - !!int "300"
+"sounds.yml":
+  "sounds.voice.let_the_games_begin.sound":
+  - "arcade:simon_says.let_the_games_begin"
+  "sounds.countdown.tick.sound":
+  - "minecraft:block.note_block.pling"

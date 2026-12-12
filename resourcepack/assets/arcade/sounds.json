@@ -1,0 +1,2818 @@
+{
+  "beacon_blitz.capture": {
+    "sounds": [
+      {
+        "name": "arcade:beacon_blitz/capture"
+      }
+    ],
+    "subtitle": "arcade.subtitle.beacon_blitz.capture"
+  },
+  "beacon_blitz.capture_complete": {
+    "sounds": [
+      {
+        "name": "arcade:beacon_blitz/capture_complete"
+      }
+    ],
+    "subtitle": "arcade.subtitle.beacon_blitz.capture_complete"
+  },
+  "beacon_blitz.contested": {
+    "sounds": [
+      {
+        "name": "arcade:beacon_blitz/contested"
+      }
+    ],
+    "subtitle": "arcade.subtitle.beacon_blitz.contested"
+  },
+  "blast_ball.boom": {
+    "sounds": [
+      {
+        "name": "arcade:blast_ball/boom"
+      }
+    ],
+    "subtitle": "arcade.subtitle.blast_ball.boom"
+  },
+  "blast_ball.deflect": {
+    "sounds": [
+      {
+        "name": "arcade:blast_ball/deflect"
+      }
+    ],
+    "subtitle": "arcade.subtitle.blast_ball.deflect"
+  },
+  "blast_ball.incoming": {
+    "sounds": [
+      {
+        "name": "arcade:blast_ball/incoming"
+      }
+    ],
+    "subtitle": "arcade.subtitle.blast_ball.incoming"
+  },
+  "blast_ball.speed_up": {
+    "sounds": [
+      {
+        "name": "arcade:blast_ball/speed_up"
+      }
+    ],
+    "subtitle": "arcade.subtitle.blast_ball.speed_up"
+  },
+  "blast_ball.whoosh": {
+    "sounds": [
+      {
+        "name": "arcade:blast_ball/whoosh"
+      }
+    ],
+    "subtitle": "arcade.subtitle.blast_ball.whoosh"
+  },
+  "core_collapse.charge": {
+    "sounds": [
+      {
+        "name": "arcade:core_collapse/charge"
+      }
+    ],
+    "subtitle": "arcade.subtitle.core_collapse.charge"
+  },
+  "core_collapse.escalation": {
+    "sounds": [
+      {
+        "name": "arcade:core_collapse/escalation"
+      }
+    ],
+    "subtitle": "arcade.subtitle.core_collapse.escalation"
+  },
+  "core_collapse.wave": {
+    "sounds": [
+      {
+        "name": "arcade:core_collapse/wave"
+      }
+    ],
+    "subtitle": "arcade.subtitle.core_collapse.wave"
+  },
+  "global.cinematic_start": {
+    "sounds": [
+      {
+        "name": "arcade:global/cinematic_start"
+      }
+    ],
+    "subtitle": "arcade.subtitle.global.cinematic_start"
+  },
+  "global.countdown": {
+    "sounds": [
+      {
+        "name": "arcade:global/countdown"
+      }
+    ],
+    "subtitle": "arcade.subtitle.global.countdown"
+  },
+  "global.elimination": {
+    "sounds": [
+      {
+        "name": "arcade:global/elimination"
+      }
+    ],
+    "subtitle": "arcade.subtitle.global.elimination"
+  },
+  "global.final_phase": {
+    "sounds": [
+      {
+        "name": "arcade:global/final_phase"
+      }
+    ],
+    "subtitle": "arcade.subtitle.global.final_phase"
+  },
+  "global.go": {
+    "sounds": [
+      {
+        "name": "arcade:global/go"
+      }
+    ],
+    "subtitle": "arcade.subtitle.global.go"
+  },
+  "global.invite": {
+    "sounds": [
+      {
+        "name": "arcade:global/invite"
+      }
+    ],
+    "subtitle": "arcade.subtitle.global.invite"
+  },
+  "global.loading_done": {
+    "sounds": [
+      {
+        "name": "arcade:global/loading_done"
+      }
+    ],
+    "subtitle": "arcade.subtitle.global.loading_done"
+  },
+  "global.overtime": {
+    "sounds": [
+      {
+        "name": "arcade:global/overtime"
+      }
+    ],
+    "subtitle": "arcade.subtitle.global.overtime"
+  },
+  "global.return_home": {
+    "sounds": [
+      {
+        "name": "arcade:global/return_home"
+      }
+    ],
+    "subtitle": "arcade.subtitle.global.return_home"
+  },
+  "global.victory": {
+    "sounds": [
+      {
+        "name": "arcade:global/victory"
+      }
+    ],
+    "subtitle": "arcade.subtitle.global.victory"
+  },
+  "hexfall.crack": {
+    "sounds": [
+      {
+        "name": "arcade:hexfall/crack"
+      }
+    ],
+    "subtitle": "arcade.subtitle.hexfall.crack"
+  },
+  "hexfall.double_jump": {
+    "sounds": [
+      {
+        "name": "arcade:hexfall/double_jump"
+      }
+    ],
+    "subtitle": "arcade.subtitle.hexfall.double_jump"
+  },
+  "hexfall.fade": {
+    "sounds": [
+      {
+        "name": "arcade:hexfall/fade"
+      }
+    ],
+    "subtitle": "arcade.subtitle.hexfall.fade"
+  },
+  "hexfall.fall": {
+    "sounds": [
+      {
+        "name": "arcade:hexfall/fall"
+      }
+    ],
+    "subtitle": "arcade.subtitle.hexfall.fall"
+  },
+  "hot_potato.explode": {
+    "sounds": [
+      {
+        "name": "arcade:hot_potato/explode"
+      }
+    ],
+    "subtitle": "arcade.subtitle.hot_potato.explode"
+  },
+  "hot_potato.final_warning": {
+    "sounds": [
+      {
+        "name": "arcade:hot_potato/final_warning"
+      }
+    ],
+    "subtitle": "arcade.subtitle.hot_potato.final_warning"
+  },
+  "hot_potato.fuse": {
+    "sounds": [
+      {
+        "name": "arcade:hot_potato/fuse"
+      }
+    ],
+    "subtitle": "arcade.subtitle.hot_potato.fuse"
+  },
+  "hot_potato.pass": {
+    "sounds": [
+      {
+        "name": "arcade:hot_potato/pass"
+      }
+    ],
+    "subtitle": "arcade.subtitle.hot_potato.pass"
+  },
+  "hot_potato.receive": {
+    "sounds": [
+      {
+        "name": "arcade:hot_potato/receive"
+      }
+    ],
+    "subtitle": "arcade.subtitle.hot_potato.receive"
+  },
+  "meteor_panic.impact": {
+    "sounds": [
+      {
+        "name": "arcade:meteor_panic/impact"
+      }
+    ],
+    "subtitle": "arcade.subtitle.meteor_panic.impact"
+  },
+  "meteor_panic.warning": {
+    "sounds": [
+      {
+        "name": "arcade:meteor_panic/warning"
+      }
+    ],
+    "subtitle": "arcade.subtitle.meteor_panic.warning"
+  },
+  "meteor_panic.whistle": {
+    "sounds": [
+      {
+        "name": "arcade:meteor_panic/whistle"
+      }
+    ],
+    "subtitle": "arcade.subtitle.meteor_panic.whistle"
+  },
+  "pulse_tiles.drop": {
+    "sounds": [
+      {
+        "name": "arcade:pulse_tiles/drop"
+      }
+    ],
+    "subtitle": "arcade.subtitle.pulse_tiles.drop"
+  },
+  "pulse_tiles.push": {
+    "sounds": [
+      {
+        "name": "arcade:pulse_tiles/push"
+      }
+    ],
+    "subtitle": "arcade.subtitle.pulse_tiles.push"
+  },
+  "pulse_tiles.push_ready": {
+    "sounds": [
+      {
+        "name": "arcade:pulse_tiles/push_ready"
+      }
+    ],
+    "subtitle": "arcade.subtitle.pulse_tiles.push_ready"
+  },
+  "pulse_tiles.reveal": {
+    "sounds": [
+      {
+        "name": "arcade:pulse_tiles/reveal"
+      }
+    ],
+    "subtitle": "arcade.subtitle.pulse_tiles.reveal"
+  },
+  "pulse_tiles.safe": {
+    "sounds": [
+      {
+        "name": "arcade:pulse_tiles/safe"
+      }
+    ],
+    "subtitle": "arcade.subtitle.pulse_tiles.safe"
+  },
+  "rift_run.enter": {
+    "sounds": [
+      {
+        "name": "arcade:rift_run/enter"
+      }
+    ],
+    "subtitle": "arcade.subtitle.rift_run.enter"
+  },
+  "rift_run.pulse": {
+    "sounds": [
+      {
+        "name": "arcade:rift_run/pulse"
+      }
+    ],
+    "subtitle": "arcade.subtitle.rift_run.pulse"
+  },
+  "rift_run.spawn": {
+    "sounds": [
+      {
+        "name": "arcade:rift_run/spawn"
+      }
+    ],
+    "subtitle": "arcade.subtitle.rift_run.spawn"
+  },
+  "rift_run.wrong": {
+    "sounds": [
+      {
+        "name": "arcade:rift_run/wrong"
+      }
+    ],
+    "subtitle": "arcade.subtitle.rift_run.wrong"
+  },
+  "simon_says.activate": {
+    "sounds": [
+      {
+        "name": "arcade:simon_says/activate"
+      }
+    ],
+    "subtitle": "arcade.subtitle.simon_says.activate"
+  },
+  "simon_says.ambience": {
+    "sounds": [
+      {
+        "name": "arcade:simon_says/ambience"
+      }
+    ],
+    "subtitle": "arcade.subtitle.simon_says.ambience"
+  },
+  "simon_says.correct": {
+    "sounds": [
+      {
+        "name": "arcade:simon_says/correct"
+      }
+    ],
+    "subtitle": "arcade.subtitle.simon_says.correct"
+  },
+  "simon_says.difficulty_hit": {
+    "sounds": [
+      {
+        "name": "arcade:simon_says/difficulty_hit"
+      }
+    ],
+    "subtitle": "arcade.subtitle.simon_says.difficulty_hit"
+  },
+  "simon_says.difficulty_swell": {
+    "sounds": [
+      {
+        "name": "arcade:simon_says/difficulty_swell"
+      }
+    ],
+    "subtitle": "arcade.subtitle.simon_says.difficulty_swell"
+  },
+  "simon_says.heartbeat": {
+    "sounds": [
+      {
+        "name": "arcade:simon_says/heartbeat"
+      }
+    ],
+    "subtitle": "arcade.subtitle.simon_says.heartbeat"
+  },
+  "simon_says.wrong_buzz": {
+    "sounds": [
+      {
+        "name": "arcade:simon_says/wrong_buzz"
+      }
+    ],
+    "subtitle": "arcade.subtitle.simon_says.wrong_buzz"
+  },
+  "simon_voice.cmd_do_not_move_until_green": {
+    "sounds": [
+      {
+        "name": "arcade:simon_voice/cmd_do_not_move_until_green"
+      }
+    ],
+    "subtitle": "arcade.subtitle.simon_voice.cmd_do_not_move_until_green"
+  },
+  "simon_voice.cmd_enter_the_circle": {
+    "sounds": [
+      {
+        "name": "arcade:simon_voice/cmd_enter_the_circle"
+      }
+    ],
+    "subtitle": "arcade.subtitle.simon_voice.cmd_enter_the_circle"
+  },
+  "simon_voice.cmd_enter_the_marked_zone": {
+    "sounds": [
+      {
+        "name": "arcade:simon_voice/cmd_enter_the_marked_zone"
+      }
+    ],
+    "subtitle": "arcade.subtitle.simon_voice.cmd_enter_the_marked_zone"
+  },
+  "simon_voice.cmd_face_away_from_the_center": {
+    "sounds": [
+      {
+        "name": "arcade:simon_voice/cmd_face_away_from_the_center"
+      }
+    ],
+    "subtitle": "arcade.subtitle.simon_voice.cmd_face_away_from_the_center"
+  },
+  "simon_voice.cmd_face_the_center": {
+    "sounds": [
+      {
+        "name": "arcade:simon_voice/cmd_face_the_center"
+      }
+    ],
+    "subtitle": "arcade.subtitle.simon_voice.cmd_face_the_center"
+  },
+  "simon_voice.cmd_freeze": {
+    "sounds": [
+      {
+        "name": "arcade:simon_voice/cmd_freeze"
+      }
+    ],
+    "subtitle": "arcade.subtitle.simon_voice.cmd_freeze"
+  },
+  "simon_voice.cmd_go_to_the_color_i_told_you_to_remember": {
+    "sounds": [
+      {
+        "name": "arcade:simon_voice/cmd_go_to_the_color_i_told_you_to_remember"
+      }
+    ],
+    "subtitle": "arcade.subtitle.simon_voice.cmd_go_to_the_color_i_told_you_to_remember"
+  },
+  "simon_voice.cmd_jump": {
+    "sounds": [
+      {
+        "name": "arcade:simon_voice/cmd_jump"
+      }
+    ],
+    "subtitle": "arcade.subtitle.simon_voice.cmd_jump"
+  },
+  "simon_voice.cmd_jump_sneak_jump": {
+    "sounds": [
+      {
+        "name": "arcade:simon_voice/cmd_jump_sneak_jump"
+      }
+    ],
+    "subtitle": "arcade.subtitle.simon_voice.cmd_jump_sneak_jump"
+  },
+  "simon_voice.cmd_jump_three_times": {
+    "sounds": [
+      {
+        "name": "arcade:simon_voice/cmd_jump_three_times"
+      }
+    ],
+    "subtitle": "arcade.subtitle.simon_voice.cmd_jump_three_times"
+  },
+  "simon_voice.cmd_jump_twice": {
+    "sounds": [
+      {
+        "name": "arcade:simon_voice/cmd_jump_twice"
+      }
+    ],
+    "subtitle": "arcade.subtitle.simon_voice.cmd_jump_twice"
+  },
+  "simon_voice.cmd_leave_the_circle": {
+    "sounds": [
+      {
+        "name": "arcade:simon_voice/cmd_leave_the_circle"
+      }
+    ],
+    "subtitle": "arcade.subtitle.simon_voice.cmd_leave_the_circle"
+  },
+  "simon_voice.cmd_leave_the_marked_zone": {
+    "sounds": [
+      {
+        "name": "arcade:simon_voice/cmd_leave_the_marked_zone"
+      }
+    ],
+    "subtitle": "arcade.subtitle.simon_voice.cmd_leave_the_marked_zone"
+  },
+  "simon_voice.cmd_look_at_simon": {
+    "sounds": [
+      {
+        "name": "arcade:simon_voice/cmd_look_at_simon"
+      }
+    ],
+    "subtitle": "arcade.subtitle.simon_voice.cmd_look_at_simon"
+  },
+  "simon_voice.cmd_look_away_from_simon": {
+    "sounds": [
+      {
+        "name": "arcade:simon_voice/cmd_look_away_from_simon"
+      }
+    ],
+    "subtitle": "arcade.subtitle.simon_voice.cmd_look_away_from_simon"
+  },
+  "simon_voice.cmd_look_down": {
+    "sounds": [
+      {
+        "name": "arcade:simon_voice/cmd_look_down"
+      }
+    ],
+    "subtitle": "arcade.subtitle.simon_voice.cmd_look_down"
+  },
+  "simon_voice.cmd_look_left": {
+    "sounds": [
+      {
+        "name": "arcade:simon_voice/cmd_look_left"
+      }
+    ],
+    "subtitle": "arcade.subtitle.simon_voice.cmd_look_left"
+  },
+  "simon_voice.cmd_look_right": {
+    "sounds": [
+      {
+        "name": "arcade:simon_voice/cmd_look_right"
+      }
+    ],
+    "subtitle": "arcade.subtitle.simon_voice.cmd_look_right"
+  },
+  "simon_voice.cmd_look_up": {
+    "sounds": [
+      {
+        "name": "arcade:simon_voice/cmd_look_up"
+      }
+    ],
+    "subtitle": "arcade.subtitle.simon_voice.cmd_look_up"
+  },
+  "simon_voice.cmd_move": {
+    "sounds": [
+      {
+        "name": "arcade:simon_voice/cmd_move"
+      }
+    ],
+    "subtitle": "arcade.subtitle.simon_voice.cmd_move"
+  },
+  "simon_voice.cmd_move_backward": {
+    "sounds": [
+      {
+        "name": "arcade:simon_voice/cmd_move_backward"
+      }
+    ],
+    "subtitle": "arcade.subtitle.simon_voice.cmd_move_backward"
+  },
+  "simon_voice.cmd_move_forward": {
+    "sounds": [
+      {
+        "name": "arcade:simon_voice/cmd_move_forward"
+      }
+    ],
+    "subtitle": "arcade.subtitle.simon_voice.cmd_move_forward"
+  },
+  "simon_voice.cmd_move_left": {
+    "sounds": [
+      {
+        "name": "arcade:simon_voice/cmd_move_left"
+      }
+    ],
+    "subtitle": "arcade.subtitle.simon_voice.cmd_move_left"
+  },
+  "simon_voice.cmd_move_only_while_the_sound_plays": {
+    "sounds": [
+      {
+        "name": "arcade:simon_voice/cmd_move_only_while_the_sound_plays"
+      }
+    ],
+    "subtitle": "arcade.subtitle.simon_voice.cmd_move_only_while_the_sound_plays"
+  },
+  "simon_voice.cmd_move_right": {
+    "sounds": [
+      {
+        "name": "arcade:simon_voice/cmd_move_right"
+      }
+    ],
+    "subtitle": "arcade.subtitle.simon_voice.cmd_move_right"
+  },
+  "simon_voice.cmd_move_then_freeze": {
+    "sounds": [
+      {
+        "name": "arcade:simon_voice/cmd_move_then_freeze"
+      }
+    ],
+    "subtitle": "arcade.subtitle.simon_voice.cmd_move_then_freeze"
+  },
+  "simon_voice.cmd_move_to_the_center": {
+    "sounds": [
+      {
+        "name": "arcade:simon_voice/cmd_move_to_the_center"
+      }
+    ],
+    "subtitle": "arcade.subtitle.simon_voice.cmd_move_to_the_center"
+  },
+  "simon_voice.cmd_move_to_the_edge": {
+    "sounds": [
+      {
+        "name": "arcade:simon_voice/cmd_move_to_the_edge"
+      }
+    ],
+    "subtitle": "arcade.subtitle.simon_voice.cmd_move_to_the_edge"
+  },
+  "simon_voice.cmd_punch": {
+    "sounds": [
+      {
+        "name": "arcade:simon_voice/cmd_punch"
+      }
+    ],
+    "subtitle": "arcade.subtitle.simon_voice.cmd_punch"
+  },
+  "simon_voice.cmd_punch_the_air": {
+    "sounds": [
+      {
+        "name": "arcade:simon_voice/cmd_punch_the_air"
+      }
+    ],
+    "subtitle": "arcade.subtitle.simon_voice.cmd_punch_the_air"
+  },
+  "simon_voice.cmd_punch_the_air_three_times": {
+    "sounds": [
+      {
+        "name": "arcade:simon_voice/cmd_punch_the_air_three_times"
+      }
+    ],
+    "subtitle": "arcade.subtitle.simon_voice.cmd_punch_the_air_three_times"
+  },
+  "simon_voice.cmd_punch_the_air_twice": {
+    "sounds": [
+      {
+        "name": "arcade:simon_voice/cmd_punch_the_air_twice"
+      }
+    ],
+    "subtitle": "arcade.subtitle.simon_voice.cmd_punch_the_air_twice"
+  },
+  "simon_voice.cmd_punch_three_times": {
+    "sounds": [
+      {
+        "name": "arcade:simon_voice/cmd_punch_three_times"
+      }
+    ],
+    "subtitle": "arcade.subtitle.simon_voice.cmd_punch_three_times"
+  },
+  "simon_voice.cmd_punch_twice": {
+    "sounds": [
+      {
+        "name": "arcade:simon_voice/cmd_punch_twice"
+      }
+    ],
+    "subtitle": "arcade.subtitle.simon_voice.cmd_punch_twice"
+  },
+  "simon_voice.cmd_remember_blue": {
+    "sounds": [
+      {
+        "name": "arcade:simon_voice/cmd_remember_blue"
+      }
+    ],
+    "subtitle": "arcade.subtitle.simon_voice.cmd_remember_blue"
+  },
+  "simon_voice.cmd_remember_cyan": {
+    "sounds": [
+      {
+        "name": "arcade:simon_voice/cmd_remember_cyan"
+      }
+    ],
+    "subtitle": "arcade.subtitle.simon_voice.cmd_remember_cyan"
+  },
+  "simon_voice.cmd_remember_green": {
+    "sounds": [
+      {
+        "name": "arcade:simon_voice/cmd_remember_green"
+      }
+    ],
+    "subtitle": "arcade.subtitle.simon_voice.cmd_remember_green"
+  },
+  "simon_voice.cmd_remember_orange": {
+    "sounds": [
+      {
+        "name": "arcade:simon_voice/cmd_remember_orange"
+      }
+    ],
+    "subtitle": "arcade.subtitle.simon_voice.cmd_remember_orange"
+  },
+  "simon_voice.cmd_remember_purple": {
+    "sounds": [
+      {
+        "name": "arcade:simon_voice/cmd_remember_purple"
+      }
+    ],
+    "subtitle": "arcade.subtitle.simon_voice.cmd_remember_purple"
+  },
+  "simon_voice.cmd_remember_red": {
+    "sounds": [
+      {
+        "name": "arcade:simon_voice/cmd_remember_red"
+      }
+    ],
+    "subtitle": "arcade.subtitle.simon_voice.cmd_remember_red"
+  },
+  "simon_voice.cmd_remember_slot_1": {
+    "sounds": [
+      {
+        "name": "arcade:simon_voice/cmd_remember_slot_1"
+      }
+    ],
+    "subtitle": "arcade.subtitle.simon_voice.cmd_remember_slot_1"
+  },
+  "simon_voice.cmd_remember_slot_2": {
+    "sounds": [
+      {
+        "name": "arcade:simon_voice/cmd_remember_slot_2"
+      }
+    ],
+    "subtitle": "arcade.subtitle.simon_voice.cmd_remember_slot_2"
+  },
+  "simon_voice.cmd_remember_slot_3": {
+    "sounds": [
+      {
+        "name": "arcade:simon_voice/cmd_remember_slot_3"
+      }
+    ],
+    "subtitle": "arcade.subtitle.simon_voice.cmd_remember_slot_3"
+  },
+  "simon_voice.cmd_remember_slot_4": {
+    "sounds": [
+      {
+        "name": "arcade:simon_voice/cmd_remember_slot_4"
+      }
+    ],
+    "subtitle": "arcade.subtitle.simon_voice.cmd_remember_slot_4"
+  },
+  "simon_voice.cmd_remember_slot_5": {
+    "sounds": [
+      {
+        "name": "arcade:simon_voice/cmd_remember_slot_5"
+      }
+    ],
+    "subtitle": "arcade.subtitle.simon_voice.cmd_remember_slot_5"
+  },
+  "simon_voice.cmd_remember_slot_6": {
+    "sounds": [
+      {
+        "name": "arcade:simon_voice/cmd_remember_slot_6"
+      }
+    ],
+    "subtitle": "arcade.subtitle.simon_voice.cmd_remember_slot_6"
+  },
+  "simon_voice.cmd_remember_slot_7": {
+    "sounds": [
+      {
+        "name": "arcade:simon_voice/cmd_remember_slot_7"
+      }
+    ],
+    "subtitle": "arcade.subtitle.simon_voice.cmd_remember_slot_7"
+  },
+  "simon_voice.cmd_remember_slot_8": {
+    "sounds": [
+      {
+        "name": "arcade:simon_voice/cmd_remember_slot_8"
+      }
+    ],
+    "subtitle": "arcade.subtitle.simon_voice.cmd_remember_slot_8"
+  },
+  "simon_voice.cmd_remember_slot_9": {
+    "sounds": [
+      {
+        "name": "arcade:simon_voice/cmd_remember_slot_9"
+      }
+    ],
+    "subtitle": "arcade.subtitle.simon_voice.cmd_remember_slot_9"
+  },
+  "simon_voice.cmd_remember_white": {
+    "sounds": [
+      {
+        "name": "arcade:simon_voice/cmd_remember_white"
+      }
+    ],
+    "subtitle": "arcade.subtitle.simon_voice.cmd_remember_white"
+  },
+  "simon_voice.cmd_remember_yellow": {
+    "sounds": [
+      {
+        "name": "arcade:simon_voice/cmd_remember_yellow"
+      }
+    ],
+    "subtitle": "arcade.subtitle.simon_voice.cmd_remember_yellow"
+  },
+  "simon_voice.cmd_right_click": {
+    "sounds": [
+      {
+        "name": "arcade:simon_voice/cmd_right_click"
+      }
+    ],
+    "subtitle": "arcade.subtitle.simon_voice.cmd_right_click"
+  },
+  "simon_voice.cmd_right_click_three_times": {
+    "sounds": [
+      {
+        "name": "arcade:simon_voice/cmd_right_click_three_times"
+      }
+    ],
+    "subtitle": "arcade.subtitle.simon_voice.cmd_right_click_three_times"
+  },
+  "simon_voice.cmd_right_click_twice": {
+    "sounds": [
+      {
+        "name": "arcade:simon_voice/cmd_right_click_twice"
+      }
+    ],
+    "subtitle": "arcade.subtitle.simon_voice.cmd_right_click_twice"
+  },
+  "simon_voice.cmd_select_slot_1": {
+    "sounds": [
+      {
+        "name": "arcade:simon_voice/cmd_select_slot_1"
+      }
+    ],
+    "subtitle": "arcade.subtitle.simon_voice.cmd_select_slot_1"
+  },
+  "simon_voice.cmd_select_slot_2": {
+    "sounds": [
+      {
+        "name": "arcade:simon_voice/cmd_select_slot_2"
+      }
+    ],
+    "subtitle": "arcade.subtitle.simon_voice.cmd_select_slot_2"
+  },
+  "simon_voice.cmd_select_slot_3": {
+    "sounds": [
+      {
+        "name": "arcade:simon_voice/cmd_select_slot_3"
+      }
+    ],
+    "subtitle": "arcade.subtitle.simon_voice.cmd_select_slot_3"
+  },
+  "simon_voice.cmd_select_slot_4": {
+    "sounds": [
+      {
+        "name": "arcade:simon_voice/cmd_select_slot_4"
+      }
+    ],
+    "subtitle": "arcade.subtitle.simon_voice.cmd_select_slot_4"
+  },
+  "simon_voice.cmd_select_slot_5": {
+    "sounds": [
+      {
+        "name": "arcade:simon_voice/cmd_select_slot_5"
+      }
+    ],
+    "subtitle": "arcade.subtitle.simon_voice.cmd_select_slot_5"
+  },
+  "simon_voice.cmd_select_slot_6": {
+    "sounds": [
+      {
+        "name": "arcade:simon_voice/cmd_select_slot_6"
+      }
+    ],
+    "subtitle": "arcade.subtitle.simon_voice.cmd_select_slot_6"
+  },
+  "simon_voice.cmd_select_slot_7": {
+    "sounds": [
+      {
+        "name": "arcade:simon_voice/cmd_select_slot_7"
+      }
+    ],
+    "subtitle": "arcade.subtitle.simon_voice.cmd_select_slot_7"
+  },
+  "simon_voice.cmd_select_slot_8": {
+    "sounds": [
+      {
+        "name": "arcade:simon_voice/cmd_select_slot_8"
+      }
+    ],
+    "subtitle": "arcade.subtitle.simon_voice.cmd_select_slot_8"
+  },
+  "simon_voice.cmd_select_slot_9": {
+    "sounds": [
+      {
+        "name": "arcade:simon_voice/cmd_select_slot_9"
+      }
+    ],
+    "subtitle": "arcade.subtitle.simon_voice.cmd_select_slot_9"
+  },
+  "simon_voice.cmd_select_the_slot_i_told_you_to_remember": {
+    "sounds": [
+      {
+        "name": "arcade:simon_voice/cmd_select_the_slot_i_told_you_to_remember"
+      }
+    ],
+    "subtitle": "arcade.subtitle.simon_voice.cmd_select_the_slot_i_told_you_to_remember"
+  },
+  "simon_voice.cmd_sneak": {
+    "sounds": [
+      {
+        "name": "arcade:simon_voice/cmd_sneak"
+      }
+    ],
+    "subtitle": "arcade.subtitle.simon_voice.cmd_sneak"
+  },
+  "simon_voice.cmd_sneak_three_times": {
+    "sounds": [
+      {
+        "name": "arcade:simon_voice/cmd_sneak_three_times"
+      }
+    ],
+    "subtitle": "arcade.subtitle.simon_voice.cmd_sneak_three_times"
+  },
+  "simon_voice.cmd_sneak_twice": {
+    "sounds": [
+      {
+        "name": "arcade:simon_voice/cmd_sneak_twice"
+      }
+    ],
+    "subtitle": "arcade.subtitle.simon_voice.cmd_sneak_twice"
+  },
+  "simon_voice.cmd_sneak_until_the_bell": {
+    "sounds": [
+      {
+        "name": "arcade:simon_voice/cmd_sneak_until_the_bell"
+      }
+    ],
+    "subtitle": "arcade.subtitle.simon_voice.cmd_sneak_until_the_bell"
+  },
+  "simon_voice.cmd_sprint": {
+    "sounds": [
+      {
+        "name": "arcade:simon_voice/cmd_sprint"
+      }
+    ],
+    "subtitle": "arcade.subtitle.simon_voice.cmd_sprint"
+  },
+  "simon_voice.cmd_sprint_three_times": {
+    "sounds": [
+      {
+        "name": "arcade:simon_voice/cmd_sprint_three_times"
+      }
+    ],
+    "subtitle": "arcade.subtitle.simon_voice.cmd_sprint_three_times"
+  },
+  "simon_voice.cmd_sprint_twice": {
+    "sounds": [
+      {
+        "name": "arcade:simon_voice/cmd_sprint_twice"
+      }
+    ],
+    "subtitle": "arcade.subtitle.simon_voice.cmd_sprint_twice"
+  },
+  "simon_voice.cmd_stand_inside_the_ring": {
+    "sounds": [
+      {
+        "name": "arcade:simon_voice/cmd_stand_inside_the_ring"
+      }
+    ],
+    "subtitle": "arcade.subtitle.simon_voice.cmd_stand_inside_the_ring"
+  },
+  "simon_voice.cmd_stand_on_blue": {
+    "sounds": [
+      {
+        "name": "arcade:simon_voice/cmd_stand_on_blue"
+      }
+    ],
+    "subtitle": "arcade.subtitle.simon_voice.cmd_stand_on_blue"
+  },
+  "simon_voice.cmd_stand_on_cyan": {
+    "sounds": [
+      {
+        "name": "arcade:simon_voice/cmd_stand_on_cyan"
+      }
+    ],
+    "subtitle": "arcade.subtitle.simon_voice.cmd_stand_on_cyan"
+  },
+  "simon_voice.cmd_stand_on_green": {
+    "sounds": [
+      {
+        "name": "arcade:simon_voice/cmd_stand_on_green"
+      }
+    ],
+    "subtitle": "arcade.subtitle.simon_voice.cmd_stand_on_green"
+  },
+  "simon_voice.cmd_stand_on_orange": {
+    "sounds": [
+      {
+        "name": "arcade:simon_voice/cmd_stand_on_orange"
+      }
+    ],
+    "subtitle": "arcade.subtitle.simon_voice.cmd_stand_on_orange"
+  },
+  "simon_voice.cmd_stand_on_purple": {
+    "sounds": [
+      {
+        "name": "arcade:simon_voice/cmd_stand_on_purple"
+      }
+    ],
+    "subtitle": "arcade.subtitle.simon_voice.cmd_stand_on_purple"
+  },
+  "simon_voice.cmd_stand_on_red": {
+    "sounds": [
+      {
+        "name": "arcade:simon_voice/cmd_stand_on_red"
+      }
+    ],
+    "subtitle": "arcade.subtitle.simon_voice.cmd_stand_on_red"
+  },
+  "simon_voice.cmd_stand_on_white": {
+    "sounds": [
+      {
+        "name": "arcade:simon_voice/cmd_stand_on_white"
+      }
+    ],
+    "subtitle": "arcade.subtitle.simon_voice.cmd_stand_on_white"
+  },
+  "simon_voice.cmd_stand_on_yellow": {
+    "sounds": [
+      {
+        "name": "arcade:simon_voice/cmd_stand_on_yellow"
+      }
+    ],
+    "subtitle": "arcade.subtitle.simon_voice.cmd_stand_on_yellow"
+  },
+  "simon_voice.cmd_stand_outside_the_ring": {
+    "sounds": [
+      {
+        "name": "arcade:simon_voice/cmd_stand_outside_the_ring"
+      }
+    ],
+    "subtitle": "arcade.subtitle.simon_voice.cmd_stand_outside_the_ring"
+  },
+  "simon_voice.cmd_stand_still": {
+    "sounds": [
+      {
+        "name": "arcade:simon_voice/cmd_stand_still"
+      }
+    ],
+    "subtitle": "arcade.subtitle.simon_voice.cmd_stand_still"
+  },
+  "simon_voice.cmd_stay_off_blue": {
+    "sounds": [
+      {
+        "name": "arcade:simon_voice/cmd_stay_off_blue"
+      }
+    ],
+    "subtitle": "arcade.subtitle.simon_voice.cmd_stay_off_blue"
+  },
+  "simon_voice.cmd_stay_off_cyan": {
+    "sounds": [
+      {
+        "name": "arcade:simon_voice/cmd_stay_off_cyan"
+      }
+    ],
+    "subtitle": "arcade.subtitle.simon_voice.cmd_stay_off_cyan"
+  },
+  "simon_voice.cmd_stay_off_green": {
+    "sounds": [
+      {
+        "name": "arcade:simon_voice/cmd_stay_off_green"
+      }
+    ],
+    "subtitle": "arcade.subtitle.simon_voice.cmd_stay_off_green"
+  },
+  "simon_voice.cmd_stay_off_orange": {
+    "sounds": [
+      {
+        "name": "arcade:simon_voice/cmd_stay_off_orange"
+      }
+    ],
+    "subtitle": "arcade.subtitle.simon_voice.cmd_stay_off_orange"
+  },
+  "simon_voice.cmd_stay_off_purple": {
+    "sounds": [
+      {
+        "name": "arcade:simon_voice/cmd_stay_off_purple"
+      }
+    ],
+    "subtitle": "arcade.subtitle.simon_voice.cmd_stay_off_purple"
+  },
+  "simon_voice.cmd_stay_off_red": {
+    "sounds": [
+      {
+        "name": "arcade:simon_voice/cmd_stay_off_red"
+      }
+    ],
+    "subtitle": "arcade.subtitle.simon_voice.cmd_stay_off_red"
+  },
+  "simon_voice.cmd_stay_off_white": {
+    "sounds": [
+      {
+        "name": "arcade:simon_voice/cmd_stay_off_white"
+      }
+    ],
+    "subtitle": "arcade.subtitle.simon_voice.cmd_stay_off_white"
+  },
+  "simon_voice.cmd_stay_off_yellow": {
+    "sounds": [
+      {
+        "name": "arcade:simon_voice/cmd_stay_off_yellow"
+      }
+    ],
+    "subtitle": "arcade.subtitle.simon_voice.cmd_stay_off_yellow"
+  },
+  "simon_voice.cmd_stop_moving": {
+    "sounds": [
+      {
+        "name": "arcade:simon_voice/cmd_stop_moving"
+      }
+    ],
+    "subtitle": "arcade.subtitle.simon_voice.cmd_stop_moving"
+  },
+  "simon_voice.cmd_stop_sneaking": {
+    "sounds": [
+      {
+        "name": "arcade:simon_voice/cmd_stop_sneaking"
+      }
+    ],
+    "subtitle": "arcade.subtitle.simon_voice.cmd_stop_sneaking"
+  },
+  "simon_voice.cmd_stop_sprinting": {
+    "sounds": [
+      {
+        "name": "arcade:simon_voice/cmd_stop_sprinting"
+      }
+    ],
+    "subtitle": "arcade.subtitle.simon_voice.cmd_stop_sprinting"
+  },
+  "simon_voice.cmd_switch_hotbar_slot": {
+    "sounds": [
+      {
+        "name": "arcade:simon_voice/cmd_switch_hotbar_slot"
+      }
+    ],
+    "subtitle": "arcade.subtitle.simon_voice.cmd_switch_hotbar_slot"
+  },
+  "simon_voice.cmd_switch_hotbar_slot_three_times": {
+    "sounds": [
+      {
+        "name": "arcade:simon_voice/cmd_switch_hotbar_slot_three_times"
+      }
+    ],
+    "subtitle": "arcade.subtitle.simon_voice.cmd_switch_hotbar_slot_three_times"
+  },
+  "simon_voice.cmd_switch_hotbar_slot_twice": {
+    "sounds": [
+      {
+        "name": "arcade:simon_voice/cmd_switch_hotbar_slot_twice"
+      }
+    ],
+    "subtitle": "arcade.subtitle.simon_voice.cmd_switch_hotbar_slot_twice"
+  },
+  "simon_voice.cmd_turn_around": {
+    "sounds": [
+      {
+        "name": "arcade:simon_voice/cmd_turn_around"
+      }
+    ],
+    "subtitle": "arcade.subtitle.simon_voice.cmd_turn_around"
+  },
+  "simon_voice.correct": {
+    "sounds": [
+      {
+        "name": "arcade:simon_voice/correct"
+      }
+    ],
+    "subtitle": "arcade.subtitle.simon_voice.correct"
+  },
+  "simon_voice.difficulty_increased": {
+    "sounds": [
+      {
+        "name": "arcade:simon_voice/difficulty_increased"
+      }
+    ],
+    "subtitle": "arcade.subtitle.simon_voice.difficulty_increased"
+  },
+  "simon_voice.easy": {
+    "sounds": [
+      {
+        "name": "arcade:simon_voice/easy"
+      }
+    ],
+    "subtitle": "arcade.subtitle.simon_voice.easy"
+  },
+  "simon_voice.eliminated": {
+    "sounds": [
+      {
+        "name": "arcade:simon_voice/eliminated"
+      }
+    ],
+    "subtitle": "arcade.subtitle.simon_voice.eliminated"
+  },
+  "simon_voice.final_round": {
+    "sounds": [
+      {
+        "name": "arcade:simon_voice/final_round"
+      }
+    ],
+    "subtitle": "arcade.subtitle.simon_voice.final_round"
+  },
+  "simon_voice.get_ready": {
+    "sounds": [
+      {
+        "name": "arcade:simon_voice/get_ready"
+      }
+    ],
+    "subtitle": "arcade.subtitle.simon_voice.get_ready"
+  },
+  "simon_voice.good": {
+    "sounds": [
+      {
+        "name": "arcade:simon_voice/good"
+      }
+    ],
+    "subtitle": "arcade.subtitle.simon_voice.good"
+  },
+  "simon_voice.hard": {
+    "sounds": [
+      {
+        "name": "arcade:simon_voice/hard"
+      }
+    ],
+    "subtitle": "arcade.subtitle.simon_voice.hard"
+  },
+  "simon_voice.intro": {
+    "sounds": [
+      {
+        "name": "arcade:simon_voice/intro"
+      }
+    ],
+    "subtitle": "arcade.subtitle.simon_voice.intro"
+  },
+  "simon_voice.let_the_games_begin": {
+    "sounds": [
+      {
+        "name": "arcade:simon_voice/let_the_games_begin"
+      }
+    ],
+    "subtitle": "arcade.subtitle.simon_voice.let_the_games_begin"
+  },
+  "simon_voice.nightmare": {
+    "sounds": [
+      {
+        "name": "arcade:simon_voice/nightmare"
+      }
+    ],
+    "subtitle": "arcade.subtitle.simon_voice.nightmare"
+  },
+  "simon_voice.normal": {
+    "sounds": [
+      {
+        "name": "arcade:simon_voice/normal"
+      }
+    ],
+    "subtitle": "arcade.subtitle.simon_voice.normal"
+  },
+  "simon_voice.prefix_captain_simon_says": {
+    "sounds": [
+      {
+        "name": "arcade:simon_voice/prefix_captain_simon_says"
+      }
+    ],
+    "subtitle": "arcade.subtitle.simon_voice.prefix_captain_simon_says"
+  },
+  "simon_voice.prefix_command": {
+    "sounds": [
+      {
+        "name": "arcade:simon_voice/prefix_command"
+      }
+    ],
+    "subtitle": "arcade.subtitle.simon_voice.prefix_command"
+  },
+  "simon_voice.prefix_do_this": {
+    "sounds": [
+      {
+        "name": "arcade:simon_voice/prefix_do_this"
+      }
+    ],
+    "subtitle": "arcade.subtitle.simon_voice.prefix_do_this"
+  },
+  "simon_voice.prefix_limon_says": {
+    "sounds": [
+      {
+        "name": "arcade:simon_voice/prefix_limon_says"
+      }
+    ],
+    "subtitle": "arcade.subtitle.simon_voice.prefix_limon_says"
+  },
+  "simon_voice.prefix_listen_up": {
+    "sounds": [
+      {
+        "name": "arcade:simon_voice/prefix_listen_up"
+      }
+    ],
+    "subtitle": "arcade.subtitle.simon_voice.prefix_listen_up"
+  },
+  "simon_voice.prefix_mr_simon_says": {
+    "sounds": [
+      {
+        "name": "arcade:simon_voice/prefix_mr_simon_says"
+      }
+    ],
+    "subtitle": "arcade.subtitle.simon_voice.prefix_mr_simon_says"
+  },
+  "simon_voice.prefix_please": {
+    "sounds": [
+      {
+        "name": "arcade:simon_voice/prefix_please"
+      }
+    ],
+    "subtitle": "arcade.subtitle.simon_voice.prefix_please"
+  },
+  "simon_voice.prefix_quick": {
+    "sounds": [
+      {
+        "name": "arcade:simon_voice/prefix_quick"
+      }
+    ],
+    "subtitle": "arcade.subtitle.simon_voice.prefix_quick"
+  },
+  "simon_voice.prefix_salmon_says": {
+    "sounds": [
+      {
+        "name": "arcade:simon_voice/prefix_salmon_says"
+      }
+    ],
+    "subtitle": "arcade.subtitle.simon_voice.prefix_salmon_says"
+  },
+  "simon_voice.prefix_says_simon": {
+    "sounds": [
+      {
+        "name": "arcade:simon_voice/prefix_says_simon"
+      }
+    ],
+    "subtitle": "arcade.subtitle.simon_voice.prefix_says_simon"
+  },
+  "simon_voice.prefix_simeon_says": {
+    "sounds": [
+      {
+        "name": "arcade:simon_voice/prefix_simeon_says"
+      }
+    ],
+    "subtitle": "arcade.subtitle.simon_voice.prefix_simeon_says"
+  },
+  "simon_voice.prefix_simon_asks_you_to": {
+    "sounds": [
+      {
+        "name": "arcade:simon_voice/prefix_simon_asks_you_to"
+      }
+    ],
+    "subtitle": "arcade.subtitle.simon_voice.prefix_simon_asks_you_to"
+  },
+  "simon_voice.prefix_simon_orders": {
+    "sounds": [
+      {
+        "name": "arcade:simon_voice/prefix_simon_orders"
+      }
+    ],
+    "subtitle": "arcade.subtitle.simon_voice.prefix_simon_orders"
+  },
+  "simon_voice.prefix_simon_plays": {
+    "sounds": [
+      {
+        "name": "arcade:simon_voice/prefix_simon_plays"
+      }
+    ],
+    "subtitle": "arcade.subtitle.simon_voice.prefix_simon_plays"
+  },
+  "simon_voice.prefix_simon_said": {
+    "sounds": [
+      {
+        "name": "arcade:simon_voice/prefix_simon_said"
+      }
+    ],
+    "subtitle": "arcade.subtitle.simon_voice.prefix_simon_said"
+  },
+  "simon_voice.prefix_simon_say": {
+    "sounds": [
+      {
+        "name": "arcade:simon_voice/prefix_simon_say"
+      }
+    ],
+    "subtitle": "arcade.subtitle.simon_voice.prefix_simon_say"
+  },
+  "simon_voice.prefix_simon_says": {
+    "sounds": [
+      {
+        "name": "arcade:simon_voice/prefix_simon_says"
+      }
+    ],
+    "subtitle": "arcade.subtitle.simon_voice.prefix_simon_says"
+  },
+  "simon_voice.prefix_simon_stays": {
+    "sounds": [
+      {
+        "name": "arcade:simon_voice/prefix_simon_stays"
+      }
+    ],
+    "subtitle": "arcade.subtitle.simon_voice.prefix_simon_stays"
+  },
+  "simon_voice.prefix_simon_tells_you_to": {
+    "sounds": [
+      {
+        "name": "arcade:simon_voice/prefix_simon_tells_you_to"
+      }
+    ],
+    "subtitle": "arcade.subtitle.simon_voice.prefix_simon_tells_you_to"
+  },
+  "simon_voice.prefix_simon_thinks_you_should": {
+    "sounds": [
+      {
+        "name": "arcade:simon_voice/prefix_simon_thinks_you_should"
+      }
+    ],
+    "subtitle": "arcade.subtitle.simon_voice.prefix_simon_thinks_you_should"
+  },
+  "simon_voice.prefix_simon_wants_you_to": {
+    "sounds": [
+      {
+        "name": "arcade:simon_voice/prefix_simon_wants_you_to"
+      }
+    ],
+    "subtitle": "arcade.subtitle.simon_voice.prefix_simon_wants_you_to"
+  },
+  "simon_voice.prefix_simon_would_say": {
+    "sounds": [
+      {
+        "name": "arcade:simon_voice/prefix_simon_would_say"
+      }
+    ],
+    "subtitle": "arcade.subtitle.simon_voice.prefix_simon_would_say"
+  },
+  "simon_voice.prefix_simone_says": {
+    "sounds": [
+      {
+        "name": "arcade:simon_voice/prefix_simone_says"
+      }
+    ],
+    "subtitle": "arcade.subtitle.simon_voice.prefix_simone_says"
+  },
+  "simon_voice.prefix_the_command_is": {
+    "sounds": [
+      {
+        "name": "arcade:simon_voice/prefix_the_command_is"
+      }
+    ],
+    "subtitle": "arcade.subtitle.simon_voice.prefix_the_command_is"
+  },
+  "simon_voice.prefix_ximon_says": {
+    "sounds": [
+      {
+        "name": "arcade:simon_voice/prefix_ximon_says"
+      }
+    ],
+    "subtitle": "arcade.subtitle.simon_voice.prefix_ximon_says"
+  },
+  "simon_voice.too_slow": {
+    "sounds": [
+      {
+        "name": "arcade:simon_voice/too_slow"
+      }
+    ],
+    "subtitle": "arcade.subtitle.simon_voice.too_slow"
+  },
+  "simon_voice.word_and": {
+    "sounds": [
+      {
+        "name": "arcade:simon_voice/word_and"
+      }
+    ],
+    "subtitle": "arcade.subtitle.simon_voice.word_and"
+  },
+  "simon_voice.word_then": {
+    "sounds": [
+      {
+        "name": "arcade:simon_voice/word_then"
+      }
+    ],
+    "subtitle": "arcade.subtitle.simon_voice.word_then"
+  },
+  "simon_voice.wrong": {
+    "sounds": [
+      {
+        "name": "arcade:simon_voice/wrong"
+      }
+    ],
+    "subtitle": "arcade.subtitle.simon_voice.wrong"
+  },
+  "simon_voice.you_win": {
+    "sounds": [
+      {
+        "name": "arcade:simon_voice/you_win"
+      }
+    ],
+    "subtitle": "arcade.subtitle.simon_voice.you_win"
+  },
+  "time_bomb.danger": {
+    "sounds": [
+      {
+        "name": "arcade:time_bomb/danger"
+      }
+    ],
+    "subtitle": "arcade.subtitle.time_bomb.danger"
+  },
+  "time_bomb.low_warning": {
+    "sounds": [
+      {
+        "name": "arcade:time_bomb/low_warning"
+      }
+    ],
+    "subtitle": "arcade.subtitle.time_bomb.low_warning"
+  },
+  "time_bomb.overtime": {
+    "sounds": [
+      {
+        "name": "arcade:time_bomb/overtime"
+      }
+    ],
+    "subtitle": "arcade.subtitle.time_bomb.overtime"
+  },
+  "time_bomb.pickup": {
+    "sounds": [
+      {
+        "name": "arcade:time_bomb/pickup"
+      }
+    ],
+    "subtitle": "arcade.subtitle.time_bomb.pickup"
+  },
+  "time_bomb.tick": {
+    "sounds": [
+      {
+        "name": "arcade:time_bomb/tick"
+      }
+    ],
+    "subtitle": "arcade.subtitle.time_bomb.tick"
+  },
+  "void_gaze.cover_restore": {
+    "sounds": [
+      {
+        "name": "arcade:void_gaze/cover_restore"
+      }
+    ],
+    "subtitle": "arcade.subtitle.void_gaze.cover_restore"
+  },
+  "void_gaze.cover_vanish": {
+    "sounds": [
+      {
+        "name": "arcade:void_gaze/cover_vanish"
+      }
+    ],
+    "subtitle": "arcade.subtitle.void_gaze.cover_vanish"
+  },
+  "void_gaze.cover_warn": {
+    "sounds": [
+      {
+        "name": "arcade:void_gaze/cover_warn"
+      }
+    ],
+    "subtitle": "arcade.subtitle.void_gaze.cover_warn"
+  },
+  "void_gaze.exposed": {
+    "sounds": [
+      {
+        "name": "arcade:void_gaze/exposed"
+      }
+    ],
+    "subtitle": "arcade.subtitle.void_gaze.exposed"
+  },
+  "void_gaze.eye_close": {
+    "sounds": [
+      {
+        "name": "arcade:void_gaze/eye_close"
+      }
+    ],
+    "subtitle": "arcade.subtitle.void_gaze.eye_close"
+  },
+  "void_gaze.eye_open": {
+    "sounds": [
+      {
+        "name": "arcade:void_gaze/eye_open"
+      }
+    ],
+    "subtitle": "arcade.subtitle.void_gaze.eye_open"
+  },
+  "arcade.countdown": {
+    "sounds": [
+      {
+        "name": "arcade:global.countdown",
+        "type": "event"
+      }
+    ]
+  },
+  "arcade.go": {
+    "sounds": [
+      {
+        "name": "arcade:global.go",
+        "type": "event"
+      }
+    ]
+  },
+  "arcade.invite": {
+    "sounds": [
+      {
+        "name": "arcade:global.invite",
+        "type": "event"
+      }
+    ]
+  },
+  "arcade.overtime": {
+    "sounds": [
+      {
+        "name": "arcade:global.overtime",
+        "type": "event"
+      }
+    ]
+  },
+  "arcade.stinger": {
+    "sounds": [
+      {
+        "name": "arcade:global.cinematic_start",
+        "type": "event"
+      }
+    ]
+  },
+  "arcade.victory": {
+    "sounds": [
+      {
+        "name": "arcade:global.victory",
+        "type": "event"
+      }
+    ]
+  },
+  "core.charge": {
+    "sounds": [
+      {
+        "name": "arcade:core_collapse.charge",
+        "type": "event"
+      }
+    ]
+  },
+  "potato.explode": {
+    "sounds": [
+      {
+        "name": "arcade:hot_potato.explode",
+        "type": "event"
+      }
+    ]
+  },
+  "simon.activate": {
+    "sounds": [
+      {
+        "name": "arcade:simon_says.activate",
+        "type": "event"
+      }
+    ]
+  },
+  "simon.ambience": {
+    "sounds": [
+      {
+        "name": "arcade:simon_says.ambience",
+        "type": "event"
+      }
+    ]
+  },
+  "simon.correct": {
+    "sounds": [
+      {
+        "name": "arcade:simon_says.correct",
+        "type": "event"
+      }
+    ]
+  },
+  "simon.difficulty_hit": {
+    "sounds": [
+      {
+        "name": "arcade:simon_says.difficulty_hit",
+        "type": "event"
+      }
+    ]
+  },
+  "simon.difficulty_swell": {
+    "sounds": [
+      {
+        "name": "arcade:simon_says.difficulty_swell",
+        "type": "event"
+      }
+    ]
+  },
+  "simon.heartbeat": {
+    "sounds": [
+      {
+        "name": "arcade:simon_says.heartbeat",
+        "type": "event"
+      }
+    ]
+  },
+  "simon.wrong_buzz": {
+    "sounds": [
+      {
+        "name": "arcade:simon_says.wrong_buzz",
+        "type": "event"
+      }
+    ]
+  },
+  "simon_says.cmd_do_not_move_until_green": {
+    "sounds": [
+      {
+        "name": "arcade:simon_voice.cmd_do_not_move_until_green",
+        "type": "event"
+      }
+    ]
+  },
+  "simon_says.cmd_enter_the_circle": {
+    "sounds": [
+      {
+        "name": "arcade:simon_voice.cmd_enter_the_circle",
+        "type": "event"
+      }
+    ]
+  },
+  "simon_says.cmd_enter_the_marked_zone": {
+    "sounds": [
+      {
+        "name": "arcade:simon_voice.cmd_enter_the_marked_zone",
+        "type": "event"
+      }
+    ]
+  },
+  "simon_says.cmd_face_away_from_the_center": {
+    "sounds": [
+      {
+        "name": "arcade:simon_voice.cmd_face_away_from_the_center",
+        "type": "event"
+      }
+    ]
+  },
+  "simon_says.cmd_face_the_center": {
+    "sounds": [
+      {
+        "name": "arcade:simon_voice.cmd_face_the_center",
+        "type": "event"
+      }
+    ]
+  },
+  "simon_says.cmd_freeze": {
+    "sounds": [
+      {
+        "name": "arcade:simon_voice.cmd_freeze",
+        "type": "event"
+      }
+    ]
+  },
+  "simon_says.cmd_go_to_the_color_i_told_you_to_remember": {
+    "sounds": [
+      {
+        "name": "arcade:simon_voice.cmd_go_to_the_color_i_told_you_to_remember",
+        "type": "event"
+      }
+    ]
+  },
+  "simon_says.cmd_jump": {
+    "sounds": [
+      {
+        "name": "arcade:simon_voice.cmd_jump",
+        "type": "event"
+      }
+    ]
+  },
+  "simon_says.cmd_jump_sneak_jump": {
+    "sounds": [
+      {
+        "name": "arcade:simon_voice.cmd_jump_sneak_jump",
+        "type": "event"
+      }
+    ]
+  },
+  "simon_says.cmd_jump_three_times": {
+    "sounds": [
+      {
+        "name": "arcade:simon_voice.cmd_jump_three_times",
+        "type": "event"
+      }
+    ]
+  },
+  "simon_says.cmd_jump_twice": {
+    "sounds": [
+      {
+        "name": "arcade:simon_voice.cmd_jump_twice",
+        "type": "event"
+      }
+    ]
+  },
+  "simon_says.cmd_leave_the_circle": {
+    "sounds": [
+      {
+        "name": "arcade:simon_voice.cmd_leave_the_circle",
+        "type": "event"
+      }
+    ]
+  },
+  "simon_says.cmd_leave_the_marked_zone": {
+    "sounds": [
+      {
+        "name": "arcade:simon_voice.cmd_leave_the_marked_zone",
+        "type": "event"
+      }
+    ]
+  },
+  "simon_says.cmd_look_at_simon": {
+    "sounds": [
+      {
+        "name": "arcade:simon_voice.cmd_look_at_simon",
+        "type": "event"
+      }
+    ]
+  },
+  "simon_says.cmd_look_away_from_simon": {
+    "sounds": [
+      {
+        "name": "arcade:simon_voice.cmd_look_away_from_simon",
+        "type": "event"
+      }
+    ]
+  },
+  "simon_says.cmd_look_down": {
+    "sounds": [
+      {
+        "name": "arcade:simon_voice.cmd_look_down",
+        "type": "event"
+      }
+    ]
+  },
+  "simon_says.cmd_look_left": {
+    "sounds": [
+      {
+        "name": "arcade:simon_voice.cmd_look_left",
+        "type": "event"
+      }
+    ]
+  },
+  "simon_says.cmd_look_right": {
+    "sounds": [
+      {
+        "name": "arcade:simon_voice.cmd_look_right",
+        "type": "event"
+      }
+    ]
+  },
+  "simon_says.cmd_look_up": {
+    "sounds": [
+      {
+        "name": "arcade:simon_voice.cmd_look_up",
+        "type": "event"
+      }
+    ]
+  },
+  "simon_says.cmd_move": {
+    "sounds": [
+      {
+        "name": "arcade:simon_voice.cmd_move",
+        "type": "event"
+      }
+    ]
+  },
+  "simon_says.cmd_move_backward": {
+    "sounds": [
+      {
+        "name": "arcade:simon_voice.cmd_move_backward",
+        "type": "event"
+      }
+    ]
+  },
+  "simon_says.cmd_move_forward": {
+    "sounds": [
+      {
+        "name": "arcade:simon_voice.cmd_move_forward",
+        "type": "event"
+      }
+    ]
+  },
+  "simon_says.cmd_move_left": {
+    "sounds": [
+      {
+        "name": "arcade:simon_voice.cmd_move_left",
+        "type": "event"
+      }
+    ]
+  },
+  "simon_says.cmd_move_only_while_the_sound_plays": {
+    "sounds": [
+      {
+        "name": "arcade:simon_voice.cmd_move_only_while_the_sound_plays",
+        "type": "event"
+      }
+    ]
+  },
+  "simon_says.cmd_move_right": {
+    "sounds": [
+      {
+        "name": "arcade:simon_voice.cmd_move_right",
+        "type": "event"
+      }
+    ]
+  },
+  "simon_says.cmd_move_then_freeze": {
+    "sounds": [
+      {
+        "name": "arcade:simon_voice.cmd_move_then_freeze",
+        "type": "event"
+      }
+    ]
+  },
+  "simon_says.cmd_move_to_the_center": {
+    "sounds": [
+      {
+        "name": "arcade:simon_voice.cmd_move_to_the_center",
+        "type": "event"
+      }
+    ]
+  },
+  "simon_says.cmd_move_to_the_edge": {
+    "sounds": [
+      {
+        "name": "arcade:simon_voice.cmd_move_to_the_edge",
+        "type": "event"
+      }
+    ]
+  },
+  "simon_says.cmd_punch": {
+    "sounds": [
+      {
+        "name": "arcade:simon_voice.cmd_punch",
+        "type": "event"
+      }
+    ]
+  },
+  "simon_says.cmd_punch_the_air": {
+    "sounds": [
+      {
+        "name": "arcade:simon_voice.cmd_punch_the_air",
+        "type": "event"
+      }
+    ]
+  },
+  "simon_says.cmd_punch_the_air_three_times": {
+    "sounds": [
+      {
+        "name": "arcade:simon_voice.cmd_punch_the_air_three_times",
+        "type": "event"
+      }
+    ]
+  },
+  "simon_says.cmd_punch_the_air_twice": {
+    "sounds": [
+      {
+        "name": "arcade:simon_voice.cmd_punch_the_air_twice",
+        "type": "event"
+      }
+    ]
+  },
+  "simon_says.cmd_punch_three_times": {
+    "sounds": [
+      {
+        "name": "arcade:simon_voice.cmd_punch_three_times",
+        "type": "event"
+      }
+    ]
+  },
+  "simon_says.cmd_punch_twice": {
+    "sounds": [
+      {
+        "name": "arcade:simon_voice.cmd_punch_twice",
+        "type": "event"
+      }
+    ]
+  },
+  "simon_says.cmd_remember_blue": {
+    "sounds": [
+      {
+        "name": "arcade:simon_voice.cmd_remember_blue",
+        "type": "event"
+      }
+    ]
+  },
+  "simon_says.cmd_remember_cyan": {
+    "sounds": [
+      {
+        "name": "arcade:simon_voice.cmd_remember_cyan",
+        "type": "event"
+      }
+    ]
+  },
+  "simon_says.cmd_remember_green": {
+    "sounds": [
+      {
+        "name": "arcade:simon_voice.cmd_remember_green",
+        "type": "event"
+      }
+    ]
+  },
+  "simon_says.cmd_remember_orange": {
+    "sounds": [
+      {
+        "name": "arcade:simon_voice.cmd_remember_orange",
+        "type": "event"
+      }
+    ]
+  },
+  "simon_says.cmd_remember_purple": {
+    "sounds": [
+      {
+        "name": "arcade:simon_voice.cmd_remember_purple",
+        "type": "event"
+      }
+    ]
+  },
+  "simon_says.cmd_remember_red": {
+    "sounds": [
+      {
+        "name": "arcade:simon_voice.cmd_remember_red",
+        "type": "event"
+      }
+    ]
+  },
+  "simon_says.cmd_remember_slot_1": {
+    "sounds": [
+      {
+        "name": "arcade:simon_voice.cmd_remember_slot_1",
+        "type": "event"
+      }
+    ]
+  },
+  "simon_says.cmd_remember_slot_2": {
+    "sounds": [
+      {
+        "name": "arcade:simon_voice.cmd_remember_slot_2",
+        "type": "event"
+      }
+    ]
+  },
+  "simon_says.cmd_remember_slot_3": {
+    "sounds": [
+      {
+        "name": "arcade:simon_voice.cmd_remember_slot_3",
+        "type": "event"
+      }
+    ]
+  },
+  "simon_says.cmd_remember_slot_4": {
+    "sounds": [
+      {
+        "name": "arcade:simon_voice.cmd_remember_slot_4",
+        "type": "event"
+      }
+    ]
+  },
+  "simon_says.cmd_remember_slot_5": {
+    "sounds": [
+      {
+        "name": "arcade:simon_voice.cmd_remember_slot_5",
+        "type": "event"
+      }
+    ]
+  },
+  "simon_says.cmd_remember_slot_6": {
+    "sounds": [
+      {
+        "name": "arcade:simon_voice.cmd_remember_slot_6",
+        "type": "event"
+      }
+    ]
+  },
+  "simon_says.cmd_remember_slot_7": {
+    "sounds": [
+      {
+        "name": "arcade:simon_voice.cmd_remember_slot_7",
+        "type": "event"
+      }
+    ]
+  },
+  "simon_says.cmd_remember_slot_8": {
+    "sounds": [
+      {
+        "name": "arcade:simon_voice.cmd_remember_slot_8",
+        "type": "event"
+      }
+    ]
+  },
+  "simon_says.cmd_remember_slot_9": {
+    "sounds": [
+      {
+        "name": "arcade:simon_voice.cmd_remember_slot_9",
+        "type": "event"
+      }
+    ]
+  },
+  "simon_says.cmd_remember_white": {
+    "sounds": [
+      {
+        "name": "arcade:simon_voice.cmd_remember_white",
+        "type": "event"
+      }
+    ]
+  },
+  "simon_says.cmd_remember_yellow": {
+    "sounds": [
+      {
+        "name": "arcade:simon_voice.cmd_remember_yellow",
+        "type": "event"
+      }
+    ]
+  },
+  "simon_says.cmd_right_click": {
+    "sounds": [
+      {
+        "name": "arcade:simon_voice.cmd_right_click",
+        "type": "event"
+      }
+    ]
+  },
+  "simon_says.cmd_right_click_three_times": {
+    "sounds": [
+      {
+        "name": "arcade:simon_voice.cmd_right_click_three_times",
+        "type": "event"
+      }
+    ]
+  },
+  "simon_says.cmd_right_click_twice": {
+    "sounds": [
+      {
+        "name": "arcade:simon_voice.cmd_right_click_twice",
+        "type": "event"
+      }
+    ]
+  },
+  "simon_says.cmd_select_slot_1": {
+    "sounds": [
+      {
+        "name": "arcade:simon_voice.cmd_select_slot_1",
+        "type": "event"
+      }
+    ]
+  },
+  "simon_says.cmd_select_slot_2": {
+    "sounds": [
+      {
+        "name": "arcade:simon_voice.cmd_select_slot_2",
+        "type": "event"
+      }
+    ]
+  },
+  "simon_says.cmd_select_slot_3": {
+    "sounds": [
+      {
+        "name": "arcade:simon_voice.cmd_select_slot_3",
+        "type": "event"
+      }
+    ]
+  },
+  "simon_says.cmd_select_slot_4": {
+    "sounds": [
+      {
+        "name": "arcade:simon_voice.cmd_select_slot_4",
+        "type": "event"
+      }
+    ]
+  },
+  "simon_says.cmd_select_slot_5": {
+    "sounds": [
+      {
+        "name": "arcade:simon_voice.cmd_select_slot_5",
+        "type": "event"
+      }
+    ]
+  },
+  "simon_says.cmd_select_slot_6": {
+    "sounds": [
+      {
+        "name": "arcade:simon_voice.cmd_select_slot_6",
+        "type": "event"
+      }
+    ]
+  },
+  "simon_says.cmd_select_slot_7": {
+    "sounds": [
+      {
+        "name": "arcade:simon_voice.cmd_select_slot_7",
+        "type": "event"
+      }
+    ]
+  },
+  "simon_says.cmd_select_slot_8": {
+    "sounds": [
+      {
+        "name": "arcade:simon_voice.cmd_select_slot_8",
+        "type": "event"
+      }
+    ]
+  },
+  "simon_says.cmd_select_slot_9": {
+    "sounds": [
+      {
+        "name": "arcade:simon_voice.cmd_select_slot_9",
+        "type": "event"
+      }
+    ]
+  },
+  "simon_says.cmd_select_the_slot_i_told_you_to_remember": {
+    "sounds": [
+      {
+        "name": "arcade:simon_voice.cmd_select_the_slot_i_told_you_to_remember",
+        "type": "event"
+      }
+    ]
+  },
+  "simon_says.cmd_sneak": {
+    "sounds": [
+      {
+        "name": "arcade:simon_voice.cmd_sneak",
+        "type": "event"
+      }
+    ]
+  },
+  "simon_says.cmd_sneak_three_times": {
+    "sounds": [
+      {
+        "name": "arcade:simon_voice.cmd_sneak_three_times",
+        "type": "event"
+      }
+    ]
+  },
+  "simon_says.cmd_sneak_twice": {
+    "sounds": [
+      {
+        "name": "arcade:simon_voice.cmd_sneak_twice",
+        "type": "event"
+      }
+    ]
+  },
+  "simon_says.cmd_sneak_until_the_bell": {
+    "sounds": [
+      {
+        "name": "arcade:simon_voice.cmd_sneak_until_the_bell",
+        "type": "event"
+      }
+    ]
+  },
+  "simon_says.cmd_sprint": {
+    "sounds": [
+      {
+        "name": "arcade:simon_voice.cmd_sprint",
+        "type": "event"
+      }
+    ]
+  },
+  "simon_says.cmd_sprint_three_times": {
+    "sounds": [
+      {
+        "name": "arcade:simon_voice.cmd_sprint_three_times",
+        "type": "event"
+      }
+    ]
+  },
+  "simon_says.cmd_sprint_twice": {
+    "sounds": [
+      {
+        "name": "arcade:simon_voice.cmd_sprint_twice",
+        "type": "event"
+      }
+    ]
+  },
+  "simon_says.cmd_stand_inside_the_ring": {
+    "sounds": [
+      {
+        "name": "arcade:simon_voice.cmd_stand_inside_the_ring",
+        "type": "event"
+      }
+    ]
+  },
+  "simon_says.cmd_stand_on_blue": {
+    "sounds": [
+      {
+        "name": "arcade:simon_voice.cmd_stand_on_blue",
+        "type": "event"
+      }
+    ]
+  },
+  "simon_says.cmd_stand_on_cyan": {
+    "sounds": [
+      {
+        "name": "arcade:simon_voice.cmd_stand_on_cyan",
+        "type": "event"
+      }
+    ]
+  },
+  "simon_says.cmd_stand_on_green": {
+    "sounds": [
+      {
+        "name": "arcade:simon_voice.cmd_stand_on_green",
+        "type": "event"
+      }
+    ]
+  },
+  "simon_says.cmd_stand_on_orange": {
+    "sounds": [
+      {
+        "name": "arcade:simon_voice.cmd_stand_on_orange",
+        "type": "event"
+      }
+    ]
+  },
+  "simon_says.cmd_stand_on_purple": {
+    "sounds": [
+      {
+        "name": "arcade:simon_voice.cmd_stand_on_purple",
+        "type": "event"
+      }
+    ]
+  },
+  "simon_says.cmd_stand_on_red": {
+    "sounds": [
+      {
+        "name": "arcade:simon_voice.cmd_stand_on_red",
+        "type": "event"
+      }
+    ]
+  },
+  "simon_says.cmd_stand_on_white": {
+    "sounds": [
+      {
+        "name": "arcade:simon_voice.cmd_stand_on_white",
+        "type": "event"
+      }
+    ]
+  },
+  "simon_says.cmd_stand_on_yellow": {
+    "sounds": [
+      {
+        "name": "arcade:simon_voice.cmd_stand_on_yellow",
+        "type": "event"
+      }
+    ]
+  },
+  "simon_says.cmd_stand_outside_the_ring": {
+    "sounds": [
+      {
+        "name": "arcade:simon_voice.cmd_stand_outside_the_ring",
+        "type": "event"
+      }
+    ]
+  },
+  "simon_says.cmd_stand_still": {
+    "sounds": [
+      {
+        "name": "arcade:simon_voice.cmd_stand_still",
+        "type": "event"
+      }
+    ]
+  },
+  "simon_says.cmd_stay_off_blue": {
+    "sounds": [
+      {
+        "name": "arcade:simon_voice.cmd_stay_off_blue",
+        "type": "event"
+      }
+    ]
+  },
+  "simon_says.cmd_stay_off_cyan": {
+    "sounds": [
+      {
+        "name": "arcade:simon_voice.cmd_stay_off_cyan",
+        "type": "event"
+      }
+    ]
+  },
+  "simon_says.cmd_stay_off_green": {
+    "sounds": [
+      {
+        "name": "arcade:simon_voice.cmd_stay_off_green",
+        "type": "event"
+      }
+    ]
+  },
+  "simon_says.cmd_stay_off_orange": {
+    "sounds": [
+      {
+        "name": "arcade:simon_voice.cmd_stay_off_orange",
+        "type": "event"
+      }
+    ]
+  },
+  "simon_says.cmd_stay_off_purple": {
+    "sounds": [
+      {
+        "name": "arcade:simon_voice.cmd_stay_off_purple",
+        "type": "event"
+      }
+    ]
+  },
+  "simon_says.cmd_stay_off_red": {
+    "sounds": [
+      {
+        "name": "arcade:simon_voice.cmd_stay_off_red",
+        "type": "event"
+      }
+    ]
+  },
+  "simon_says.cmd_stay_off_white": {
+    "sounds": [
+      {
+        "name": "arcade:simon_voice.cmd_stay_off_white",
+        "type": "event"
+      }
+    ]
+  },
+  "simon_says.cmd_stay_off_yellow": {
+    "sounds": [
+      {
+        "name": "arcade:simon_voice.cmd_stay_off_yellow",
+        "type": "event"
+      }
+    ]
+  },
+  "simon_says.cmd_stop_moving": {
+    "sounds": [
+      {
+        "name": "arcade:simon_voice.cmd_stop_moving",
+        "type": "event"
+      }
+    ]
+  },
+  "simon_says.cmd_stop_sneaking": {
+    "sounds": [
+      {
+        "name": "arcade:simon_voice.cmd_stop_sneaking",
+        "type": "event"
+      }
+    ]
+  },
+  "simon_says.cmd_stop_sprinting": {
+    "sounds": [
+      {
+        "name": "arcade:simon_voice.cmd_stop_sprinting",
+        "type": "event"
+      }
+    ]
+  },
+  "simon_says.cmd_switch_hotbar_slot": {
+    "sounds": [
+      {
+        "name": "arcade:simon_voice.cmd_switch_hotbar_slot",
+        "type": "event"
+      }
+    ]
+  },
+  "simon_says.cmd_switch_hotbar_slot_three_times": {
+    "sounds": [
+      {
+        "name": "arcade:simon_voice.cmd_switch_hotbar_slot_three_times",
+        "type": "event"
+      }
+    ]
+  },
+  "simon_says.cmd_switch_hotbar_slot_twice": {
+    "sounds": [
+      {
+        "name": "arcade:simon_voice.cmd_switch_hotbar_slot_twice",
+        "type": "event"
+      }
+    ]
+  },
+  "simon_says.cmd_turn_around": {
+    "sounds": [
+      {
+        "name": "arcade:simon_voice.cmd_turn_around",
+        "type": "event"
+      }
+    ]
+  },
+  "simon_says.difficulty_increased": {
+    "sounds": [
+      {
+        "name": "arcade:simon_voice.difficulty_increased",
+        "type": "event"
+      }
+    ]
+  },
+  "simon_says.easy": {
+    "sounds": [
+      {
+        "name": "arcade:simon_voice.easy",
+        "type": "event"
+      }
+    ]
+  },
+  "simon_says.eliminated": {
+    "sounds": [
+      {
+        "name": "arcade:simon_voice.eliminated",
+        "type": "event"
+      }
+    ]
+  },
+  "simon_says.final_round": {
+    "sounds": [
+      {
+        "name": "arcade:simon_voice.final_round",
+        "type": "event"
+      }
+    ]
+  },
+  "simon_says.get_ready": {
+    "sounds": [
+      {
+        "name": "arcade:simon_voice.get_ready",
+        "type": "event"
+      }
+    ]
+  },
+  "simon_says.good": {
+    "sounds": [
+      {
+        "name": "arcade:simon_voice.good",
+        "type": "event"
+      }
+    ]
+  },
+  "simon_says.hard": {
+    "sounds": [
+      {
+        "name": "arcade:simon_voice.hard",
+        "type": "event"
+      }
+    ]
+  },
+  "simon_says.intro": {
+    "sounds": [
+      {
+        "name": "arcade:simon_voice.intro",
+        "type": "event"
+      }
+    ]
+  },
+  "simon_says.let_the_games_begin": {
+    "sounds": [
+      {
+        "name": "arcade:simon_voice.let_the_games_begin",
+        "type": "event"
+      }
+    ]
+  },
+  "simon_says.nightmare": {
+    "sounds": [
+      {
+        "name": "arcade:simon_voice.nightmare",
+        "type": "event"
+      }
+    ]
+  },
+  "simon_says.normal": {
+    "sounds": [
+      {
+        "name": "arcade:simon_voice.normal",
+        "type": "event"
+      }
+    ]
+  },
+  "simon_says.prefix_captain_simon_says": {
+    "sounds": [
+      {
+        "name": "arcade:simon_voice.prefix_captain_simon_says",
+        "type": "event"
+      }
+    ]
+  },
+  "simon_says.prefix_command": {
+    "sounds": [
+      {
+        "name": "arcade:simon_voice.prefix_command",
+        "type": "event"
+      }
+    ]
+  },
+  "simon_says.prefix_do_this": {
+    "sounds": [
+      {
+        "name": "arcade:simon_voice.prefix_do_this",
+        "type": "event"
+      }
+    ]
+  },
+  "simon_says.prefix_limon_says": {
+    "sounds": [
+      {
+        "name": "arcade:simon_voice.prefix_limon_says",
+        "type": "event"
+      }
+    ]
+  },
+  "simon_says.prefix_listen_up": {
+    "sounds": [
+      {
+        "name": "arcade:simon_voice.prefix_listen_up",
+        "type": "event"
+      }
+    ]
+  },
+  "simon_says.prefix_mr_simon_says": {
+    "sounds": [
+      {
+        "name": "arcade:simon_voice.prefix_mr_simon_says",
+        "type": "event"
+      }
+    ]
+  },
+  "simon_says.prefix_please": {
+    "sounds": [
+      {
+        "name": "arcade:simon_voice.prefix_please",
+        "type": "event"
+      }
+    ]
+  },
+  "simon_says.prefix_quick": {
+    "sounds": [
+      {
+        "name": "arcade:simon_voice.prefix_quick",
+        "type": "event"
+      }
+    ]
+  },
+  "simon_says.prefix_salmon_says": {
+    "sounds": [
+      {
+        "name": "arcade:simon_voice.prefix_salmon_says",
+        "type": "event"
+      }
+    ]
+  },
+  "simon_says.prefix_says_simon": {
+    "sounds": [
+      {
+        "name": "arcade:simon_voice.prefix_says_simon",
+        "type": "event"
+      }
+    ]
+  },
+  "simon_says.prefix_simeon_says": {
+    "sounds": [
+      {
+        "name": "arcade:simon_voice.prefix_simeon_says",
+        "type": "event"
+      }
+    ]
+  },
+  "simon_says.prefix_simon_asks_you_to": {
+    "sounds": [
+      {
+        "name": "arcade:simon_voice.prefix_simon_asks_you_to",
+        "type": "event"
+      }
+    ]
+  },
+  "simon_says.prefix_simon_orders": {
+    "sounds": [
+      {
+        "name": "arcade:simon_voice.prefix_simon_orders",
+        "type": "event"
+      }
+    ]
+  },
+  "simon_says.prefix_simon_plays": {
+    "sounds": [
+      {
+        "name": "arcade:simon_voice.prefix_simon_plays",
+        "type": "event"
+      }
+    ]
+  },
+  "simon_says.prefix_simon_said": {
+    "sounds": [
+      {
+        "name": "arcade:simon_voice.prefix_simon_said",
+        "type": "event"
+      }
+    ]
+  },
+  "simon_says.prefix_simon_say": {
+    "sounds": [
+      {
+        "name": "arcade:simon_voice.prefix_simon_say",
+        "type": "event"
+      }
+    ]
+  },
+  "simon_says.prefix_simon_says": {
+    "sounds": [
+      {
+        "name": "arcade:simon_voice.prefix_simon_says",
+        "type": "event"
+      }
+    ]
+  },
+  "simon_says.prefix_simon_stays": {
+    "sounds": [
+      {
+        "name": "arcade:simon_voice.prefix_simon_stays",
+        "type": "event"
+      }
+    ]
+  },
+  "simon_says.prefix_simon_tells_you_to": {
+    "sounds": [
+      {
+        "name": "arcade:simon_voice.prefix_simon_tells_you_to",
+        "type": "event"
+      }
+    ]
+  },
+  "simon_says.prefix_simon_thinks_you_should": {
+    "sounds": [
+      {
+        "name": "arcade:simon_voice.prefix_simon_thinks_you_should",
+        "type": "event"
+      }
+    ]
+  },
+  "simon_says.prefix_simon_wants_you_to": {
+    "sounds": [
+      {
+        "name": "arcade:simon_voice.prefix_simon_wants_you_to",
+        "type": "event"
+      }
+    ]
+  },
+  "simon_says.prefix_simon_would_say": {
+    "sounds": [
+      {
+        "name": "arcade:simon_voice.prefix_simon_would_say",
+        "type": "event"
+      }
+    ]
+  },
+  "simon_says.prefix_simone_says": {
+    "sounds": [
+      {
+        "name": "arcade:simon_voice.prefix_simone_says",
+        "type": "event"
+      }
+    ]
+  },
+  "simon_says.prefix_the_command_is": {
+    "sounds": [
+      {
+        "name": "arcade:simon_voice.prefix_the_command_is",
+        "type": "event"
+      }
+    ]
+  },
+  "simon_says.prefix_ximon_says": {
+    "sounds": [
+      {
+        "name": "arcade:simon_voice.prefix_ximon_says",
+        "type": "event"
+      }
+    ]
+  },
+  "simon_says.too_slow": {
+    "sounds": [
+      {
+        "name": "arcade:simon_voice.too_slow",
+        "type": "event"
+      }
+    ]
+  },
+  "simon_says.word_and": {
+    "sounds": [
+      {
+        "name": "arcade:simon_voice.word_and",
+        "type": "event"
+      }
+    ]
+  },
+  "simon_says.word_then": {
+    "sounds": [
+      {
+        "name": "arcade:simon_voice.word_then",
+        "type": "event"
+      }
+    ]
+  },
+  "simon_says.wrong": {
+    "sounds": [
+      {
+        "name": "arcade:simon_voice.wrong",
+        "type": "event"
+      }
+    ]
+  },
+  "simon_says.you_win": {
+    "sounds": [
+      {
+        "name": "arcade:simon_voice.you_win",
+        "type": "event"
+      }
+    ]
+  }
+}

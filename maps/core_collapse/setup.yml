@@ -1,0 +1,16 @@
+# Containment Cell Omega - setup data for Arcade (core_collapse)
+# Coordinates are block coordinates relative to the paste origin: the arena centre at feet height,
+# i.e. where you stand when you run //paste. Points are [x, y, z, yaw, pitch] (stand on that block),
+# regions are [x1, y1, z1, x2, y2, z2] (inclusive). To get an arenas.yml entry for a pasted copy:
+#   python maps/tools/place.py core_collapse <world> <x> <y> <z>   (the block you pasted at)
+arena-id: core_collapse_01
+game: core_collapse
+schematic: core_collapse_01.schem
+size: [53, 34, 53]   # width (x), height (y), length (z)
+origin: [0, 0, 0]
+center: [0, 0, 0, 0.0, 0.0]
+bounds: [-18, -2, -18, 18, 10, 18]
+spectator: [0, 10, -22, 0.0, 25.0]
+options:
+  floor-radius: 18.0
+# Wizard: /minigame setup create core_collapse core_collapse_01 - then follow the steps using the points above.

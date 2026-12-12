@@ -1,0 +1,28 @@
+# The Command Theatre - setup data for Arcade (simon_says)
+# Coordinates are block coordinates relative to the paste origin: the arena centre at feet height,
+# i.e. where you stand when you run //paste. Points are [x, y, z, yaw, pitch] (stand on that block),
+# regions are [x1, y1, z1, x2, y2, z2] (inclusive). To get an arenas.yml entry for a pasted copy:
+#   python maps/tools/place.py simon_says <world> <x> <y> <z>   (the block you pasted at)
+arena-id: simon_says_01
+game: simon_says
+schematic: simon_says_01.schem
+size: [45, 23, 45]   # width (x), height (y), length (z)
+origin: [0, 0, 0]
+center: [0, 0, 0, 0.0, 0.0]
+bounds: [-14, -2, -14, 14, 12, 14]
+spectator: [0, 6, -16, 0.0, 25.0]
+points:
+  simon:
+    - [0, 7, 0, 0.0, 0.0]
+regions:
+  tile_red:
+    - [8, -1, 8, 12, -1, 12]
+  tile_blue:
+    - [-12, -1, 8, -8, -1, 12]
+  tile_green:
+    - [-12, -1, -12, -8, -1, -8]
+  tile_yellow:
+    - [8, -1, -12, 12, -1, -8]
+options:
+  circle-radius: 4.0
+# Wizard: /minigame setup create simon_says simon_says_01 - then follow the steps using the points above.

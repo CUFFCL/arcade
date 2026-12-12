@@ -1,0 +1,31 @@
+# Arcade - listening to arcade events from Skript.
+#
+# Needs the skript-reflect addon, which lets Skript listen to any plugin's events.
+# Without it, use arcade-rewards.sk instead (it needs no addon).
+#
+# Every event is listed in docs/SKRIPT_INTEGRATION.md with its methods.
+
+import:
+    com.cuffcl.arcade.api.event.ArcadePlayerWinEvent
+    com.cuffcl.arcade.api.event.ArcadeMatchEndEvent
+    com.cuffcl.arcade.api.event.ArcadeArenaSelectedEvent
+    com.cuffcl.arcade.api.event.ArcadeRewardActionEvent
+
+# Someone won: announce it and keep a count
+on ArcadePlayerWinEvent:
+    set {_name} to event.winnerName()
+    set {_game} to event.session().gameDisplayName()
+    broadcast "&6%{_name}% &ewon &6%{_game}%&e!"
+    add 1 to {arcade::wins::%{_name}%}
+
+# The arena for a match was chosen
+on ArcadeArenaSelectedEvent:
+    send "Arcade: %event.session().gameId()% on %event.arenaId()% with %event.players()% players" to console
+
+# A Reward Studio custom action, handled here instead of through /arcadehook.
+# Call event.handled() so the arcade records it as delivered.
+on ArcadeRewardActionEvent:
+    if event.action() is "vip_crate":
+        if event.isTest() is false:
+            execute console command "crate key give %event.playerName()% vip 1"
+        event.handled()

@@ -1,0 +1,175 @@
+# ---------------------------------------------------------------------------
+#  Arcade - main configuration
+#  Invalid values are reported in the console on startup and replaced by the
+#  default shown here. /minigame reload re-reads this file; running events keep
+#  the settings they started with.
+# ---------------------------------------------------------------------------
+
+branding:
+  # Shown in menus, sidebars and chat.
+  name: "ARCADE"
+  # Headline of event invitations.
+  event-title: "ARCADE EVENT"
+  # Chat prefix (MiniMessage).
+  prefix: "<gradient:#ffb347:#ff5e62><bold>ARCADE</bold></gradient> <dark_gray>»</dark_gray> "
+
+# Extra console logging for troubleshooting. Keep false in production.
+debug: false
+
+scheduler:
+  # Start events automatically.
+  enabled: true
+  # A random delay between these two values is used before the next event.
+  min-interval-minutes: 10
+  max-interval-minutes: 20
+  # Do not start automatic events with fewer players online.
+  min-online-players: 4
+  # How many recent games are remembered to avoid repeats.
+  history-size: 3
+  # Weight multiplier for recently played games (0 = never repeat while others exist, 1 = no penalty).
+  repeat-penalty: 0.15
+
+queue:
+  # How long an invitation stays open.
+  duration-seconds: 30
+  # Seconds before the start at which a reminder is broadcast.
+  reminder-seconds: [15, 5]
+  # If not enough players joined, extend the queue once by this many seconds.
+  extension-seconds: 15
+  max-extensions: 1
+  broadcast-invitation: true
+  # Only invite/allow joining from these worlds (empty = all worlds).
+  allowed-worlds: []
+  # Never invite/allow joining from these worlds.
+  blocked-worlds: []
+  # Refuse joining while falling, burning or standing in lava.
+  deny-while-falling: true
+  show-boss-bar: true
+
+session:
+  # Concurrent automatic/forced events (staff test sessions do not count).
+  max-concurrent: 1
+  # Longest wait for every client to load the arena before the intro. Players are ready once their
+  # client reports it finished loading (usually 1-4 s); the intro starts as soon as everyone is,
+  # and never later than this.
+  loading-max-seconds: 10
+  countdown-seconds: 5
+  # How long the victory screen is shown before players return.
+  results-seconds: 6
+  # Absolute match time limit. Games use overtime well before this.
+  hard-cap-seconds: 300
+  preparing-timeout-seconds: 10
+  restore-timeout-seconds: 15
+  # Ticks a player's client gets to settle after it reported the arena loaded.
+  minimum-ready-ticks: 10
+  # Once everyone is loaded (or loading timed out) the session waits this long, together, before
+  # the intro starts.
+  sync-pause-ticks: 10
+
+# Automatic arena choice (docs/SMART_ARENA_SYSTEM.md). The queue stays open with one arena held; when it
+# closes the player count is final and the best free arena for it is chosen. Nobody moves arena after that.
+arena-selection:
+  # false: the arena is picked when the queue opens and kept, whatever the player count (capacity still applies).
+  enabled: true
+  # Do not pick the arena last played for this game while another suitable one is free.
+  avoid-repeating-last-arena: true
+  # Allow /minigame start <game> <arena> and /minigame arena select. Arena tests (/minigame setup test) always work.
+  allow-manual-override: true
+  # When no arena has its minimum met, but some can hold everyone:
+  #   BEST_COMPATIBLE - use the closest one (four players on a MEDIUM arena when no SMALL arena exists)
+  #   STRICT          - do not start the event
+  # An arena's maximum is never exceeded under either setting.
+  missing-size-policy: BEST_COMPATIBLE
+  #   CAPACITY_AND_SIZE - arenas of the size that fits the player count first, then the nearest size
+  #   CAPACITY_ONLY     - every arena whose capacity fits counts the same
+  selection-strategy: CAPACITY_AND_SIZE
+  # How many arenas per game are remembered, and the weight multiplier for those (0 = avoid, 1 = no penalty).
+  history-size: 3
+  repeat-penalty: 0.25
+  # Tell players which arena was chosen.
+  announce-arena: true
+  # The player counts each size stands for, unless an arena or a game (games.yml) says otherwise.
+  default-size-ranges:
+    SMALL:
+      min-players: 2
+      max-players: 6
+    MEDIUM:
+      min-players: 7
+      max-players: 14
+    LARGE:
+      min-players: 15
+      max-players: 30
+
+latency:
+  # Extra reaction time granted to laggy players, capped so high ping is never an advantage.
+  max-compensation-ms: 150
+
+cinematics:
+  enabled: true
+  # Intros play every match for everyone; only a skip vote (below) skips one. (The old default-mode
+  # setting, which let players see each intro only the first time, is no longer used.)
+  # Share of the players in the match that must vote to skip an intro (rounded up, at least one):
+  # 0.5 means 1 of 2, 2 of 3, 2 of 4, 3 of 5, 5 of 10. Players can vote from loading onwards.
+  skip-threshold: 0.5
+  # Sneak twice within this window to vote skip.
+  double-sneak-window-ms: 450
+  # Ride a smooth camera during intros (false = stay at spawn and watch the scene).
+  camera: true
+  # Longest an intro may run (each game's intro is 11-16 seconds).
+  max-seconds: 18
+  # Ticks the camera holds still on the first shot before the intro starts, so every client has
+  # the scene rendered and the intro begins at the same moment for everyone.
+  pre-roll-ticks: 15
+
+effects:
+  # Default visual profile for new players: LOW, NORMAL or HIGH.
+  default-profile: NORMAL
+  # Maximum particles a session may emit per tick (critical gameplay particles always pass).
+  particle-budget-per-tick: 120
+  # Hard cap of display entities per session.
+  max-display-entities: 160
+
+performance:
+  # Visual quality of decorative effects: LOW, BALANCED or HIGH. Gameplay, warnings and hit detection
+  # are identical on every level; only extra particles and optional sounds change.
+  profile: BALANCED
+  # Lower the quality by one level while the server is struggling, and raise it again afterwards.
+  adaptive: true
+  # Average tick time (ms) that counts as struggling, and the time that counts as recovered.
+  adaptive-mspt-high: 40
+  adaptive-mspt-recover: 25
+  # Seconds the tick time must stay high before the level drops (twice as long to recover).
+  adaptive-seconds: 10
+  # Seconds to wait after a change before the next one, so the level never flickers.
+  adaptive-hold-seconds: 60
+
+guards:
+  # Commands participants may use during an event (without the slash).
+  allowed-commands: [minigame, mg, minigames, join, event, msg, tell, w, r, reply, helpop]
+  # When another plugin/command teleports a participant away:
+  #   LEAVE_MATCH - they forfeit, get their own state back and keep the new destination
+  #   CANCEL      - the teleport is cancelled
+  external-teleport-policy: LEAVE_MATCH
+  # How far spectators may fly outside the arena bounds.
+  spectator-bounds-margin: 12
+
+storage:
+  # SQLITE (default, zero setup), MYSQL (also MariaDB) or MEMORY (testing only, nothing persists).
+  type: SQLITE
+  sqlite-file: arcade.db
+  table-prefix: arcade_
+  # Seconds between saves of changed player profiles.
+  autosave-seconds: 60
+  mysql:
+    host: localhost
+    port: 3306
+    database: arcade
+    username: arcade
+    password: ""
+    use-ssl: false
+
+commands:
+  # Extra aliases for /join (in addition to /join and /minigame join).
+  join-aliases: [event]
+  # Extra aliases for the /minigames menu.
+  menu-aliases: [arcade, events]

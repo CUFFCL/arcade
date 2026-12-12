@@ -1,0 +1,1566 @@
+{
+  "events": {
+    "arcade.countdown": {
+      "alias": "global.countdown",
+      "ticks": 4,
+      "variants": 1
+    },
+    "arcade.go": {
+      "alias": "global.go",
+      "ticks": 15,
+      "variants": 1
+    },
+    "arcade.invite": {
+      "alias": "global.invite",
+      "ticks": 13,
+      "variants": 1
+    },
+    "arcade.overtime": {
+      "alias": "global.overtime",
+      "ticks": 32,
+      "variants": 1
+    },
+    "arcade.stinger": {
+      "alias": "global.cinematic_start",
+      "ticks": 42,
+      "variants": 1
+    },
+    "arcade.victory": {
+      "alias": "global.victory",
+      "ticks": 49,
+      "variants": 1
+    },
+    "beacon_blitz.capture": {
+      "ticks": 2,
+      "variants": 1
+    },
+    "beacon_blitz.capture_complete": {
+      "ticks": 11,
+      "variants": 1
+    },
+    "beacon_blitz.contested": {
+      "ticks": 6,
+      "variants": 1
+    },
+    "blast_ball.boom": {
+      "ticks": 29,
+      "variants": 1
+    },
+    "blast_ball.deflect": {
+      "ticks": 15,
+      "variants": 1
+    },
+    "blast_ball.incoming": {
+      "ticks": 5,
+      "variants": 1
+    },
+    "blast_ball.speed_up": {
+      "ticks": 7,
+      "variants": 1
+    },
+    "blast_ball.whoosh": {
+      "ticks": 9,
+      "variants": 1
+    },
+    "core.charge": {
+      "alias": "core_collapse.charge",
+      "ticks": 28,
+      "variants": 1
+    },
+    "core_collapse.charge": {
+      "ticks": 28,
+      "variants": 1
+    },
+    "core_collapse.escalation": {
+      "ticks": 21,
+      "variants": 1
+    },
+    "core_collapse.wave": {
+      "ticks": 26,
+      "variants": 1
+    },
+    "global.cinematic_start": {
+      "ticks": 42,
+      "variants": 1
+    },
+    "global.countdown": {
+      "ticks": 4,
+      "variants": 1
+    },
+    "global.elimination": {
+      "ticks": 15,
+      "variants": 1
+    },
+    "global.final_phase": {
+      "ticks": 27,
+      "variants": 1
+    },
+    "global.go": {
+      "ticks": 15,
+      "variants": 1
+    },
+    "global.invite": {
+      "ticks": 13,
+      "variants": 1
+    },
+    "global.loading_done": {
+      "ticks": 8,
+      "variants": 1
+    },
+    "global.overtime": {
+      "ticks": 32,
+      "variants": 1
+    },
+    "global.return_home": {
+      "ticks": 20,
+      "variants": 1
+    },
+    "global.victory": {
+      "ticks": 49,
+      "variants": 1
+    },
+    "hexfall.crack": {
+      "ticks": 3,
+      "variants": 1
+    },
+    "hexfall.double_jump": {
+      "ticks": 5,
+      "variants": 1
+    },
+    "hexfall.fade": {
+      "ticks": 3,
+      "variants": 1
+    },
+    "hexfall.fall": {
+      "ticks": 10,
+      "variants": 1
+    },
+    "hot_potato.explode": {
+      "ticks": 26,
+      "variants": 1
+    },
+    "hot_potato.final_warning": {
+      "ticks": 13,
+      "variants": 1
+    },
+    "hot_potato.fuse": {
+      "ticks": 2,
+      "variants": 1
+    },
+    "hot_potato.pass": {
+      "ticks": 4,
+      "variants": 1
+    },
+    "hot_potato.receive": {
+      "ticks": 7,
+      "variants": 1
+    },
+    "meteor_panic.impact": {
+      "ticks": 32,
+      "variants": 1
+    },
+    "meteor_panic.warning": {
+      "ticks": 11,
+      "variants": 1
+    },
+    "meteor_panic.whistle": {
+      "ticks": 26,
+      "variants": 1
+    },
+    "potato.explode": {
+      "alias": "hot_potato.explode",
+      "ticks": 26,
+      "variants": 1
+    },
+    "pulse_tiles.drop": {
+      "ticks": 12,
+      "variants": 1
+    },
+    "pulse_tiles.push": {
+      "ticks": 6,
+      "variants": 1
+    },
+    "pulse_tiles.push_ready": {
+      "ticks": 4,
+      "variants": 1
+    },
+    "pulse_tiles.reveal": {
+      "ticks": 6,
+      "variants": 1
+    },
+    "pulse_tiles.safe": {
+      "ticks": 3,
+      "variants": 1
+    },
+    "rift_run.enter": {
+      "ticks": 13,
+      "variants": 1
+    },
+    "rift_run.pulse": {
+      "ticks": 10,
+      "variants": 1
+    },
+    "rift_run.spawn": {
+      "ticks": 20,
+      "variants": 1
+    },
+    "rift_run.wrong": {
+      "ticks": 24,
+      "variants": 1
+    },
+    "simon.activate": {
+      "alias": "simon_says.activate",
+      "ticks": 34,
+      "variants": 1
+    },
+    "simon.ambience": {
+      "alias": "simon_says.ambience",
+      "ticks": 120,
+      "variants": 1
+    },
+    "simon.correct": {
+      "alias": "simon_says.correct",
+      "ticks": 6,
+      "variants": 1
+    },
+    "simon.difficulty_hit": {
+      "alias": "simon_says.difficulty_hit",
+      "ticks": 32,
+      "variants": 1
+    },
+    "simon.difficulty_swell": {
+      "alias": "simon_says.difficulty_swell",
+      "ticks": 32,
+      "variants": 1
+    },
+    "simon.heartbeat": {
+      "alias": "simon_says.heartbeat",
+      "ticks": 8,
+      "variants": 1
+    },
+    "simon.wrong_buzz": {
+      "alias": "simon_says.wrong_buzz",
+      "ticks": 8,
+      "variants": 1
+    },
+    "simon_says.activate": {
+      "ticks": 34,
+      "variants": 1
+    },
+    "simon_says.ambience": {
+      "ticks": 120,
+      "variants": 1
+    },
+    "simon_says.cmd_do_not_move_until_green": {
+      "alias": "simon_voice.cmd_do_not_move_until_green",
+      "ticks": 35,
+      "variants": 1
+    },
+    "simon_says.cmd_enter_the_circle": {
+      "alias": "simon_voice.cmd_enter_the_circle",
+      "ticks": 24,
+      "variants": 1
+    },
+    "simon_says.cmd_enter_the_marked_zone": {
+      "alias": "simon_voice.cmd_enter_the_marked_zone",
+      "ticks": 29,
+      "variants": 1
+    },
+    "simon_says.cmd_face_away_from_the_center": {
+      "alias": "simon_voice.cmd_face_away_from_the_center",
+      "ticks": 33,
+      "variants": 1
+    },
+    "simon_says.cmd_face_the_center": {
+      "alias": "simon_voice.cmd_face_the_center",
+      "ticks": 24,
+      "variants": 1
+    },
+    "simon_says.cmd_freeze": {
+      "alias": "simon_voice.cmd_freeze",
+      "ticks": 18,
+      "variants": 1
+    },
+    "simon_says.cmd_go_to_the_color_i_told_you_to_remember": {
+      "alias": "simon_voice.cmd_go_to_the_color_i_told_you_to_remember",
+      "ticks": 49,
+      "variants": 1
+    },
+    "simon_says.cmd_jump": {
+      "alias": "simon_voice.cmd_jump",
+      "ticks": 19,
+      "variants": 1
+    },
+    "simon_says.cmd_jump_sneak_jump": {
+      "alias": "simon_voice.cmd_jump_sneak_jump",
+      "ticks": 27,
+      "variants": 1
+    },
+    "simon_says.cmd_jump_three_times": {
+      "alias": "simon_voice.cmd_jump_three_times",
+      "ticks": 28,
+      "variants": 1
+    },
+    "simon_says.cmd_jump_twice": {
+      "alias": "simon_voice.cmd_jump_twice",
+      "ticks": 23,
+      "variants": 1
+    },
+    "simon_says.cmd_leave_the_circle": {
+      "alias": "simon_voice.cmd_leave_the_circle",
+      "ticks": 23,
+      "variants": 1
+    },
+    "simon_says.cmd_leave_the_marked_zone": {
+      "alias": "simon_voice.cmd_leave_the_marked_zone",
+      "ticks": 28,
+      "variants": 1
+    },
+    "simon_says.cmd_look_at_simon": {
+      "alias": "simon_voice.cmd_look_at_simon",
+      "ticks": 22,
+      "variants": 1
+    },
+    "simon_says.cmd_look_away_from_simon": {
+      "alias": "simon_voice.cmd_look_away_from_simon",
+      "ticks": 29,
+      "variants": 1
+    },
+    "simon_says.cmd_look_down": {
+      "alias": "simon_voice.cmd_look_down",
+      "ticks": 20,
+      "variants": 1
+    },
+    "simon_says.cmd_look_left": {
+      "alias": "simon_voice.cmd_look_left",
+      "ticks": 20,
+      "variants": 1
+    },
+    "simon_says.cmd_look_right": {
+      "alias": "simon_voice.cmd_look_right",
+      "ticks": 19,
+      "variants": 1
+    },
+    "simon_says.cmd_look_up": {
+      "alias": "simon_voice.cmd_look_up",
+      "ticks": 17,
+      "variants": 1
+    },
+    "simon_says.cmd_move": {
+      "alias": "simon_voice.cmd_move",
+      "ticks": 16,
+      "variants": 1
+    },
+    "simon_says.cmd_move_backward": {
+      "alias": "simon_voice.cmd_move_backward",
+      "ticks": 23,
+      "variants": 1
+    },
+    "simon_says.cmd_move_forward": {
+      "alias": "simon_voice.cmd_move_forward",
+      "ticks": 26,
+      "variants": 1
+    },
+    "simon_says.cmd_move_left": {
+      "alias": "simon_voice.cmd_move_left",
+      "ticks": 19,
+      "variants": 1
+    },
+    "simon_says.cmd_move_only_while_the_sound_plays": {
+      "alias": "simon_voice.cmd_move_only_while_the_sound_plays",
+      "ticks": 42,
+      "variants": 1
+    },
+    "simon_says.cmd_move_right": {
+      "alias": "simon_voice.cmd_move_right",
+      "ticks": 19,
+      "variants": 1
+    },
+    "simon_says.cmd_move_then_freeze": {
+      "alias": "simon_voice.cmd_move_then_freeze",
+      "ticks": 27,
+      "variants": 1
+    },
+    "simon_says.cmd_move_to_the_center": {
+      "alias": "simon_voice.cmd_move_to_the_center",
+      "ticks": 26,
+      "variants": 1
+    },
+    "simon_says.cmd_move_to_the_edge": {
+      "alias": "simon_voice.cmd_move_to_the_edge",
+      "ticks": 25,
+      "variants": 1
+    },
+    "simon_says.cmd_punch": {
+      "alias": "simon_voice.cmd_punch",
+      "ticks": 15,
+      "variants": 1
+    },
+    "simon_says.cmd_punch_the_air": {
+      "alias": "simon_voice.cmd_punch_the_air",
+      "ticks": 22,
+      "variants": 1
+    },
+    "simon_says.cmd_punch_the_air_three_times": {
+      "alias": "simon_voice.cmd_punch_the_air_three_times",
+      "ticks": 33,
+      "variants": 1
+    },
+    "simon_says.cmd_punch_the_air_twice": {
+      "alias": "simon_voice.cmd_punch_the_air_twice",
+      "ticks": 29,
+      "variants": 1
+    },
+    "simon_says.cmd_punch_three_times": {
+      "alias": "simon_voice.cmd_punch_three_times",
+      "ticks": 26,
+      "variants": 1
+    },
+    "simon_says.cmd_punch_twice": {
+      "alias": "simon_voice.cmd_punch_twice",
+      "ticks": 22,
+      "variants": 1
+    },
+    "simon_says.cmd_remember_blue": {
+      "alias": "simon_voice.cmd_remember_blue",
+      "ticks": 24,
+      "variants": 1
+    },
+    "simon_says.cmd_remember_cyan": {
+      "alias": "simon_voice.cmd_remember_cyan",
+      "ticks": 24,
+      "variants": 1
+    },
+    "simon_says.cmd_remember_green": {
+      "alias": "simon_voice.cmd_remember_green",
+      "ticks": 23,
+      "variants": 1
+    },
+    "simon_says.cmd_remember_orange": {
+      "alias": "simon_voice.cmd_remember_orange",
+      "ticks": 26,
+      "variants": 1
+    },
+    "simon_says.cmd_remember_purple": {
+      "alias": "simon_voice.cmd_remember_purple",
+      "ticks": 26,
+      "variants": 1
+    },
+    "simon_says.cmd_remember_red": {
+      "alias": "simon_voice.cmd_remember_red",
+      "ticks": 23,
+      "variants": 1
+    },
+    "simon_says.cmd_remember_slot_1": {
+      "alias": "simon_voice.cmd_remember_slot_1",
+      "ticks": 28,
+      "variants": 1
+    },
+    "simon_says.cmd_remember_slot_2": {
+      "alias": "simon_voice.cmd_remember_slot_2",
+      "ticks": 28,
+      "variants": 1
+    },
+    "simon_says.cmd_remember_slot_3": {
+      "alias": "simon_voice.cmd_remember_slot_3",
+      "ticks": 29,
+      "variants": 1
+    },
+    "simon_says.cmd_remember_slot_4": {
+      "alias": "simon_voice.cmd_remember_slot_4",
+      "ticks": 29,
+      "variants": 1
+    },
+    "simon_says.cmd_remember_slot_5": {
+      "alias": "simon_voice.cmd_remember_slot_5",
+      "ticks": 30,
+      "variants": 1
+    },
+    "simon_says.cmd_remember_slot_6": {
+      "alias": "simon_voice.cmd_remember_slot_6",
+      "ticks": 29,
+      "variants": 1
+    },
+    "simon_says.cmd_remember_slot_7": {
+      "alias": "simon_voice.cmd_remember_slot_7",
+      "ticks": 29,
+      "variants": 1
+    },
+    "simon_says.cmd_remember_slot_8": {
+      "alias": "simon_voice.cmd_remember_slot_8",
+      "ticks": 28,
+      "variants": 1
+    },
+    "simon_says.cmd_remember_slot_9": {
+      "alias": "simon_voice.cmd_remember_slot_9",
+      "ticks": 28,
+      "variants": 1
+    },
+    "simon_says.cmd_remember_white": {
+      "alias": "simon_voice.cmd_remember_white",
+      "ticks": 23,
+      "variants": 1
+    },
+    "simon_says.cmd_remember_yellow": {
+      "alias": "simon_voice.cmd_remember_yellow",
+      "ticks": 24,
+      "variants": 1
+    },
+    "simon_says.cmd_right_click": {
+      "alias": "simon_voice.cmd_right_click",
+      "ticks": 20,
+      "variants": 1
+    },
+    "simon_says.cmd_right_click_three_times": {
+      "alias": "simon_voice.cmd_right_click_three_times",
+      "ticks": 32,
+      "variants": 1
+    },
+    "simon_says.cmd_right_click_twice": {
+      "alias": "simon_voice.cmd_right_click_twice",
+      "ticks": 26,
+      "variants": 1
+    },
+    "simon_says.cmd_select_slot_1": {
+      "alias": "simon_voice.cmd_select_slot_1",
+      "ticks": 27,
+      "variants": 1
+    },
+    "simon_says.cmd_select_slot_2": {
+      "alias": "simon_voice.cmd_select_slot_2",
+      "ticks": 28,
+      "variants": 1
+    },
+    "simon_says.cmd_select_slot_3": {
+      "alias": "simon_voice.cmd_select_slot_3",
+      "ticks": 28,
+      "variants": 1
+    },
+    "simon_says.cmd_select_slot_4": {
+      "alias": "simon_voice.cmd_select_slot_4",
+      "ticks": 29,
+      "variants": 1
+    },
+    "simon_says.cmd_select_slot_5": {
+      "alias": "simon_voice.cmd_select_slot_5",
+      "ticks": 29,
+      "variants": 1
+    },
+    "simon_says.cmd_select_slot_6": {
+      "alias": "simon_voice.cmd_select_slot_6",
+      "ticks": 28,
+      "variants": 1
+    },
+    "simon_says.cmd_select_slot_7": {
+      "alias": "simon_voice.cmd_select_slot_7",
+      "ticks": 29,
+      "variants": 1
+    },
+    "simon_says.cmd_select_slot_8": {
+      "alias": "simon_voice.cmd_select_slot_8",
+      "ticks": 26,
+      "variants": 1
+    },
+    "simon_says.cmd_select_slot_9": {
+      "alias": "simon_voice.cmd_select_slot_9",
+      "ticks": 28,
+      "variants": 1
+    },
+    "simon_says.cmd_select_the_slot_i_told_you_to_remember": {
+      "alias": "simon_voice.cmd_select_the_slot_i_told_you_to_remember",
+      "ticks": 50,
+      "variants": 1
+    },
+    "simon_says.cmd_sneak": {
+      "alias": "simon_voice.cmd_sneak",
+      "ticks": 17,
+      "variants": 1
+    },
+    "simon_says.cmd_sneak_three_times": {
+      "alias": "simon_voice.cmd_sneak_three_times",
+      "ticks": 29,
+      "variants": 1
+    },
+    "simon_says.cmd_sneak_twice": {
+      "alias": "simon_voice.cmd_sneak_twice",
+      "ticks": 23,
+      "variants": 1
+    },
+    "simon_says.cmd_sneak_until_the_bell": {
+      "alias": "simon_voice.cmd_sneak_until_the_bell",
+      "ticks": 29,
+      "variants": 1
+    },
+    "simon_says.cmd_sprint": {
+      "alias": "simon_voice.cmd_sprint",
+      "ticks": 18,
+      "variants": 1
+    },
+    "simon_says.cmd_sprint_three_times": {
+      "alias": "simon_voice.cmd_sprint_three_times",
+      "ticks": 27,
+      "variants": 1
+    },
+    "simon_says.cmd_sprint_twice": {
+      "alias": "simon_voice.cmd_sprint_twice",
+      "ticks": 22,
+      "variants": 1
+    },
+    "simon_says.cmd_stand_inside_the_ring": {
+      "alias": "simon_voice.cmd_stand_inside_the_ring",
+      "ticks": 30,
+      "variants": 1
+    },
+    "simon_says.cmd_stand_on_blue": {
+      "alias": "simon_voice.cmd_stand_on_blue",
+      "ticks": 24,
+      "variants": 1
+    },
+    "simon_says.cmd_stand_on_cyan": {
+      "alias": "simon_voice.cmd_stand_on_cyan",
+      "ticks": 26,
+      "variants": 1
+    },
+    "simon_says.cmd_stand_on_green": {
+      "alias": "simon_voice.cmd_stand_on_green",
+      "ticks": 25,
+      "variants": 1
+    },
+    "simon_says.cmd_stand_on_orange": {
+      "alias": "simon_voice.cmd_stand_on_orange",
+      "ticks": 27,
+      "variants": 1
+    },
+    "simon_says.cmd_stand_on_purple": {
+      "alias": "simon_voice.cmd_stand_on_purple",
+      "ticks": 26,
+      "variants": 1
+    },
+    "simon_says.cmd_stand_on_red": {
+      "alias": "simon_voice.cmd_stand_on_red",
+      "ticks": 23,
+      "variants": 1
+    },
+    "simon_says.cmd_stand_on_white": {
+      "alias": "simon_voice.cmd_stand_on_white",
+      "ticks": 24,
+      "variants": 1
+    },
+    "simon_says.cmd_stand_on_yellow": {
+      "alias": "simon_voice.cmd_stand_on_yellow",
+      "ticks": 24,
+      "variants": 1
+    },
+    "simon_says.cmd_stand_outside_the_ring": {
+      "alias": "simon_voice.cmd_stand_outside_the_ring",
+      "ticks": 30,
+      "variants": 1
+    },
+    "simon_says.cmd_stand_still": {
+      "alias": "simon_voice.cmd_stand_still",
+      "ticks": 21,
+      "variants": 1
+    },
+    "simon_says.cmd_stay_off_blue": {
+      "alias": "simon_voice.cmd_stay_off_blue",
+      "ticks": 24,
+      "variants": 1
+    },
+    "simon_says.cmd_stay_off_cyan": {
+      "alias": "simon_voice.cmd_stay_off_cyan",
+      "ticks": 26,
+      "variants": 1
+    },
+    "simon_says.cmd_stay_off_green": {
+      "alias": "simon_voice.cmd_stay_off_green",
+      "ticks": 25,
+      "variants": 1
+    },
+    "simon_says.cmd_stay_off_orange": {
+      "alias": "simon_voice.cmd_stay_off_orange",
+      "ticks": 26,
+      "variants": 1
+    },
+    "simon_says.cmd_stay_off_purple": {
+      "alias": "simon_voice.cmd_stay_off_purple",
+      "ticks": 25,
+      "variants": 1
+    },
+    "simon_says.cmd_stay_off_red": {
+      "alias": "simon_voice.cmd_stay_off_red",
+      "ticks": 24,
+      "variants": 1
+    },
+    "simon_says.cmd_stay_off_white": {
+      "alias": "simon_voice.cmd_stay_off_white",
+      "ticks": 24,
+      "variants": 1
+    },
+    "simon_says.cmd_stay_off_yellow": {
+      "alias": "simon_voice.cmd_stay_off_yellow",
+      "ticks": 25,
+      "variants": 1
+    },
+    "simon_says.cmd_stop_moving": {
+      "alias": "simon_voice.cmd_stop_moving",
+      "ticks": 22,
+      "variants": 1
+    },
+    "simon_says.cmd_stop_sneaking": {
+      "alias": "simon_voice.cmd_stop_sneaking",
+      "ticks": 24,
+      "variants": 1
+    },
+    "simon_says.cmd_stop_sprinting": {
+      "alias": "simon_voice.cmd_stop_sprinting",
+      "ticks": 24,
+      "variants": 1
+    },
+    "simon_says.cmd_switch_hotbar_slot": {
+      "alias": "simon_voice.cmd_switch_hotbar_slot",
+      "ticks": 31,
+      "variants": 1
+    },
+    "simon_says.cmd_switch_hotbar_slot_three_times": {
+      "alias": "simon_voice.cmd_switch_hotbar_slot_three_times",
+      "ticks": 44,
+      "variants": 1
+    },
+    "simon_says.cmd_switch_hotbar_slot_twice": {
+      "alias": "simon_voice.cmd_switch_hotbar_slot_twice",
+      "ticks": 38,
+      "variants": 1
+    },
+    "simon_says.cmd_turn_around": {
+      "alias": "simon_voice.cmd_turn_around",
+      "ticks": 21,
+      "variants": 1
+    },
+    "simon_says.correct": {
+      "ticks": 6,
+      "variants": 1
+    },
+    "simon_says.difficulty_hit": {
+      "ticks": 32,
+      "variants": 1
+    },
+    "simon_says.difficulty_increased": {
+      "alias": "simon_voice.difficulty_increased",
+      "ticks": 36,
+      "variants": 1
+    },
+    "simon_says.difficulty_swell": {
+      "ticks": 32,
+      "variants": 1
+    },
+    "simon_says.easy": {
+      "alias": "simon_voice.easy",
+      "ticks": 15,
+      "variants": 1
+    },
+    "simon_says.eliminated": {
+      "alias": "simon_voice.eliminated",
+      "ticks": 22,
+      "variants": 1
+    },
+    "simon_says.final_round": {
+      "alias": "simon_voice.final_round",
+      "ticks": 25,
+      "variants": 1
+    },
+    "simon_says.get_ready": {
+      "alias": "simon_voice.get_ready",
+      "ticks": 18,
+      "variants": 1
+    },
+    "simon_says.good": {
+      "alias": "simon_voice.good",
+      "ticks": 14,
+      "variants": 1
+    },
+    "simon_says.hard": {
+      "alias": "simon_voice.hard",
+      "ticks": 16,
+      "variants": 1
+    },
+    "simon_says.heartbeat": {
+      "ticks": 8,
+      "variants": 1
+    },
+    "simon_says.intro": {
+      "alias": "simon_voice.intro",
+      "ticks": 77,
+      "variants": 1
+    },
+    "simon_says.let_the_games_begin": {
+      "alias": "simon_voice.let_the_games_begin",
+      "ticks": 33,
+      "variants": 1
+    },
+    "simon_says.nightmare": {
+      "alias": "simon_voice.nightmare",
+      "ticks": 20,
+      "variants": 1
+    },
+    "simon_says.normal": {
+      "alias": "simon_voice.normal",
+      "ticks": 16,
+      "variants": 1
+    },
+    "simon_says.prefix_captain_simon_says": {
+      "alias": "simon_voice.prefix_captain_simon_says",
+      "ticks": 29,
+      "variants": 1
+    },
+    "simon_says.prefix_command": {
+      "alias": "simon_voice.prefix_command",
+      "ticks": 17,
+      "variants": 1
+    },
+    "simon_says.prefix_do_this": {
+      "alias": "simon_voice.prefix_do_this",
+      "ticks": 17,
+      "variants": 1
+    },
+    "simon_says.prefix_limon_says": {
+      "alias": "simon_voice.prefix_limon_says",
+      "ticks": 22,
+      "variants": 1
+    },
+    "simon_says.prefix_listen_up": {
+      "alias": "simon_voice.prefix_listen_up",
+      "ticks": 20,
+      "variants": 1
+    },
+    "simon_says.prefix_mr_simon_says": {
+      "alias": "simon_voice.prefix_mr_simon_says",
+      "ticks": 29,
+      "variants": 1
+    },
+    "simon_says.prefix_please": {
+      "alias": "simon_voice.prefix_please",
+      "ticks": 15,
+      "variants": 1
+    },
+    "simon_says.prefix_quick": {
+      "alias": "simon_voice.prefix_quick",
+      "ticks": 11,
+      "variants": 1
+    },
+    "simon_says.prefix_salmon_says": {
+      "alias": "simon_voice.prefix_salmon_says",
+      "ticks": 22,
+      "variants": 1
+    },
+    "simon_says.prefix_says_simon": {
+      "alias": "simon_voice.prefix_says_simon",
+      "ticks": 21,
+      "variants": 1
+    },
+    "simon_says.prefix_simeon_says": {
+      "alias": "simon_voice.prefix_simeon_says",
+      "ticks": 23,
+      "variants": 1
+    },
+    "simon_says.prefix_simon_asks_you_to": {
+      "alias": "simon_voice.prefix_simon_asks_you_to",
+      "ticks": 28,
+      "variants": 1
+    },
+    "simon_says.prefix_simon_orders": {
+      "alias": "simon_voice.prefix_simon_orders",
+      "ticks": 23,
+      "variants": 1
+    },
+    "simon_says.prefix_simon_plays": {
+      "alias": "simon_voice.prefix_simon_plays",
+      "ticks": 22,
+      "variants": 1
+    },
+    "simon_says.prefix_simon_said": {
+      "alias": "simon_voice.prefix_simon_said",
+      "ticks": 21,
+      "variants": 1
+    },
+    "simon_says.prefix_simon_say": {
+      "alias": "simon_voice.prefix_simon_say",
+      "ticks": 20,
+      "variants": 1
+    },
+    "simon_says.prefix_simon_says": {
+      "alias": "simon_voice.prefix_simon_says",
+      "ticks": 22,
+      "variants": 1
+    },
+    "simon_says.prefix_simon_stays": {
+      "alias": "simon_voice.prefix_simon_stays",
+      "ticks": 23,
+      "variants": 1
+    },
+    "simon_says.prefix_simon_tells_you_to": {
+      "alias": "simon_voice.prefix_simon_tells_you_to",
+      "ticks": 27,
+      "variants": 1
+    },
+    "simon_says.prefix_simon_thinks_you_should": {
+      "alias": "simon_voice.prefix_simon_thinks_you_should",
+      "ticks": 28,
+      "variants": 1
+    },
+    "simon_says.prefix_simon_wants_you_to": {
+      "alias": "simon_voice.prefix_simon_wants_you_to",
+      "ticks": 28,
+      "variants": 1
+    },
+    "simon_says.prefix_simon_would_say": {
+      "alias": "simon_voice.prefix_simon_would_say",
+      "ticks": 22,
+      "variants": 1
+    },
+    "simon_says.prefix_simone_says": {
+      "alias": "simon_voice.prefix_simone_says",
+      "ticks": 22,
+      "variants": 1
+    },
+    "simon_says.prefix_the_command_is": {
+      "alias": "simon_voice.prefix_the_command_is",
+      "ticks": 24,
+      "variants": 1
+    },
+    "simon_says.prefix_ximon_says": {
+      "alias": "simon_voice.prefix_ximon_says",
+      "ticks": 22,
+      "variants": 1
+    },
+    "simon_says.too_slow": {
+      "alias": "simon_voice.too_slow",
+      "ticks": 23,
+      "variants": 1
+    },
+    "simon_says.word_and": {
+      "alias": "simon_voice.word_and",
+      "ticks": 12,
+      "variants": 1
+    },
+    "simon_says.word_then": {
+      "alias": "simon_voice.word_then",
+      "ticks": 14,
+      "variants": 1
+    },
+    "simon_says.wrong": {
+      "alias": "simon_voice.wrong",
+      "ticks": 14,
+      "variants": 1
+    },
+    "simon_says.wrong_buzz": {
+      "ticks": 8,
+      "variants": 1
+    },
+    "simon_says.you_win": {
+      "alias": "simon_voice.you_win",
+      "ticks": 20,
+      "variants": 1
+    },
+    "simon_voice.cmd_do_not_move_until_green": {
+      "ticks": 35,
+      "variants": 1
+    },
+    "simon_voice.cmd_enter_the_circle": {
+      "ticks": 24,
+      "variants": 1
+    },
+    "simon_voice.cmd_enter_the_marked_zone": {
+      "ticks": 29,
+      "variants": 1
+    },
+    "simon_voice.cmd_face_away_from_the_center": {
+      "ticks": 33,
+      "variants": 1
+    },
+    "simon_voice.cmd_face_the_center": {
+      "ticks": 24,
+      "variants": 1
+    },
+    "simon_voice.cmd_freeze": {
+      "ticks": 18,
+      "variants": 1
+    },
+    "simon_voice.cmd_go_to_the_color_i_told_you_to_remember": {
+      "ticks": 49,
+      "variants": 1
+    },
+    "simon_voice.cmd_jump": {
+      "ticks": 19,
+      "variants": 1
+    },
+    "simon_voice.cmd_jump_sneak_jump": {
+      "ticks": 27,
+      "variants": 1
+    },
+    "simon_voice.cmd_jump_three_times": {
+      "ticks": 28,
+      "variants": 1
+    },
+    "simon_voice.cmd_jump_twice": {
+      "ticks": 23,
+      "variants": 1
+    },
+    "simon_voice.cmd_leave_the_circle": {
+      "ticks": 23,
+      "variants": 1
+    },
+    "simon_voice.cmd_leave_the_marked_zone": {
+      "ticks": 28,
+      "variants": 1
+    },
+    "simon_voice.cmd_look_at_simon": {
+      "ticks": 22,
+      "variants": 1
+    },
+    "simon_voice.cmd_look_away_from_simon": {
+      "ticks": 29,
+      "variants": 1
+    },
+    "simon_voice.cmd_look_down": {
+      "ticks": 20,
+      "variants": 1
+    },
+    "simon_voice.cmd_look_left": {
+      "ticks": 20,
+      "variants": 1
+    },
+    "simon_voice.cmd_look_right": {
+      "ticks": 19,
+      "variants": 1
+    },
+    "simon_voice.cmd_look_up": {
+      "ticks": 17,
+      "variants": 1
+    },
+    "simon_voice.cmd_move": {
+      "ticks": 16,
+      "variants": 1
+    },
+    "simon_voice.cmd_move_backward": {
+      "ticks": 23,
+      "variants": 1
+    },
+    "simon_voice.cmd_move_forward": {
+      "ticks": 26,
+      "variants": 1
+    },
+    "simon_voice.cmd_move_left": {
+      "ticks": 19,
+      "variants": 1
+    },
+    "simon_voice.cmd_move_only_while_the_sound_plays": {
+      "ticks": 42,
+      "variants": 1
+    },
+    "simon_voice.cmd_move_right": {
+      "ticks": 19,
+      "variants": 1
+    },
+    "simon_voice.cmd_move_then_freeze": {
+      "ticks": 27,
+      "variants": 1
+    },
+    "simon_voice.cmd_move_to_the_center": {
+      "ticks": 26,
+      "variants": 1
+    },
+    "simon_voice.cmd_move_to_the_edge": {
+      "ticks": 25,
+      "variants": 1
+    },
+    "simon_voice.cmd_punch": {
+      "ticks": 15,
+      "variants": 1
+    },
+    "simon_voice.cmd_punch_the_air": {
+      "ticks": 22,
+      "variants": 1
+    },
+    "simon_voice.cmd_punch_the_air_three_times": {
+      "ticks": 33,
+      "variants": 1
+    },
+    "simon_voice.cmd_punch_the_air_twice": {
+      "ticks": 29,
+      "variants": 1
+    },
+    "simon_voice.cmd_punch_three_times": {
+      "ticks": 26,
+      "variants": 1
+    },
+    "simon_voice.cmd_punch_twice": {
+      "ticks": 22,
+      "variants": 1
+    },
+    "simon_voice.cmd_remember_blue": {
+      "ticks": 24,
+      "variants": 1
+    },
+    "simon_voice.cmd_remember_cyan": {
+      "ticks": 24,
+      "variants": 1
+    },
+    "simon_voice.cmd_remember_green": {
+      "ticks": 23,
+      "variants": 1
+    },
+    "simon_voice.cmd_remember_orange": {
+      "ticks": 26,
+      "variants": 1
+    },
+    "simon_voice.cmd_remember_purple": {
+      "ticks": 26,
+      "variants": 1
+    },
+    "simon_voice.cmd_remember_red": {
+      "ticks": 23,
+      "variants": 1
+    },
+    "simon_voice.cmd_remember_slot_1": {
+      "ticks": 28,
+      "variants": 1
+    },
+    "simon_voice.cmd_remember_slot_2": {
+      "ticks": 28,
+      "variants": 1
+    },
+    "simon_voice.cmd_remember_slot_3": {
+      "ticks": 29,
+      "variants": 1
+    },
+    "simon_voice.cmd_remember_slot_4": {
+      "ticks": 29,
+      "variants": 1
+    },
+    "simon_voice.cmd_remember_slot_5": {
+      "ticks": 30,
+      "variants": 1
+    },
+    "simon_voice.cmd_remember_slot_6": {
+      "ticks": 29,
+      "variants": 1
+    },
+    "simon_voice.cmd_remember_slot_7": {
+      "ticks": 29,
+      "variants": 1
+    },
+    "simon_voice.cmd_remember_slot_8": {
+      "ticks": 28,
+      "variants": 1
+    },
+    "simon_voice.cmd_remember_slot_9": {
+      "ticks": 28,
+      "variants": 1
+    },
+    "simon_voice.cmd_remember_white": {
+      "ticks": 23,
+      "variants": 1
+    },
+    "simon_voice.cmd_remember_yellow": {
+      "ticks": 24,
+      "variants": 1
+    },
+    "simon_voice.cmd_right_click": {
+      "ticks": 20,
+      "variants": 1
+    },
+    "simon_voice.cmd_right_click_three_times": {
+      "ticks": 32,
+      "variants": 1
+    },
+    "simon_voice.cmd_right_click_twice": {
+      "ticks": 26,
+      "variants": 1
+    },
+    "simon_voice.cmd_select_slot_1": {
+      "ticks": 27,
+      "variants": 1
+    },
+    "simon_voice.cmd_select_slot_2": {
+      "ticks": 28,
+      "variants": 1
+    },
+    "simon_voice.cmd_select_slot_3": {
+      "ticks": 28,
+      "variants": 1
+    },
+    "simon_voice.cmd_select_slot_4": {
+      "ticks": 29,
+      "variants": 1
+    },
+    "simon_voice.cmd_select_slot_5": {
+      "ticks": 29,
+      "variants": 1
+    },
+    "simon_voice.cmd_select_slot_6": {
+      "ticks": 28,
+      "variants": 1
+    },
+    "simon_voice.cmd_select_slot_7": {
+      "ticks": 29,
+      "variants": 1
+    },
+    "simon_voice.cmd_select_slot_8": {
+      "ticks": 26,
+      "variants": 1
+    },
+    "simon_voice.cmd_select_slot_9": {
+      "ticks": 28,
+      "variants": 1
+    },
+    "simon_voice.cmd_select_the_slot_i_told_you_to_remember": {
+      "ticks": 50,
+      "variants": 1
+    },
+    "simon_voice.cmd_sneak": {
+      "ticks": 17,
+      "variants": 1
+    },
+    "simon_voice.cmd_sneak_three_times": {
+      "ticks": 29,
+      "variants": 1
+    },
+    "simon_voice.cmd_sneak_twice": {
+      "ticks": 23,
+      "variants": 1
+    },
+    "simon_voice.cmd_sneak_until_the_bell": {
+      "ticks": 29,
+      "variants": 1
+    },
+    "simon_voice.cmd_sprint": {
+      "ticks": 18,
+      "variants": 1
+    },
+    "simon_voice.cmd_sprint_three_times": {
+      "ticks": 27,
+      "variants": 1
+    },
+    "simon_voice.cmd_sprint_twice": {
+      "ticks": 22,
+      "variants": 1
+    },
+    "simon_voice.cmd_stand_inside_the_ring": {
+      "ticks": 30,
+      "variants": 1
+    },
+    "simon_voice.cmd_stand_on_blue": {
+      "ticks": 24,
+      "variants": 1
+    },
+    "simon_voice.cmd_stand_on_cyan": {
+      "ticks": 26,
+      "variants": 1
+    },
+    "simon_voice.cmd_stand_on_green": {
+      "ticks": 25,
+      "variants": 1
+    },
+    "simon_voice.cmd_stand_on_orange": {
+      "ticks": 27,
+      "variants": 1
+    },
+    "simon_voice.cmd_stand_on_purple": {
+      "ticks": 26,
+      "variants": 1
+    },
+    "simon_voice.cmd_stand_on_red": {
+      "ticks": 23,
+      "variants": 1
+    },
+    "simon_voice.cmd_stand_on_white": {
+      "ticks": 24,
+      "variants": 1
+    },
+    "simon_voice.cmd_stand_on_yellow": {
+      "ticks": 24,
+      "variants": 1
+    },
+    "simon_voice.cmd_stand_outside_the_ring": {
+      "ticks": 30,
+      "variants": 1
+    },
+    "simon_voice.cmd_stand_still": {
+      "ticks": 21,
+      "variants": 1
+    },
+    "simon_voice.cmd_stay_off_blue": {
+      "ticks": 24,
+      "variants": 1
+    },
+    "simon_voice.cmd_stay_off_cyan": {
+      "ticks": 26,
+      "variants": 1
+    },
+    "simon_voice.cmd_stay_off_green": {
+      "ticks": 25,
+      "variants": 1
+    },
+    "simon_voice.cmd_stay_off_orange": {
+      "ticks": 26,
+      "variants": 1
+    },
+    "simon_voice.cmd_stay_off_purple": {
+      "ticks": 25,
+      "variants": 1
+    },
+    "simon_voice.cmd_stay_off_red": {
+      "ticks": 24,
+      "variants": 1
+    },
+    "simon_voice.cmd_stay_off_white": {
+      "ticks": 24,
+      "variants": 1
+    },
+    "simon_voice.cmd_stay_off_yellow": {
+      "ticks": 25,
+      "variants": 1
+    },
+    "simon_voice.cmd_stop_moving": {
+      "ticks": 22,
+      "variants": 1
+    },
+    "simon_voice.cmd_stop_sneaking": {
+      "ticks": 24,
+      "variants": 1
+    },
+    "simon_voice.cmd_stop_sprinting": {
+      "ticks": 24,
+      "variants": 1
+    },
+    "simon_voice.cmd_switch_hotbar_slot": {
+      "ticks": 31,
+      "variants": 1
+    },
+    "simon_voice.cmd_switch_hotbar_slot_three_times": {
+      "ticks": 44,
+      "variants": 1
+    },
+    "simon_voice.cmd_switch_hotbar_slot_twice": {
+      "ticks": 38,
+      "variants": 1
+    },
+    "simon_voice.cmd_turn_around": {
+      "ticks": 21,
+      "variants": 1
+    },
+    "simon_voice.correct": {
+      "ticks": 17,
+      "variants": 1
+    },
+    "simon_voice.difficulty_increased": {
+      "ticks": 36,
+      "variants": 1
+    },
+    "simon_voice.easy": {
+      "ticks": 15,
+      "variants": 1
+    },
+    "simon_voice.eliminated": {
+      "ticks": 22,
+      "variants": 1
+    },
+    "simon_voice.final_round": {
+      "ticks": 25,
+      "variants": 1
+    },
+    "simon_voice.get_ready": {
+      "ticks": 18,
+      "variants": 1
+    },
+    "simon_voice.good": {
+      "ticks": 14,
+      "variants": 1
+    },
+    "simon_voice.hard": {
+      "ticks": 16,
+      "variants": 1
+    },
+    "simon_voice.intro": {
+      "ticks": 77,
+      "variants": 1
+    },
+    "simon_voice.let_the_games_begin": {
+      "ticks": 33,
+      "variants": 1
+    },
+    "simon_voice.nightmare": {
+      "ticks": 20,
+      "variants": 1
+    },
+    "simon_voice.normal": {
+      "ticks": 16,
+      "variants": 1
+    },
+    "simon_voice.prefix_captain_simon_says": {
+      "ticks": 29,
+      "variants": 1
+    },
+    "simon_voice.prefix_command": {
+      "ticks": 17,
+      "variants": 1
+    },
+    "simon_voice.prefix_do_this": {
+      "ticks": 17,
+      "variants": 1
+    },
+    "simon_voice.prefix_limon_says": {
+      "ticks": 22,
+      "variants": 1
+    },
+    "simon_voice.prefix_listen_up": {
+      "ticks": 20,
+      "variants": 1
+    },
+    "simon_voice.prefix_mr_simon_says": {
+      "ticks": 29,
+      "variants": 1
+    },
+    "simon_voice.prefix_please": {
+      "ticks": 15,
+      "variants": 1
+    },
+    "simon_voice.prefix_quick": {
+      "ticks": 11,
+      "variants": 1
+    },
+    "simon_voice.prefix_salmon_says": {
+      "ticks": 22,
+      "variants": 1
+    },
+    "simon_voice.prefix_says_simon": {
+      "ticks": 21,
+      "variants": 1
+    },
+    "simon_voice.prefix_simeon_says": {
+      "ticks": 23,
+      "variants": 1
+    },
+    "simon_voice.prefix_simon_asks_you_to": {
+      "ticks": 28,
+      "variants": 1
+    },
+    "simon_voice.prefix_simon_orders": {
+      "ticks": 23,
+      "variants": 1
+    },
+    "simon_voice.prefix_simon_plays": {
+      "ticks": 22,
+      "variants": 1
+    },
+    "simon_voice.prefix_simon_said": {
+      "ticks": 21,
+      "variants": 1
+    },
+    "simon_voice.prefix_simon_say": {
+      "ticks": 20,
+      "variants": 1
+    },
+    "simon_voice.prefix_simon_says": {
+      "ticks": 22,
+      "variants": 1
+    },
+    "simon_voice.prefix_simon_stays": {
+      "ticks": 23,
+      "variants": 1
+    },
+    "simon_voice.prefix_simon_tells_you_to": {
+      "ticks": 27,
+      "variants": 1
+    },
+    "simon_voice.prefix_simon_thinks_you_should": {
+      "ticks": 28,
+      "variants": 1
+    },
+    "simon_voice.prefix_simon_wants_you_to": {
+      "ticks": 28,
+      "variants": 1
+    },
+    "simon_voice.prefix_simon_would_say": {
+      "ticks": 22,
+      "variants": 1
+    },
+    "simon_voice.prefix_simone_says": {
+      "ticks": 22,
+      "variants": 1
+    },
+    "simon_voice.prefix_the_command_is": {
+      "ticks": 24,
+      "variants": 1
+    },
+    "simon_voice.prefix_ximon_says": {
+      "ticks": 22,
+      "variants": 1
+    },
+    "simon_voice.too_slow": {
+      "ticks": 23,
+      "variants": 1
+    },
+    "simon_voice.word_and": {
+      "ticks": 12,
+      "variants": 1
+    },
+    "simon_voice.word_then": {
+      "ticks": 14,
+      "variants": 1
+    },
+    "simon_voice.wrong": {
+      "ticks": 14,
+      "variants": 1
+    },
+    "simon_voice.you_win": {
+      "ticks": 20,
+      "variants": 1
+    },
+    "time_bomb.danger": {
+      "ticks": 18,
+      "variants": 1
+    },
+    "time_bomb.low_warning": {
+      "ticks": 5,
+      "variants": 1
+    },
+    "time_bomb.overtime": {
+      "ticks": 21,
+      "variants": 1
+    },
+    "time_bomb.pickup": {
+      "ticks": 6,
+      "variants": 1
+    },
+    "time_bomb.tick": {
+      "ticks": 1,
+      "variants": 1
+    },
+    "void_gaze.cover_restore": {
+      "ticks": 10,
+      "variants": 1
+    },
+    "void_gaze.cover_vanish": {
+      "ticks": 18,
+      "variants": 1
+    },
+    "void_gaze.cover_warn": {
+      "ticks": 9,
+      "variants": 1
+    },
+    "void_gaze.exposed": {
+      "ticks": 10,
+      "variants": 1
+    },
+    "void_gaze.eye_close": {
+      "ticks": 12,
+      "variants": 1
+    },
+    "void_gaze.eye_open": {
+      "ticks": 36,
+      "variants": 1
+    }
+  },
+  "format": 1
+}

@@ -1,0 +1,68 @@
+name: Arcade
+version: '${version}'
+main: com.cuffcl.arcade.ArcadePlugin
+api-version: '1.21'
+description: Short arcade minigames for Paper servers.
+softdepend: [Vault, PlaceholderAPI]
+
+commands:
+  minigame:
+    description: Arcade commands.
+    usage: /minigame help
+    aliases: [mg]
+  minigames:
+    description: Open the Arcade menu.
+    usage: /minigames
+  join:
+    description: Join the current arcade event.
+    usage: /join [game]
+    permission: arcade.join
+
+permissions:
+  arcade.join:
+    description: Join arcade events.
+    default: true
+  arcade.stats:
+    description: View arcade statistics.
+    default: true
+  arcade.admin:
+    description: Stop events, kick players from events, list arenas and use debug tools.
+    default: op
+  arcade.setup:
+    description: Create, edit, validate and test arenas.
+    default: op
+  arcade.start:
+    description: Force-start and schedule events.
+    default: op
+  arcade.reload:
+    description: Reload the arcade configuration.
+    default: op
+  arcade.qa:
+    description: Visual QA previews (/minigame qa). Staging and development only; no rewards or stats.
+    default: op
+  arcade.rewards:
+    description: Open the Reward Studio and edit item, XP and money rewards
+    default: op
+  arcade.rewards.commands:
+    description: Create and edit command, permission and custom-action rewards (these run with server rights)
+    default: op
+  arcade.claim:
+    description: Collect rewards that are waiting (for example when the inventory was full)
+    default: true
+  arcade.bypass:
+    description: Use any command while participating in an event.
+    default: false
+  arcade.*:
+    description: All arcade permissions.
+    default: op
+    children:
+      arcade.join: true
+      arcade.stats: true
+      arcade.admin: true
+      arcade.setup: true
+      arcade.start: true
+      arcade.reload: true
+      arcade.qa: true
+      arcade.rewards: true
+      arcade.rewards.commands: true
+      arcade.claim: true

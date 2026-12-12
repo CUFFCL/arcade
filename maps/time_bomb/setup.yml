@@ -1,0 +1,44 @@
+# The Chrono Vault - setup data for Arcade (time_bomb)
+# Coordinates are block coordinates relative to the paste origin: the arena centre at feet height,
+# i.e. where you stand when you run //paste. Points are [x, y, z, yaw, pitch] (stand on that block),
+# regions are [x1, y1, z1, x2, y2, z2] (inclusive). To get an arenas.yml entry for a pasted copy:
+#   python maps/tools/place.py time_bomb <world> <x> <y> <z>   (the block you pasted at)
+arena-id: time_bomb_01
+game: time_bomb
+schematic: time_bomb_01.schem
+size: [43, 24, 43]   # width (x), height (y), length (z)
+origin: [0, 0, 0]
+center: [0, 0, 0, 0.0, 0.0]
+bounds: [-16, -2, -16, 16, 12, 16]
+spectator: [0, 5, -17, 0.0, 25.0]
+points:
+  fragments:
+    - [10, 0, 4, 0.0, 0.0]
+    - [4, 0, 10, 0.0, 0.0]
+    - [-4, 0, 10, 0.0, 0.0]
+    - [-10, 0, 4, 0.0, 0.0]
+    - [-10, 0, -4, 0.0, 0.0]
+    - [-4, 0, -10, 0.0, 0.0]
+    - [4, 0, -10, 0.0, 0.0]
+    - [10, 0, -4, 0.0, 0.0]
+    - [6, 0, 0, 0.0, 0.0]
+    - [14, 0, 0, 0.0, 0.0]
+    - [0, 0, 6, 0.0, 0.0]
+    - [0, 0, 14, 0.0, 0.0]
+    - [-6, 0, 0, 0.0, 0.0]
+    - [-14, 0, 0, 0.0, 0.0]
+    - [0, 0, -6, 0.0, 0.0]
+    - [0, 0, -14, 0.0, 0.0]
+    - [4, 0, 4, 0.0, 0.0]
+    - [-4, 0, 4, 0.0, 0.0]
+    - [-4, 0, -4, 0.0, 0.0]
+    - [4, 0, -4, 0.0, 0.0]
+    - [-6, 0, -12, 0.0, 0.0]
+    - [-12, 0, -6, 0.0, 0.0]
+    - [-6, 0, 12, 0.0, 0.0]
+    - [-12, 0, 6, 0.0, 0.0]
+    - [6, 0, -12, 0.0, 0.0]
+    - [12, 0, -6, 0.0, 0.0]
+    - [6, 0, 12, 0.0, 0.0]
+    - [12, 0, 6, 0.0, 0.0]
+# Wizard: /minigame setup create time_bomb time_bomb_01 - then follow the steps using the points above.

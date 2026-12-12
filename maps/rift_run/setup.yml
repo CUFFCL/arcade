@@ -1,0 +1,28 @@
+# The Seam Chamber - setup data for Arcade (rift_run)
+# Coordinates are block coordinates relative to the paste origin: the arena centre at feet height,
+# i.e. where you stand when you run //paste. Points are [x, y, z, yaw, pitch] (stand on that block),
+# regions are [x1, y1, z1, x2, y2, z2] (inclusive). To get an arenas.yml entry for a pasted copy:
+#   python maps/tools/place.py rift_run <world> <x> <y> <z>   (the block you pasted at)
+arena-id: rift_run_01
+game: rift_run
+schematic: rift_run_01.schem
+size: [47, 28, 47]   # width (x), height (y), length (z)
+origin: [0, 0, 0]
+center: [0, 0, 0, 0.0, 0.0]
+bounds: [-16, -2, -16, 16, 14, 16]
+spectator: [0, 4, -17, 0.0, 25.0]
+points:
+  rifts:
+    - [6, 0, 0, 0.0, 0.0]
+    - [0, 0, 6, 0.0, 0.0]
+    - [-6, 0, 0, 0.0, 0.0]
+    - [0, 0, -6, 0.0, 0.0]
+    - [11, 0, 5, 0.0, 0.0]
+    - [5, 0, 11, 0.0, 0.0]
+    - [-5, 0, 11, 0.0, 0.0]
+    - [-11, 0, 5, 0.0, 0.0]
+    - [-11, 0, -5, 0.0, 0.0]
+    - [-5, 0, -11, 0.0, 0.0]
+    - [5, 0, -11, 0.0, 0.0]
+    - [11, 0, -5, 0.0, 0.0]
+# Wizard: /minigame setup create rift_run rift_run_01 - then follow the steps using the points above.

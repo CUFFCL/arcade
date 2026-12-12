@@ -1,0 +1,71 @@
+# ---------------------------------------------------------------------------
+#  Arcade - sounds
+#
+#  Every sound the arcade plays has an id (for example blast.deflect or voice.cmd_jump) with a
+#  built-in default: a vanilla Minecraft sound, and for the moments that define a game a custom
+#  sound from the Arcade resource pack. docs/SOUNDS.md lists every id with its defaults.
+#
+#  Override any id below. Dotted ids are nested keys ("blast.deflect" is blast -> deflect):
+#
+#    <id>:
+#      sound: arcade:blast_ball.deflect          # custom resource-pack sound ("none" = vanilla only)
+#      fallback: minecraft:entity.player.attack.strong   # vanilla sound for players without the pack
+#      volume: 1.0                                # also the hearing distance: 16 blocks x volume
+#      pitch: 1.0                                 # pitch of the custom sound
+#      fallback-pitch: 1.4                        # pitch of the fallback
+#      enabled: true                              # false silences this cue
+#      priority: CRITICAL                         # CRITICAL / IMPORTANT / COSMETIC (see below)
+#      positional: true                           # play at the event's location (with distance)
+#      variants: [arcade:blast_ball.deflect_alt] # extra custom sounds picked at random
+#      delay-ticks: 0                             # wait before playing
+#      duration-ticks: 10                         # length used to pace voice lines (default: the real clip)
+#
+#  Priorities: CRITICAL cues always play (gameplay timing); IMPORTANT cues also play on LOW
+#  effects; COSMETIC cues only on NORMAL/HIGH effects. Players who switched arcade sounds off
+#  (/minigame sounds off) still hear CRITICAL cues. Gameplay never relies on sound alone: every
+#  cue also has a visual (Simon's commands are always shown as text).
+#
+#  Files written for an earlier version still work: there "sound" was the vanilla sound and
+#  "pack" the custom one, and "critical: true" meant priority CRITICAL.
+#
+#  Adding your own sound needs no code: docs/RESOURCE_PACK.md ("Adding a sound").
+# ---------------------------------------------------------------------------
+
+custom-sounds:
+  # Master switch for arcade:* sounds. When false everyone hears the vanilla fallbacks.
+  enabled: true
+  # How the arcade knows a player has the pack:
+  #   AUTO   - the player's client reported the pack as loaded (server.properties or a pack
+  #            plugin sent it); players who declined it or whose download failed get fallbacks
+  #   ALWAYS - assume everyone has it (use when a proxy hides the pack status from this server)
+  #   NEVER  - vanilla fallbacks only
+  detection: AUTO
+  # With AUTO: what to do for players whose client never reported a pack status.
+  assume-loaded-when-unknown: false
+
+sounds:
+  # Simon's voice: the intro line, and how loud he is. Every line Simon can say is listed in
+  # resourcepack/simon-voice-lines.json; replace one by dropping a new .ogg with the same name into
+  # resourcepack/assets/arcade/sounds/simon_voice/ and rebuilding the pack (docs/SIMON_VOICE.md).
+  voice:
+    let_the_games_begin:
+      sound: arcade:simon_voice.let_the_games_begin
+      fallback: minecraft:entity.elder_guardian.ambient
+      volume: 1.0
+      fallback-pitch: 0.55
+
+  # The BlastBall deflect: the most satisfying hit in the arcade.
+  blast:
+    deflect:
+      sound: arcade:blast_ball.deflect
+      fallback: minecraft:entity.player.attack.strong
+      volume: 1.0
+      fallback-pitch: 1.4
+      priority: CRITICAL
+
+  countdown:
+    tick:
+      sound: arcade:global.countdown
+      fallback: minecraft:block.note_block.pling
+      volume: 1.0
+      fallback-pitch: 1.0

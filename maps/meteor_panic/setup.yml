@@ -1,0 +1,14 @@
+# The Last Observatory - setup data for Arcade (meteor_panic)
+# Coordinates are block coordinates relative to the paste origin: the arena centre at feet height,
+# i.e. where you stand when you run //paste. Points are [x, y, z, yaw, pitch] (stand on that block),
+# regions are [x1, y1, z1, x2, y2, z2] (inclusive). To get an arenas.yml entry for a pasted copy:
+#   python maps/tools/place.py meteor_panic <world> <x> <y> <z>   (the block you pasted at)
+arena-id: meteor_panic_01
+game: meteor_panic
+schematic: meteor_panic_01.schem
+size: [49, 41, 49]   # width (x), height (y), length (z)
+origin: [0, 0, 0]
+center: [0, 0, 0, 0.0, 0.0]
+bounds: [-16, -3, -16, 16, 12, 16]
+spectator: [0, 4, -18, 0.0, 25.0]
+# Wizard: /minigame setup create meteor_panic meteor_panic_01 - then follow the steps using the points above.

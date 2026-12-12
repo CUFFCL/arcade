@@ -1,0 +1,980 @@
+# ---------------------------------------------------------------------------
+#  Arcade - messages (MiniMessage format: https://docs.advntr.dev/minimessage)
+#  Global placeholders: <prefix>, <brand>, <event_title>.
+#  Missing keys fall back to the bundled defaults, so you only need to keep the
+#  lines you change.
+# ---------------------------------------------------------------------------
+
+# Symbols used in messages as <sym:name>. Most render with Minecraft's default font; emoji outside the
+# basic plane (trophy, fire, bell, eye) can show as boxes on some clients or resource packs. Change any
+# value here, or set symbol-style to "text" to use the text-safe list below everywhere.
+symbol-style: symbols
+symbols:
+  trophy: "🏆"
+  lightning: "⚡"
+  fire: "🔥"
+  bell: "🔔"
+  eye: "👁"
+  meteor: "☄"
+  timer: "⏱"
+  warning: "⚠"
+  skull: "☠"
+  heat: "♨"
+  coins: "⛃"
+  burst: "✹"
+  cycle: "⟳"
+  potato: "🥔"
+  crystal: "🔮"
+symbols-text:
+  trophy: "[WIN]"
+  lightning: "[!]"
+  fire: "[HOT]"
+  bell: "[BELL]"
+  eye: "[EYE]"
+  meteor: "[METEOR]"
+  timer: "[TIME]"
+  warning: "[!]"
+  skull: "[X]"
+  heat: "[HOT]"
+  coins: "[$]"
+  burst: "[*]"
+  cycle: "[~]"
+  potato: "[HOT POTATO]"
+  crystal: "[RIFT]"
+
+hud:
+  sidebar-title: "<gradient:#ffb347:#ff5e62><bold><game></bold></gradient>"
+  alive: "<gray>Alive</gray> <white><bold><alive></bold></white><dark_gray>/<total></dark_gray>"
+  time: "<gray>Time</gray> <white><time></white>"
+  overtime: "<gold><bold><sym:lightning> OVERTIME</bold></gold>"
+  footer: "<dark_gray><brand> • <id></dark_gray>"
+
+invite:
+  box:
+    - "<dark_gray><strikethrough>                                                  </strikethrough>"
+    - "<gold><bold><sym:lightning> <event_title> <sym:lightning></bold></gold>"
+    - "<icon> <game_title>"
+    - "<gray><tagline></gray>"
+    - "<white>Rewards:</white>"
+    - "  <yellow><sym:coins> <currency> <currency_name></yellow>"
+    - "  <aqua>★ <bp_xp> Battle Pass XP</aqua>"
+    - "<token_line>"
+    - "<join_button>"
+    - "<gray>Starts in <white><seconds>s</white> • <white><joined></white> joined</gray>"
+    - "<dark_gray><strikethrough>                                                  </strikethrough>"
+  token-line: "  <light_purple>✦ Event Token Chance</light_purple>"
+  button: "<green><bold>[ CLICK TO JOIN ]</bold></green>"
+  hover:
+    - "<green>▶ Join <game></green>"
+    - "<gray>Duration: <white>~<minutes> minutes</white></gray>"
+    - "<gray>Players: <white><joined></white></gray>"
+    - "<yellow>Click to join</yellow>"
+  reminder: "<gold><sym:lightning></gold> <white><game></white> <gray>starts in <white><seconds>s</white> • <white><joined></white> joined</gray> <join_button>"
+  extension-one: "<yellow><bold>Need 1 more player!</bold></yellow> <gray>Starting timer extended by <extension> seconds.</gray> <join_button>"
+  extension: "<yellow><bold>Need <needed> more players!</bold></yellow> <gray>Starting timer extended by <extension> seconds.</gray> <join_button>"
+
+queue:
+  bossbar: "<white><bold><game></bold></white> <gray>• starts in</gray> <white><seconds>s</white> <gray>• <joined>/<max> joined (min <min>)</gray>"
+  full: "<red><game> is full. Catch the next one!</red>"
+  not-enough: "<gray>Not enough players this time. Next <event_title> coming soon.</gray>"
+  # Sent once per match to a player whose client declined or failed to load the server resource pack.
+  no-pack: "<gray>You are playing without the arcade's resource pack: no Simon voice or custom sounds. To get them, set</gray> <white>Server Resource Packs: Enabled</white> <gray>for this server in your server list and rejoin.</gray>"
+
+join:
+  no-permission: "<red>You are not allowed to join events.</red>"
+  recovery-pending: "<red>Your previous event is still being restored. Try again in a moment.</red>"
+  world-blocked: "<red>You can't join events from this world.</red>"
+  not-now: "<red>You can't join an event right now.</red>"
+  in-vehicle: "<red>Get off your mount or stop gliding to join.</red>"
+  in-danger: "<red>You can't join while falling or burning.</red>"
+  already-queued: "<yellow>You are already queued for <game>.</yellow>"
+  already-playing: "<yellow>You are already in <game>.</yellow>"
+  other-game-open: "<yellow>That game isn't open, but <game> is! Use <white>/join</white>.</yellow>"
+  none-open: "<gray>No event is open right now. Next event in about <white><minutes></white> minute(s).</gray>"
+  none-open-paused: "<gray>No event is open right now. Events are currently started by staff.</gray>"
+  in-progress: "<yellow><game> is already under way (the queue is closed or full). Catch the next event!</yellow>"
+  joined: "<green>You joined <white><bold><game></bold></white>! <gray>(<joined>/<max>) • starts in <seconds>s • <white>/minigame leave</white> to leave</gray></green>"
+
+leave:
+  not-in-event: "<gray>You are not in an event.</gray>"
+  left: "<gray>You left <white><game></white>.</gray>"
+
+loading:
+  bossbar: "<aqua><bold>Loading Players:</bold></aqua> <white><ready>/<total></white> <gray><bar></gray>"
+  # Shown on the bar once everyone is in (or loading timed out), during the short pause before the intro.
+  bossbar-ready: "<green><bold>PLAYERS LOADED</bold></green> <gray><ready>/<total></gray> <dark_gray>•</dark_gray> <white>starting</white>"
+
+cinematic:
+  skip-prompt: "<gray>Watching the intro.</gray> <yellow><bold>[ CLICK TO SKIP ]</bold></yellow> <dark_gray>or sneak twice</dark_gray>"
+  skip-hover: "<gray>Vote to skip the intro</gray>"
+  skip-actionbar: "<gray>SKIP</gray> <white><votes>/<total></white> <dark_gray>• sneak twice to vote</dark_gray>"
+  # The skip bar under the loading bar. <required> is half the players, rounded up.
+  skip-bar: "<light_purple>Skip Intro:</light_purple> <white><votes>/<required></white> <dark_gray>• sneak twice or /minigame skip</dark_gray>"
+  skip-bar-done: "<light_purple><bold>INTRO SKIPPED</bold></light_purple> <gray><votes>/<required> voted</gray>"
+  voted: "<light_purple>You voted to skip the intro</light_purple>"
+  already-voted: "<gray>You already voted to skip</gray>"
+  skipped-title: "<light_purple><bold>CINEMATIC SKIPPED</bold></light_purple>"
+
+countdown:
+  # The bossbar repeats the instruction in small text: it fits even where the subtitle is cut off.
+  bossbar: "<white><bold><game></bold></white> <dark_gray>•</dark_gray> <yellow><instruction></yellow>"
+  number: "<gradient:#ffe259:#ffa751><bold><n></bold></gradient>"
+  go: "<green><bold>GO!</bold></green>"
+
+match:
+  preparing: "<gray>Get ready, <white><game></white> is about to begin...</gray>"
+  final-two: "<gold><bold>FINAL TWO</bold></gold> <gray>- one more and it's over</gray>"
+  snapshot-failed: "<red>Your inventory and location could not be saved safely, so you were not moved. Nothing was changed.</red>"
+  teleport-failed: "<red>We couldn't move you into the arena. You were returned safely.</red>"
+  eliminated-title: "<red><bold>ELIMINATED</bold></red>"
+  eliminated-subtitle: "<gray>You placed <white>#<place></white> • spectating</gray>"
+  eliminated-subtitle-reason: "<reason> <gray>• #<place></gray>"
+  eliminated-broadcast: "<red><sym:skull></red> <reason> <dark_gray>• <gray><remaining> left</gray></dark_gray>"
+  left-broadcast: "<gray><player> left the match <dark_gray>• <remaining> left</dark_gray></gray>"
+  you-forfeited: "<gray>You left <white><game></white> and forfeited this match.</gray>"
+  left-external: "<gray>You were moved away and left <white><game></white>. Your items and state were restored.</gray>"
+  stopped-admin: "<red><game> was stopped by staff. Returning you.</red>"
+  stopped-arena: "<red><game> was cancelled because its arena is unavailable.</red>"
+  stopped-no-arena: "<red><game> was cancelled: no free arena can hold this many players right now.</red>"
+  arena-selected: "<gray>Arena:</gray> <white><arena></white> <dark_gray>(<players> players)</dark_gray>"
+  stopped-error: "<red><game> was stopped after an unexpected problem. Returning you safely.</red>"
+  stopped-shutdown: "<red>The server is restarting; <game> ended and you were sent back.</red>"
+  overtime: "<title>"
+  time-up: "<yellow>Time's up!</yellow>"
+  out-of-bounds: "<red>Stay inside the arena!</red>"
+
+victory:
+  title: "<gold><bold><sym:trophy> VICTORY <sym:trophy></bold></gold>"
+  title-self: "<gold><bold><sym:trophy> YOU WIN! <sym:trophy></bold></gold>"
+  subtitle: "<white><winner> WON!</white>"
+
+rewards:
+  studio-delivered: "<green>Reward:</green> <white><reward></white>"
+  studio-waiting-room: "<yellow>Your reward <white><reward></white> is waiting: make room in your inventory, then type <white>/minigame claim</white>.</yellow>"
+  studio-failed: "<red>Your reward <white><reward></white> could not be delivered yet. It is retried the next time you join; staff can see it in the reward log.</red>"
+  claim-done: "<green>Delivered <count> waiting reward(s).</green>"
+  claim-still: "<yellow>Delivered <count>; <left> still waiting. Make room in your inventory and try again.</yellow>"
+  claim-in-match: "<red>Collect waiting rewards after the event.</red>"
+  log-header: "<gold>Last <count> reward log lines</gold> <gray>(plugins/Arcade/reward-audit.log)</gray>"
+  reloaded: "<green>Reward Studio reloaded.</green> <gray><issues> problem(s); see the console.</gray>"
+  players-only: "<red>The Reward Studio is a menu: open it in game. From the console: /minigame rewards log | reload</red>"
+
+results:
+  header:
+    - "<dark_gray><strikethrough>                                                  </strikethrough>"
+    - "<gold><bold><sym:trophy> <game> RESULTS</bold></gold>"
+  place-1: "  <gold><bold>1.</bold> <player></gold>"
+  place-2: "  <gray><bold>2.</bold> <player></gray>"
+  place-3: "  <#cd7f32><bold>3.</bold> <player></#cd7f32>"
+  summary: "<dark_gray>Players: <gray><players></gray> • Duration: <gray><duration></gray></dark_gray>"
+  your-place: "<white>You placed <bold>#<place></bold> of <total></white>"
+  rewards-header: "<green><bold>REWARDS</bold></green>"
+  reward-currency: "  <yellow>+<amount> <currency_name></yellow>"
+  reward-xp: "  <aqua>+<amount> Battle Pass XP</aqua>"
+  reward-tokens: "  <light_purple>+<amount> Event Token(s)</light_purple>"
+  reward-studio: "  <gold>+ <reward></gold>"
+  reward-cosmetic: "  <gradient:#f6d365:#fda085>✦ Cosmetic reward unlocked!</gradient>"
+  test-session: "<gray>Test session - no rewards or stats.</gray>"
+  qa-preview: "<yellow>QA preview:</yellow> <gray>this is what a winner of a 6-player match would see. Nothing was paid or recorded.</gray>"
+  streak: "<gold><sym:fire> Event streak <white><streak></white> <gray>(+<bonus>% event XP)</gray></gold>"
+  streak-mystery: "<light_purple><bold><sym:fire> Streak <streak>! Mystery reward earned!</bold></light_purple>"
+  footer: "<dark_gray><strikethrough>                                                  </strikethrough>"
+  returning: "<gray>Returning in</gray> <white><seconds>s</white>"
+
+spectator:
+  now-spectating: "<gray>You are spectating.</gray>"
+  button-prev: "<aqua>[◀ PREV]</aqua>"
+  button-next: "<aqua>[NEXT ▶]</aqua>"
+  button-free: "<gray>[FREE CAM]</gray>"
+  button-leave: "<red>[LEAVE]</red>"
+  watching: "<gray>Watching <white><player></white></gray>"
+  bounds: "<red>Stay near the arena.</red>"
+  actionbar: "<gray>Spectating • <white><alive></white> alive • <white><time></white></gray>"
+  not-spectating: "<gray>You are not spectating an event.</gray>"
+
+guard:
+  command-blocked: "<red>You can't use that command during an event. <gray>Use <white>/minigame leave</white> to leave.</gray></red>"
+  teleport-blocked: "<red>You can't be teleported away during an event.</red>"
+
+recovery:
+  returned: "<gray>You were returned to where you were before the event.</gray>"
+  restored: "<green>Your items and position from before the event were restored.</green>"
+
+command:
+  no-permission: "<red>You don't have permission to do that.</red>"
+  player-only: "<red>Only players can use this.</red>"
+  unknown-subcommand: "<red>Unknown subcommand '<input>'.</red>"
+  player-not-found: "<red>Player <player> is not online.</red>"
+  usage: "<gray>Usage: <white><usage></white></gray>"
+  setting-changed: "<gray><setting> set to <white><value></white>.</gray>"
+  reloading: "<gray>Reloading configuration... check the console for issues.</gray>"
+  intros-always: "<gray>Intros play every match. Vote to skip one with <white>/minigame skip</white> or by sneaking twice; it is skipped when half the players vote.</gray>"
+  stats-line: "<white><player></white><gray>: games <white><games></white>, wins <white><wins></white>, top 3 <white><top3></white>, streak <white><streak></white>, tokens <white><tokens></white></gray>"
+  help:
+    - "<gold><bold><brand></bold></gold>"
+    - "<white>/minigames</white> <gray>- open the arcade menu</gray>"
+    - "<white>/join [game]</white> <gray>- join the current event</gray>"
+    - "<white>/minigame leave</white> <gray>- leave the queue or match</gray>"
+    - "<white>/minigame stats</white> <gray>- your statistics</gray>"
+    - "<white>/minigame skip</white> <gray>- vote to skip the intro (or sneak twice)</gray>"
+    - "<white>/minigame effects <low|normal|high></white> <gray>- visual intensity</gray>"
+    - "<white>/minigame sounds|invites <on|off></white> <gray>- toggles</gray>"
+  help-admin:
+    - "<gold>Staff:</gold> <white>/minigame start <game> [arena]</white>, <white>stop [id]</white>, <white>schedule <game></white>, <white>next <seconds></white>, <white>overtime [id]</white>, <white>kick <player></white>"
+    - "<white>/minigame setup</white> <gray>(create/edit/validate/test/clone/enable/disable/delete)</gray>, <white>arena <list|info|preview|size|capacity|select></white>, <white>debug</white>, <white>reload</white>, <white>version</white>"
+    - "<white>/minigame qa</white> <gray>- visual QA previews (staging only)</gray>"
+
+start:
+  unknown-game: "<red>Unknown game '<game>'.</red>"
+  game-disabled: "<red>That game is disabled in games.yml.</red>"
+  busy: "<red>An event is already running.</red>"
+  unknown-arena: "<red>Unknown arena for that game.</red>"
+  arena-busy: "<red>That arena is in use.</red>"
+  arena-invalid: "<red>That arena is not valid. Run /minigame setup validate.</red>"
+  no-arena: "<red>No enabled, valid arena is available for <game>.</red>"
+  failed: "<red>The event could not be started; see the console.</red>"
+  started: "<green>Started <white><game></white> on <white><arena></white> (<id>).</green>"
+  started-auto: "<green>Started <white><game></white> (<id>). The arena is chosen when the queue closes, for the number of players who joined.</green>"
+  manual-disabled: "<red>Naming an arena is switched off (arena-selection.allow-manual-override in config.yml).</red>"
+  scheduled: "<green><white><game></white> will be the next event (in about <minutes> min).</green>"
+  scheduled-paused: "<yellow><white><game></white> is queued as the next automatic event, but automatic events are off (scheduler.enabled). Use <white>/minigame start <game></white> to run it now.</yellow>"
+  next-set: "<green>The next automatic event starts in <seconds>s.</green>"
+
+stop:
+  none: "<gray>No event is running.</gray>"
+  stopped: "<yellow>Stopped <game> (<id>).</yellow>"
+  kicked: "<yellow><player> was removed from the event.</yellow>"
+  overtime: "<yellow>Overtime started for <id>.</yellow>"
+
+arena:
+  list-header: "<gold><bold>Arenas</bold></gold>"
+  list-line: "<white><arena></white> <dark_gray>•</dark_gray> <gray><game> in <world></gray> <dark_gray>•</dark_gray> <aqua><size></aqua> <gray><capacity> players</gray> <status><gray><busy></gray>"
+  status-ready: "<green>ready</green>"
+  status-invalid: "<red>invalid</red>"
+  status-disabled: "<dark_gray>disabled</dark_gray>"
+  list-empty: "<gray>No arenas. Create one with <white>/minigame setup</white>.</gray>"
+  info:
+    - "<gold><bold><arena></bold></gold> <gray>shown to players as</gray> <white><name></white>"
+    - "<gray>Game</gray> <white><game></white> <dark_gray>•</dark_gray> <gray>World</gray> <white><world></white>"
+    - "<gray>Size</gray> <aqua><size></aqua> <dark_gray>•</dark_gray> <gray>Players</gray> <white><capacity></white> <dark_gray>(<own>)</dark_gray>"
+    - "<gray>Recommended</gray> <white><recommended></white> <dark_gray>•</dark_gray> <gray>Weight</gray> <white><weight></white> <dark_gray>•</dark_gray> <gray>Tags</gray> <white><tags></white>"
+    - "<gray>Enabled</gray> <white><enabled></white> <dark_gray>•</dark_gray> <gray>Valid</gray> <white><valid></white> <dark_gray>•</dark_gray> <gray>Now</gray> <white><availability></white> <dark_gray>•</dark_gray> <gray>Format</gray> <white>v<version></white>"
+  updated: "<green><arena>:</green> <aqua><size></aqua> <gray><capacity> players</gray>"
+  preview-header: "<gold><bold>Arena choice</bold></gold> <gray><game> with <white><players></white> players asks for</gray> <aqua><size></aqua>"
+  preview-chosen: "  <green>✔</green> <white><arena></white> <gray><capacity> players, fit <fit></gray>"
+  preview-none: "  <red>✘ No arena can host this many players right now; the event would not start.</red>"
+  preview-other: "  <dark_gray>-</dark_gray> <white><arena></white> <gray><reason></gray>"
+  preview-recent: "  <gray>Recently played:</gray> <white><arenas></white>"
+  select-set: "<green>The next <game> event uses <white><arena></white> <gray>(<capacity> players)</gray>.</green>"
+  select-auto: "<green>The next <game> event chooses its arena automatically.</green>"
+
+debug:
+  header: "<gold><bold>ARCADE DEBUG</bold></gold>"
+  overview: "<gray>Sessions <white><sessions></white> • bound players <white><bound></white> • manager tick <white><manager_avg>ms</white> avg / <white><manager_max>ms</white> max</gray>"
+  session: "<yellow><id></yellow> <white><game></white> <gray>@ <arena> • <state> • <elapsed></gray>"
+  session-players: "  <gray>participants <white><participants></white> • alive <white><alive></white> • spectators <white><spectators></white> • queued <white><queued></white></gray>"
+  session-load: "  <gray>tasks <white><tasks></white> • display entities <white><entities>/<entity_cap></white> (peak <entity_peak>) • changed blocks <white><blocks></white></gray>"
+  session-timing: "  <gray>tick <white><avg>ms</white> avg / <white><max>ms</white> max • particles <white><particles>/<budget></white> (peak <peak>, denied <denied>) • seed <white><seed></white></gray>"
+  services: "<gray>Storage <white><storage></white> • pending journals <white><journals></white> • <rewards></gray>"
+  scheduler: "<gray>Next event in ~<white><minutes></white> min • forced <white><forced></white> • history [<history>]</gray>"
+  scheduler-off: "<gray>Automatic events <red>off</red> (scheduler.enabled) • forced <white><forced></white> • history [<history>]</gray>"
+
+menu:
+  title: "<dark_gray><bold><brand></bold></dark_gray>"
+  current-name: "<green><bold>Current Event: <game></bold></green>"
+  current-lore:
+    - "<tagline>"
+    - ""
+    - "<gray>Starts in <white><seconds>s</white></gray>"
+    - "<gray>Joined <white><joined>/<max></white></gray>"
+    - ""
+    - "<green><bold>▶ CLICK TO JOIN</bold></green>"
+  no-event-name: "<gray>No event open</gray>"
+  no-event-lore:
+    - "<dark_gray>Events start automatically.</dark_gray>"
+  next-name: "<yellow>Next Event</yellow>"
+  next-lore:
+    - "<gray>~<white><minutes></white> minute(s)</gray>"
+  next-lore-paused:
+    - "<gray>Automatic events are paused.</gray>"
+    - "<dark_gray>Staff can still start events.</dark_gray>"
+  stats-name: "<aqua>Your Stats</aqua>"
+  stats-lore:
+    - "<gray>Games <white><games></white></gray>"
+    - "<gray>Wins <white><wins></white></gray>"
+    - "<gray>Top 3 <white><top3></white></gray>"
+    - "<gray>Win rate <white><winrate>%</white></gray>"
+    - ""
+    - "<yellow>Click for per-game stats</yellow>"
+  streak-name: "<gold>Event Streak</gold>"
+  streak-lore:
+    - "<gray>Current streak <white><streak></white></gray>"
+    - "<gray>Next event bonus <white>+<bonus>%</white> event XP</gray>"
+    - "<gray>Mystery reward at <white><mystery></white></gray>"
+  tokens-name: "<light_purple>Event Tokens</light_purple>"
+  tokens-lore:
+    - "<gray>You have <white><tokens></white> token(s)</gray>"
+  games-name: "<white>Per-Game Stats</white>"
+  games-lore:
+    - "<gray>Wins and placements for every game</gray>"
+  games-title: "<dark_gray>Per-Game Stats</dark_gray>"
+  game-stat-lore:
+    - "<tagline>"
+    - ""
+    - "<gray>Played <white><played></white></gray>"
+    - "<gray>Wins <white><wins></white></gray>"
+    - "<gray>Top 3 <white><top3></white></gray>"
+    - "<gray>Best <white><best></white></gray>"
+  intros-name: "<white>Intros: <yellow>every match</yellow></white>"
+  intros-lore:
+    - "<gray>Every game starts with its intro.</gray>"
+    - "<gray>Skip it together: sneak twice or</gray>"
+    - "<white>/minigame skip</white> <gray>(half the players).</gray>"
+  setting-effects: "<white>Effects: <yellow><value></yellow></white>"
+  setting-effects-lore:
+    - "<gray>LOW keeps every gameplay cue,</gray>"
+    - "<gray>with far fewer particles.</gray>"
+    - "<yellow>Click to change</yellow>"
+  setting-sounds: "<white>Sounds: <yellow><value></yellow></white>"
+  setting-sounds-lore:
+    - "<gray>Cosmetic sounds. Important cues always play.</gray>"
+    - "<yellow>Click to toggle</yellow>"
+  setting-invites: "<white>Invitations: <yellow><value></yellow></white>"
+  setting-invites-lore:
+    - "<gray>Show event invitations in chat.</gray>"
+    - "<yellow>Click to toggle</yellow>"
+  back: "<gray>◀ Back</gray>"
+
+setup:
+  # The selection wand. Only works during your own setup; removed when the setup ends.
+  wand-item:
+    name: "<gold><bold>Arena Selection Wand</bold></gold>"
+    lore:
+      - "<yellow>Left-click: Corner 1</yellow>"
+      - "<aqua>Right-click: Corner 2</aqua>"
+      - "<gray>Sneak + right-click: perform current step</gray>"
+      - "<gray>Right-click air: show current step</gray>"
+      - "<dark_gray>Setup tool - removed when the setup ends</dark_gray>"
+  wand:
+    given: "<green>Selection wand given:</green> <white>hotbar slot <slot></white> <gray>(now selected). Left-click Corner 1, right-click Corner 2.</gray>"
+    ready: "<gray>Selection wand in</gray> <white>hotbar slot <slot></white><gray>. Left-click Corner 1, right-click Corner 2.</gray>"
+    moved: "<green>Selection wand moved to</green> <white>hotbar slot <slot></white> <gray>(now selected).</gray>"
+    given-inventory: "<yellow>Your hotbar is full, so the selection wand is in your inventory: row <row>, column <column>. Press E and move it to your hotbar.</yellow>"
+    in-inventory: "<yellow>Your selection wand is in your inventory (slot <slot>) and the hotbar is full. Press E and move it to your hotbar.</yellow>"
+    no-room: "<red><bold>No selection wand:</bold> your inventory is full. Nothing was removed.</red>"
+    removed-no-setup: "<gray>You are not setting up an arena, so this selection wand was removed. Start a setup with</gray> <white>/minigame setup</white><gray>.</gray>"
+    no-room-hint: "<gray>Free a slot and click</gray> <gold>[GET WAND]</gold><gray>, or stand on / look at each corner and type</gray> <white>/minigame setup pos1</white> <gray>and</gray> <white>/minigame setup pos2</white><gray>.</gray>"
+  invalid-id: "<red>Arena ids use 2-32 characters: a-z, 0-9, _ and -.</red>"
+  id-exists: "<red>An arena called <arena> already exists.</red>"
+  unknown-game: "<red>Unknown game '<game>'.</red>"
+  unknown-arena: "<red>Unknown arena '<arena>'.</red>"
+  arena-busy: "<red>Arena <arena> is in use right now.</red>"
+  step-incomplete: "<red>Not done yet: this step needs at least <min> (has <count>).</red>"
+  no-session: "<red>You are not setting up an arena. Use /minigame setup.</red>"
+  corner:
+    set: "<yellow>Corner <corner> set:</yellow> <white><pos></white>"
+    actionbar: "<yellow>Corner <corner></yellow> <white><pos></white>"
+  selection:
+    complete: "<gray>Current:</gray> <white><from></white> <gray>-></gray> <white><to></white> <gray>• <size></gray>"
+    partial: "<gray>Current:</gray> <white><from></white> <gray>-></gray> <white><to></white>"
+    different-worlds: "<red>Current: <from> -> <to> - the corners are in different worlds (<world1>, <world2>). Set both corners in the same world.</red>"
+    unset: "(not set)"
+  corners: "<dark_gray>Corner 1 <gray><from></gray> • Corner 2 <gray><to></gray></dark_gray>"
+  # Confirmations; printed only after the value was actually recorded.
+  saved:
+    point: "<green>✔ <title> saved:</green> <white><value></white>"
+    region: "<green>✔ Playable region saved.</green> <gray><value> blocks</gray>"
+    value: "<green>✔ <title> set to</green> <white><value></white>"
+    point-added: "<green>✔ <title>: point added (<count>/<max>).</green>"
+    region-added: "<green>✔ <title>: region added (<count>/<max>), <value> blocks.</green>"
+  # Why an action recorded nothing.
+  outcome:
+    full: "<red>This step already has the maximum of <max>.</red>"
+    wrong-kind: "<red>That action doesn't fit this step.</red>"
+    no-selection:
+      - "<red><bold>No region selected yet.</bold> Nothing was saved.</red>"
+      - "<gray>Left-click Corner 1 and right-click Corner 2 with the setup wand first.</gray>"
+    missing-corner1:
+      - "<red><bold>Corner 1 is missing.</bold> Nothing was saved.</red>"
+      - "<gray>Left-click the first corner block with the setup wand (or /minigame setup pos1).</gray>"
+    missing-corner2:
+      - "<red><bold>Corner 2 is missing.</bold> Nothing was saved.</red>"
+      - "<gray>Right-click the opposite corner block with the setup wand (or /minigame setup pos2).</gray>"
+    different-worlds: "<red>The two corners are in different worlds. Nothing was saved; set both corners in the arena world.</red>"
+    out-of-range: "<red>Use a value between <min> and <max>.</red>"
+    too-large: "<red>Selection <size> is larger than the maximum 256x128x256. Nothing was saved; select a smaller area.</red>"
+    too-small: "<red>Selection <size> is too small (minimum 5x3x5). Nothing was saved.</red>"
+    outside-bounds: "<red>That selection is not inside the playable region.</red>"
+    spectator-far: "<red>Too far away: the spectator spawn must be within 48 blocks of the playable region.</red>"
+    other-world: "<red>That is in another world than the arena (<world>).</red>"
+    use-value: "<yellow>Use the SET VALUE button for this step.</yellow>"
+    undone: "<gray>Removed the last entry.</gray>"
+    cleared: "<gray>Step cleared.</gray>"
+  divider: "<dark_gray><strikethrough>                                                  </strikethrough>"
+  header: "<gold><bold><game> SETUP</bold></gold> <gray>• <arena></gray>"
+  step: "<white><bold>Step <index>/<total></bold></white> <yellow><title></yellow><gray><optional></gray>"
+  instruction: "<gray><text></gray>"
+  progress: "<dark_gray>Recorded <gray><count></gray> (required <gray><required></gray>, max <gray><max></gray>) • current <gray><value></gray></dark_gray>"
+  button-set: "<green><bold>[SET LOCATION]</bold></green>"
+  button-add: "<green><bold>[ADD POINT]</bold></green>"
+  button-region: "<green><bold>[SAVE SELECTION]</bold></green>"
+  button-wand: "<gold>[GET WAND]</gold>"
+  button-value: "<green><bold>[SET VALUE]</bold></green>"
+  button-value-hover: "<gray>Type a number between <min> and <max></gray>"
+  button-undo: "<yellow>[UNDO]</yellow>"
+  button-back: "<gray>[◀ BACK]</gray>"
+  button-next: "<aqua>[NEXT ▶]</aqua>"
+  button-finish: "<aqua><bold>[FINISH ▶]</bold></aqua>"
+  button-cancel: "<red>[CANCEL]</red>"
+  button-save-enable: "<green><bold>[SAVE & ENABLE]</bold></green>"
+  button-save-disabled: "<yellow>[SAVE DISABLED]</yellow>"
+  cannot-enable: "<red>Fix the problems above before enabling.</red>"
+  report-header: "<gold><bold>Validation</bold></gold> <gray><arena></gray>"
+  size-line: "<gray>Size</gray> <aqua><size></aqua> <dark_gray>•</dark_gray> <gray>Players</gray> <white><capacity></white>"
+  size-set: "<green>Size</green> <aqua><size></aqua> <dark_gray>•</dark_gray> <gray>Players</gray> <white><capacity></white>"
+  button-small: "<aqua>[SMALL]</aqua>"
+  button-medium: "<aqua>[MEDIUM]</aqua>"
+  button-large: "<aqua>[LARGE]</aqua>"
+  button-capacity: "<aqua>[SET CAPACITY]</aqua>"
+  check-ok: "  <green>✔</green> <white><label></white>"
+  check-warn: "  <yellow><sym:warning></yellow> <white><label></white> <gray>- <detail></gray>"
+  check-fail: "  <red>✘</red> <white><label></white> <gray>- <detail></gray>"
+  report-valid: "<green>Arena is valid.</green>"
+  report-invalid: "<red>Arena is not valid yet.</red>"
+  missing-base: "<red>Centre, playable region and spectator spawn are required before saving.</red>"
+  save-failed: "<red>Saving failed; see the console.</red>"
+  saved-enabled: "<green>Arena <white><arena></white> saved and enabled.</green>"
+  saved-disabled: "<yellow>Arena <white><arena></white> saved (disabled).</yellow>"
+  test-started: "<green>Test session <id> started on <arena>. Only you are in it; no rewards or stats. Alone, the match keeps running until you <white>/minigame leave</white> or it reaches the time cap.</green>"
+  cloned: "<green>Cloned <source> to <white><arena></white> (disabled).</green>"
+  enabled: "<green>Arena <arena> enabled.</green>"
+  disabled: "<yellow>Arena <arena> disabled.</yellow>"
+  deleted: "<red>Arena <arena> deleted.</red>"
+  cancelled: "<gray>Setup cancelled; nothing was saved.</gray>"
+
+setup-menu:
+  title: "<dark_gray><bold>MINIGAME SETUP</bold></dark_gray>"
+  create: "<green><bold>Create Arena</bold></green>"
+  create-lore:
+    - "<gray>Pick a game, then name the arena.</gray>"
+  edit: "<aqua><bold>Edit Arena</bold></aqua>"
+  edit-lore:
+    - "<gray>Walk through the setup steps again.</gray>"
+  validate: "<yellow><bold>Validate Arena</bold></yellow>"
+  validate-lore:
+    - "<gray>Explains exactly what is missing.</gray>"
+  test: "<gold><bold>Test Arena</bold></gold>"
+  test-lore:
+    - "<gray>Start a private session alone.</gray>"
+  clone: "<white><bold>Clone Arena</bold></white>"
+  clone-lore:
+    - "<gray>Copy an arena, optionally to your position.</gray>"
+  toggle: "<white><bold>Enable / Disable Arena</bold></white>"
+  toggle-lore:
+    - "<gray>Only valid arenas can be enabled.</gray>"
+  delete: "<red><bold>Delete Arena</bold></red>"
+  delete-lore:
+    - "<gray>Shift-click an arena to delete it.</gray>"
+  wand: "<gold>Get Selection Wand</gold>"
+  wand-lore:
+    - "<gray>Select corners during an arena setup.</gray>"
+  sizes: "<aqua><bold>Arena Sizes</bold></aqua>"
+  sizes-lore:
+    - "<gray>See size, capacity and availability.</gray>"
+    - "<gray>Click an arena to change its size.</gray>"
+  pick-game: "<dark_gray>Pick a game</dark_gray>"
+  pick-game-lore:
+    - "<gray>Id: <white><game></white></gray>"
+    - "<gray>Arenas: <white><arenas></white></gray>"
+  type-id: "<yellow>Click here, then type an id for the new <game> arena.</yellow>"
+  arenas-title: "<dark_gray>Arenas • <mode></dark_gray>"
+  arena-lore:
+    - "<gray>Game <white><game></white></gray>"
+    - "<gray>World <white><world></white></gray>"
+    - "<gray>Size <aqua><size></aqua>, <white><capacity></white> players, <white><availability></white></gray>"
+    - "<gray>Enabled <white><enabled></white></gray>"
+    - "<gray>Valid <white><valid></white></gray>"
+    - ""
+    - "<yellow>Click to <action></yellow>"
+  clone-hint: "<yellow>Click here and type the new arena id (add 'here' to move it to you).</yellow>"
+  delete-confirm: "<red>Shift-click <arena> to delete it permanently.</red>"
+  delete-confirm-command: "<red>Type <white>/minigame setup delete <arena> confirm</white> to delete it permanently.</red>"
+
+games:
+  common:
+    title: "<white><bold>ARCADE</bold></white>"
+    tagline: "<gray>Last one standing wins.</gray>"
+    overtime-title: "<gold><bold><sym:lightning> OVERTIME <sym:lightning></bold></gold>"
+    overtime-subtitle: "<gray>Things are speeding up!</gray>"
+    fell: "<white><player></white> <gray>fell out of the arena</gray>"
+    eliminated: "<white><player></white> <gray>was eliminated</gray>"
+
+  hot_potato:
+    # The one instruction shown at the end of the intro and under every countdown number.
+    instruction: "<white>Hit players to pass the potato</white>"
+    # Intro captions, in order.
+    intro-1: "<gold>One player holds the <bold>HOT POTATO</bold></gold>"
+    intro-2: "<white>Hit another player</white> <gray>to pass it to them</gray>"
+    intro-4: "<red><bold>BOOM</bold></red> <gray>- whoever holds it is out</gray>"
+    # Subtitle under ELIMINATED, per elimination cause (games.<game>.out.<cause>).
+    out:
+      exploded: "<gold><bold>BOOM!</bold></gold> <yellow>You held the potato</yellow>"
+      fell: "<gray>You fell off</gray>"
+    name: "Hot Potato"
+    title: "<gradient:#ffb347:#ff4e00><bold>HOT POTATO</bold></gradient>"
+    icon: "<#ff9f1c><sym:heat></#ff9f1c>"
+    tagline: "<gray>Pass the potato or explode.</gray>"
+    how-to-play:
+      - "<gray>Hit a player to pass the <gold>potato</gold></gray>"
+      - "<gray>Holding it at zero? <red>BOOM</red></gray>"
+      - "<gray>No passing straight back for a moment</gray>"
+    overtime-title: "<gold><bold><sym:lightning> OVERTIME <sym:lightning></bold></gold>"
+    overtime-subtitle: "<gray>Shorter fuses, more potatoes</gray>"
+    sudden-death-title: "<red><bold><sym:lightning> SUDDEN DEATH <sym:lightning></bold></red>"
+    sudden-death-subtitle: "<gray>One potato. Short fuse.</gray>"
+    you-have: "<gold><bold>YOU HAVE THE HOT POTATO!</bold></gold>"
+    you-have-sub: "<yellow>Hit someone to pass it!</yellow>"
+    potato-item: "<gold><bold>HOT POTATO</bold></gold> <gray>- hit a player!</gray>"
+    round: "<gold>Round <round></gold> <gray>• <potatoes> potato(es) • <time>s fuse</gray>"
+    passed: "<gold><from></gold> <gray>passed the potato to</gray> <gold><to></gold>"
+    no-return: "<red>No passing straight back!</red>"
+    actionbar-holder: "<gold><bold><sym:heat> HOT POTATO</bold></gold> <white><time>s</white> <yellow>• hit someone!</yellow>"
+    actionbar-safe: "<gray>Potatoes</gray> <gold><potatoes></gold> <dark_gray>•</dark_gray> <white><time>s</white>"
+    actionbar-wait: "<gray>Next round...</gray>"
+    sidebar-round: "<gray>Round</gray> <white><round></white>"
+    sidebar-potatoes: "<gray>Potatoes</gray> <gold><potatoes></gold>"
+    sidebar-fuse: "<gray>Fuse</gray> <white><time>s</white>"
+    exploded: "<white><player></white> <gold>exploded</gold>"
+
+  balley:
+    # The one instruction shown at the end of the intro and under every countdown number.
+    instruction: "<white>Hit the ball back • Pick who it chases</white>"
+    # Intro captions, in order.
+    intro-1: "<red>The ball chases one player, through walls</red>"
+    intro-2: "<white>Hit it when it reaches you</white> <gray>- it chases whoever you aim at</gray>"
+    intro-3: "<gray>Miss it and</gray> <red><bold>BOOM</bold></red>"
+    # Subtitle under ELIMINATED, per elimination cause (games.<game>.out.<cause>).
+    out:
+      blasted: "<red><bold>BLASTED</bold></red> <gray>by the ball</gray>"
+      fell: "<gray>You fell off</gray>"
+    name: "Balley"
+    title: "<gradient:#ff6a6a:#ff1f1f><bold>BALLEY</bold></gradient>"
+    icon: "<red><sym:burst></red>"
+    tagline: "<gray>Hit it back before it hits you.</gray>"
+    how-to-play:
+      - "<gray>The ball locks onto one player and chases them, even through walls</gray>"
+      - "<gray>Swing when it reaches you: it then chases the player <red>nearest your aim</red></gray>"
+      - "<gray>Spamming swings locks you out briefly</gray>"
+    overtime-title: "<red><bold><sym:lightning> OVERTIME <sym:lightning></bold></red>"
+    overtime-subtitle: "<gray>Faster balls, sharper turns</gray>"
+    intro-count: "<red><bold><n></bold></red>"
+    deflect-title: "<red><bold>DEFLECT!</bold></red>"
+    deflect-subtitle: "<gray>Swing when it reaches you; running only buys time</gray>"
+    incoming-title: "<red><bold><sym:warning> INCOMING</bold></red> <yellow>hit it back!</yellow>"
+    # Floats over the head of the player the ball is after, for everyone.
+    target-marker: "<red><bold>▼</bold></red>"
+    incoming-subtitle: "<yellow>Hit it back!</yellow>"
+    whiff: "<gray>Too early! Wait for it...</gray>"
+    deflected: "<green><bold>DEFLECTED!</bold></green> <gray>speed x<speed></gray>"
+    second-ball: "<red><bold>Another ball has appeared!</bold></red>"
+    actionbar-incoming: "<red><bold><sym:warning> INCOMING <dir></bold></red> <white><distance> blocks</white>"
+    actionbar-now: "<red><bold><sym:warning> HIT IT NOW! <dir></bold></red> <white><distance></white>"
+    # Compact warning for every target after the first: the ball stays visible. <dir> points to it.
+    actionbar-targeted: "<red><bold>BALL COMING <dir></bold></red> <gray>hit it back</gray>"
+    actionbar-safe: "<gray>Balls</gray> <red><balls></red> <dark_gray>•</dark_gray> <gray>your deflects</gray> <white><deflects></white>"
+    sidebar-balls: "<gray>Balls</gray> <red><balls></red>"
+    sidebar-speed: "<gray>Top speed</gray> <white>x<speed></white>"
+    blasted: "<white><player></white> <red>was blasted</red>"
+
+  pulse_tiles:
+    # The one instruction shown at the end of the intro and under every countdown number.
+    instruction: "<white>Find the called colour • Others vanish</white>"
+    # Intro captions, in order.
+    intro-1: "<gray>Every tile has a colour</gray>"
+    intro-2: "<white>A colour is called: stand on it!</white>"
+    intro-3: "<gray>Every other colour</gray> <red><bold>DROPS</bold></red>"
+    intro-4: "<aqua><bold>PUSH</bold></aqua> <gray>knocks a rival off their tile (30s cooldown)</gray>"
+    # Subtitle under ELIMINATED, per elimination cause (games.<game>.out.<cause>).
+    out:
+      wrong-tile: "<red>WRONG COLOUR</red>"
+      fell: "<gray>You fell</gray>"
+    name: "Pulse Tiles"
+    title: "<gradient:#36d1dc:#5b86e5><bold>PULSE TILES</bold></gradient>"
+    icon: "<aqua>▦</aqua>"
+    tagline: "<gray>Find the colour before the floor drops.</gray>"
+    how-to-play:
+      - "<gray>Stand on the colour that is called</gray>"
+      - "<gray>Every other tile drops away</gray>"
+      - "<gray>Rounds get faster and faster</gray>"
+    overtime-title: "<aqua><bold><sym:lightning> FINAL PULSE <sym:lightning></bold></aqua>"
+    overtime-subtitle: "<gray>Fewer colours, much faster</gray>"
+    find: "<white><bold>FIND</bold></white> <zone>"
+    reveal-sub: "<gray><time>s</gray>"
+    shuffle: "<zone>"
+    bossbar: "<white>FIND</white> <zone> <gray>• <time>s</gray>"
+    blackout-label: "<dark_gray><bold>✖ OFFLINE</bold></dark_gray>"
+    blackout-warning: "<red><bold>Some colours are going dark!</bold></red> <gray>Get off the black tiles.</gray>"
+    actionbar-safe: "<green>✔ Safe on</green> <zone>"
+    actionbar-move: "<red><bold>MOVE!</bold></red> <white>Find</white> <zone>"
+    actionbar-wait: "<gray>Round <round> • get ready</gray>"
+    push-item: "<aqua><bold>PUSH</bold></aqua> <gray>(hit a player or right click at them)</gray>"
+    push-item-lore:
+      - "<gray>Knocks a player off their tile. No damage.</gray>"
+      - "<gray>Cooldown: <white><seconds>s</white></gray>"
+    push-ready: "<aqua><bold>PUSH READY</bold></aqua>"
+    push-used: "<aqua>Pushed!</aqua> <gray>Ready again in <white><seconds>s</white></gray>"
+    push-cooldown: "<gray>PUSH: <white><seconds>s</white></gray>"
+    push-miss: "<gray>Nobody in reach to push</gray>"
+    pushed-by: "<aqua><bold>PUSHED</bold></aqua> <gray>by <white><player></white></gray>"
+    push-status-ready: " <dark_gray>|</dark_gray> <aqua>PUSH READY</aqua>"
+    push-status-cooling: " <dark_gray>|</dark_gray> <gray>PUSH: <white><seconds>s</white></gray>"
+    sidebar-round: "<gray>Round</gray> <white><round></white>"
+    sidebar-speed: "<gray>Time</gray> <white><time>s</white>"
+    sidebar-colors: "<gray>Colours</gray> <white><colors></white>"
+    wrong-tile: "<white><player></white> <gray>was on the wrong tile</gray>"
+
+  hexfall:
+    # The one instruction shown at the end of the intro and under every countdown number.
+    instruction: "<white>Keep moving • Floors collapse</white>"
+    # Intro captions, in order.
+    intro-1: "<gold>Tiles crack under your feet</gold>"
+    intro-2: "<white>Keep moving</white> <gray>- jump the gaps (double jump once)</gray>"
+    intro-3: "<gray>Stand still and the floor</gray> <red><bold>FALLS</bold></red>"
+    # Subtitle under ELIMINATED, per elimination cause (games.<game>.out.<cause>).
+    out:
+      fell: "<gold>The floor gave way</gold>"
+    name: "Hexfall"
+    title: "<gradient:#f7971e:#ffd200><bold>HEXFALL</bold></gradient>"
+    icon: "<gold>⬢</gold>"
+    tagline: "<gray>Keep moving. The floor won't wait.</gray>"
+    how-to-play:
+      - "<gray>Tiles crack and fall after you touch them</gray>"
+      - "<gray>Drop through the layers carefully</gray>"
+      - "<gray>One <white>double jump</white>, one <white>safe platform</white></gray>"
+    overtime-title: "<red><bold><sym:lightning> FLOOR MELTDOWN <sym:lightning></bold></red>"
+    overtime-subtitle: "<gray>Tiles vanish much faster</gray>"
+    item-jump: "<white><bold>Double Jump</bold></white> <gray>(press jump twice)</gray>"
+    item-jump-lore:
+      - "<gray>Double-tap jump in mid-air.</gray>"
+    item-restore: "<gold><bold>Safe Platform</bold></gold> <gray>(right click)</gray>"
+    item-restore-lore:
+      - "<gray>Restores fallen tiles below you.</gray>"
+    restore-nothing: "<gray>No fallen tiles below you to restore.</gray>"
+    layer-down: "<yellow>Layer <layer></yellow>"
+    actionbar: "<gray>Double jumps</gray> <white><jumps></white> <dark_gray>•</dark_gray> <gray>Platforms</gray> <white><restores></white>"
+    sidebar-layers: "<gray>Layers</gray> <white><layers></white>"
+    sidebar-top: "<gray>Top tiles left</gray> <white><tiles></white>"
+    sidebar-speed: "<gray>Crack delay</gray> <white><delay>t</white>"
+
+  beacon_blitz:
+    # The one instruction shown at the end of the intro and under every countdown number.
+    instruction: "<white>Hold the active beacon • Score points</white>"
+    # Intro captions, in order.
+    intro-1: "<gray>One beacon at a time comes alive</gray>"
+    intro-2: "<aqua>Stand in its ring to score</aqua>"
+    intro-3: "<gray>Sharing it splits the points between you</gray>"
+    name: "Beacon Blitz"
+    title: "<gradient:#3ce0ff:#0072ff><bold>BEACON BLITZ</bold></gradient>"
+    icon: "<aqua>✧</aqua>"
+    tagline: "<gray>Hold the beacon. Alone.</gray>"
+    how-to-play:
+      - "<gray>Stand in the active beacon to score</gray>"
+      - "<gray>Two or more players <red>contest</red> it</gray>"
+      - "<gray>Overtime: hold the <gold>golden beacon</gold> for 5s</gray>"
+    overtime-title: "<gold><bold><sym:lightning> OVERTIME <sym:lightning></bold></gold>"
+    overtime-subtitle: "<gray>Capture the golden beacon!</gray>"
+    target: "<aqua>First to <white><target></white> points wins!</aqua>"
+    label: "<aqua><bold>BEACON ACTIVE</bold></aqua>"
+    golden-label: "<gold><bold>GOLDEN BEACON</bold></gold>"
+    contested-label: "<red><bold>CONTESTED</bold></red> <gray>(<count>)</gray>"
+    # Several players in the zone share the beacon's point per second.
+    shared-label: "<aqua><bold>SHARED</bold></aqua> <gray>by <white><count></white> • <white><rate></white>/s each</gray>"
+    actionbar-shared: "<aqua><bold>SHARING</bold></aqua> <gray>with <white><count></white> • +<rate>/s • <white><points></white>/<target></gray>"
+    controlled-label: "<aqua><player></aqua> <gray>scoring</gray>"
+    capturing-label: "<gold><player></gold> <white><time>s</white>"
+    relocate-warning: "<aqua>The beacon relocates in <white><seconds>s</white>!</aqua>"
+    relocated: "<aqua><bold>BEACON MOVED</bold></aqua>"
+    golden-broadcast: "<gold><bold>The golden beacon is up!</bold></gold> <gray>Hold it alone for <seconds>s to win.</gray>"
+    respawned: "<gray>You fell and were put back.</gray>"
+    actionbar: "<gray>Points</gray> <white><points></white><dark_gray>/<target></dark_gray>"
+    actionbar-inside: "<aqua><bold>ON THE BEACON</bold></aqua> <gray>• <white><points></white>/<target></gray>"
+    actionbar-golden: "<gold>Hold the golden beacon alone!</gold> <gray>(<points> pts)</gray>"
+    sidebar-target: "<gray>Target</gray> <white><target></white>"
+    sidebar-entry: "<white><player></white> <aqua><points></aqua>"
+
+  core_collapse:
+    # The one instruction shown at the end of the intro and under every countdown number.
+    instruction: "<white>Jump the shockwave rings</white>"
+    # Intro captions, in order.
+    intro-1: "<light_purple>The core is charging...</light_purple>"
+    intro-2: "<white>Shockwaves roll out:</white> <white><bold>JUMP</bold></white> <gray>as they reach you</gray>"
+    intro-3: "<gray>Stand still and you are</gray> <red><bold>LAUNCHED</bold></red>"
+    # Subtitle under ELIMINATED, per elimination cause (games.<game>.out.<cause>).
+    out:
+      shockwave: "<light_purple><bold>HIT BY THE SHOCKWAVE</bold></light_purple>"
+      fell: "<gray>You fell off</gray>"
+    name: "Core Collapse"
+    title: "<gradient:#be46ff:#7f00ff><bold>CORE COLLAPSE</bold></gradient>"
+    icon: "<light_purple>◉</light_purple>"
+    tagline: "<gray>Jump the shockwaves.</gray>"
+    how-to-play:
+      - "<gray>The core releases <light_purple>shockwaves</light_purple></gray>"
+      - "<gray>Jump over every ring</gray>"
+      - "<gray>Watch for double and inward waves</gray>"
+    overtime-title: "<light_purple><bold><sym:lightning> CRITICAL MELTDOWN <sym:lightning></bold></light_purple>"
+    overtime-subtitle: "<gray>The core is breaking open</gray>"
+    instability: "<light_purple><bold><sym:warning> CORE INSTABILITY</bold></light_purple>"
+    fake: "<gray>...the core flickers, but nothing comes.</gray>"
+    actionbar: "<gray>Waves survived</gray> <white><waves></white>"
+    sidebar-waves: "<gray>Waves</gray> <white><waves></white>"
+    sidebar-interval: "<gray>Interval</gray> <white><time>s</white>"
+    shockwave: "<white><player></white> <light_purple>was caught by a shockwave</light_purple>"
+
+  meteor_panic:
+    # The one instruction shown at the end of the intro and under every countdown number.
+    instruction: "<white>Watch the sky • Leave marked zones</white>"
+    # Intro captions, in order.
+    intro-1: "<red>A red zone marks where a meteor will land</red>"
+    intro-2: "<gold>Look up: there it is</gold>"
+    intro-3: "<white>Get out of the zone</white> <gray>before it hits</gray>"
+    # Subtitle under ELIMINATED, per elimination cause (games.<game>.out.<cause>).
+    out:
+      crushed: "<red><bold>CRUSHED</bold></red> <gray>by a meteor</gray>"
+      burned: "<gold>Burned in a crater</gold>"
+      extinct: "<dark_red>Caught outside a safe zone</dark_red>"
+      fell: "<gray>You fell off</gray>"
+    name: "Meteor Panic"
+    title: "<gradient:#ff7b00:#ff0000><bold>METEOR PANIC</bold></gradient>"
+    icon: "<gold><sym:meteor></gold>"
+    tagline: "<gray>Watch the sky. Read the ground.</gray>"
+    how-to-play:
+      - "<gray><red>Red markers</red> show where meteors land</gray>"
+      - "<gray>Get out before the countdown ends</gray>"
+      - "<gray>Extinction: only <green>green zones</green> are safe</gray>"
+    overtime-title: "<red><bold><sym:warning> EXTINCTION EVENT <sym:warning></bold></red>"
+    overtime-subtitle: "<gray>Find the safe zones!</gray>"
+    marker: "<red><bold><sym:meteor> <n></bold></red>"
+    incoming: "<red><bold><sym:meteor> INCOMING</bold></red> <gray>(<count>)</gray>"
+    extinction-title: "<red><bold><sym:warning> EXTINCTION <sym:warning></bold></red>"
+    extinction-subtitle: "<green>Get into a green zone!</green>"
+    extinction-safe: "<green>✔ Safe zone</green> <gray><n>s</gray>"
+    extinction-run: "<red><bold>RUN TO A GREEN ZONE</bold></red> <white><n>s</white>"
+    actionbar: "<gray>Impacts survived</gray> <white><strikes></white>"
+    actionbar-danger: "<red><bold><sym:warning> GET OUT OF THE MARKER!</bold></red>"
+    sidebar-strikes: "<gray>Impacts</gray> <white><strikes></white>"
+    sidebar-incoming: "<gray>Incoming</gray> <red><count></red>"
+    crushed: "<white><player></white> <gold>was crushed by a meteor</gold>"
+    burned: "<white><player></white> <gold>walked into a crater</gold>"
+    extinct: "<white><player></white> <red>went extinct</red>"
+
+  simon_says:
+    # The one instruction shown at the end of the intro and under every countdown number.
+    instruction: "<white>Only obey <red>SIMON SAYS</red></white>"
+    # Intro: Simon's welcome and the two example commands.
+    intro-welcome: "<dark_red><bold>LET THE GAMES BEGIN.</bold></dark_red>"
+    intro-real: "<green>SIMON SAYS... JUMP</green> <gray>- so everyone jumps</gray>"
+    intro-fake: "<red>No SIMON SAYS?</red> <white>Don't do it.</white>"
+    # Subtitle under ELIMINATED, per elimination cause (games.<game>.out.<cause>).
+    out:
+      failed: "<dark_red><bold>SIMON SAID NO</bold></dark_red>"
+      fooled: "<dark_red><bold>SIMON DIDN'T SAY</bold></dark_red>"
+    name: "Simon Says"
+    title: "<dark_red><bold>SIMON SAYS</bold></dark_red>"
+    icon: "<dark_red><sym:skull></dark_red>"
+    tagline: "<gray>Only obey when Simon says so.</gray>"
+    how-to-play:
+      - "<gray>Do it only if it starts with <dark_red><bold>SIMON SAYS</bold></dark_red></gray>"
+      - "<gray>Ignore every other command</gray>"
+      - "<gray>Mistakes give strikes - too many and you're out</gray>"
+    overtime-title: "<dark_red><bold><sym:lightning> SIMON'S FINAL ROUND <sym:lightning></bold></dark_red>"
+    overtime-subtitle: "<gray>One mistake and you're out.</gray>"
+    slot-item: "<white><bold>SLOT <slot></bold></white>"
+    command-chat: "<dark_gray>»</dark_gray> <text>"
+    bossbar: "<dark_red>SIMON</dark_red> <gray>#<n> • <white><time>s</white></gray>"
+    bell: "<gold><bold><sym:bell> BELL</bold></gold>"
+    green-cue: "<green><bold>■ GREEN</bold></green>"
+    tone-playing: "<aqua><bold>♪ MOVE ♪</bold></aqua>"
+    tone-stopped: "<red><bold>■ STOP</bold></red>"
+    tone-wait: "<gray>Wait for the sound...</gray>"
+    correct: "<green>✔ Correct</green>"
+    correct-decoy: "<green>✔ Simon didn't say!</green>"
+    strike-title: "<red><bold><sym:warning> STRIKE <strikes>/<max></bold></red>"
+    strike-real: "<gray>Simon said it - you didn't do it.</gray>"
+    strike-decoy: "<gray>Simon didn't say!</gray>"
+    mercy: "<gray>Nobody got that one. Simon lets it slide... this time.</gray>"
+    remember-note: "<dark_red>Simon wants you to remember</dark_red> <white><bold><what></bold></white><dark_red>.</dark_red>"
+    phase-2: "<dark_red>Simon is getting impatient...</dark_red> <gray>(faster, more tricks)</gray>"
+    phase-3: "<dark_red>Simon is testing your memory...</dark_red>"
+    phase-4: "<dark_red><bold>Simon is losing patience.</bold></dark_red> <gray>(one mistake eliminates)</gray>"
+    you-win-title: "<gold><bold>YOU WIN.</bold></gold>"
+    you-win-subtitle: "<dark_red>...Simon says.</dark_red>"
+    actionbar: "<gray>Strikes</gray> <red><strikes></red><dark_gray>/<max></dark_gray>"
+    sidebar-phase: "<gray>Phase</gray> <dark_red><phase></dark_red>"
+    # Difficulty grades (1 EASY, 2 NORMAL, 3 HARD, 4 NIGHTMARE, 5 the final round).
+    difficulty:
+      "1": "<white><bold>EASY</bold></white>"
+      "2": "<yellow><bold>NORMAL</bold></yellow>"
+      "3": "<gold><bold>HARD</bold></gold>"
+      "4": "<dark_red><bold>NIGHTMARE</bold></dark_red>"
+      "5": "<red><bold>FINAL ROUND</bold></red>"
+    difficulty-about:
+      "1": "<gray>Slow, clear commands. Learn Simon's voice.</gray>"
+      "2": "<gray>Faster commands, more fakes, places and colours.</gray>"
+      "3": "<gray>Memory, sequences and convincing fakes.</gray>"
+      "4": "<gray>Compound commands, little time, one mistake ends you.</gray>"
+      "5": "<gray>Sudden death. Simon shows no mercy.</gray>"
+    difficulty-title: "<gray>SIMON DIFFICULTY:</gray> <difficulty>"
+    difficulty-chat: "<dark_red>SIMON DIFFICULTY:</dark_red> <difficulty> <dark_gray>-</dark_gray> <about>"
+    next-difficulty: "<yellow><bold>NEXT:</bold></yellow> <difficulty> <gray>- Simon is about to get harder</gray>"
+    sidebar-difficulty: "<gray>Difficulty</gray> <difficulty>"
+    bossbar-ready: "<dark_red>SIMON</dark_red> <dark_gray>•</dark_gray> <difficulty> <gray>#<n> • listen...</gray>"
+    # Shown while players answer: Simon's grade stays visible on the timer bar.
+    bossbar-run: "<dark_red>SIMON</dark_red> <dark_gray>•</dark_gray> <difficulty> <gray>#<n> • <white><time>s</white></gray>"
+    # The action bar between commands: grade and strikes, plus the next grade once announced.
+    actionbar-hud: "<dark_red>SIMON</dark_red> <dark_gray>•</dark_gray> <difficulty> <dark_gray>|</dark_gray> <gray>Strikes</gray> <red><strikes></red><dark_gray>/<max></dark_gray>"
+    actionbar-next: " <dark_gray>|</dark_gray> <yellow><bold>NEXT:</bold></yellow> <difficulty>"
+    sidebar-command: "<gray>Command</gray> <white>#<n></white>"
+    sidebar-strikes: "<gray>Strikes allowed</gray> <white><max></white>"
+    failed: "<white><player></white> <dark_red>failed Simon</dark_red>"
+    fooled: "<white><player></white> <dark_red>was fooled - Simon didn't say!</dark_red>"
+
+  void_gaze:
+    # The one instruction shown at the end of the intro and under every countdown number.
+    instruction: "<white>Hide from the Eye • Keep moving</white>"
+    # Intro captions, in order.
+    intro-1: "<dark_purple>The Eye is sleeping...</dark_purple>"
+    intro-2: "<red>When it opens, anyone it can see is taken</red>"
+    intro-3: "<white>Hide behind cover</white> <gray>- out of its sight</gray>"
+    intro-4: "<gray>But cover cracks if you camp:</gray> <white>keep moving</white>"
+    # Decaying cover (anti-camping).
+    cover-warning: "<light_purple><bold>YOUR COVER IS WEAKENING</bold></light_purple> <gray>- the Eye knows this spot. Move!</gray>"
+    cover-destabilizing: "<red><bold>COVER BREAKING</bold></red> <gray>- find new cover now!</gray>"
+    cover-gone: "<dark_red><bold>COVER GONE</bold></dark_red> <gray>- it no longer protects you</gray>"
+    cover-stable: "<gray>Cover steady again</gray>"
+    cover-countdown: "<red><bold>COVER BREAKING</bold></red> <white><time>s</white> <gray>- move!</gray>"
+    cover-move-title: "<red><bold>MOVE!</bold></red>"
+    cover-move-subtitle: "<gray>Your cover vanishes in a second</gray>"
+    # Subtitle under ELIMINATED, per elimination cause (games.<game>.out.<cause>).
+    out:
+      gazed: "<dark_purple><bold>THE EYE SAW YOU</bold></dark_purple>"
+      fell: "<gray>You fell</gray>"
+    name: "Void Gaze"
+    title: "<gradient:#9628dc:#2b0045><bold>VOID GAZE</bold></gradient>"
+    icon: "<dark_purple>◎</dark_purple>"
+    tagline: "<gray>Don't let it see you.</gray>"
+    how-to-play:
+      - "<gray>When the eye opens, hide behind cover</gray>"
+      - "<gray><red>Glowing red</red> means it can see you</gray>"
+      - "<gray>Final gaze: the eye never closes</gray>"
+    overtime-title: "<dark_purple><bold><sym:eye> FINAL GAZE</bold></dark_purple>"
+    overtime-subtitle: "<gray>It never closes now. Keep moving.</gray>"
+    second-eye: "<red><bold><sym:eye> A SECOND EYE OPENS</bold></red> <gray>on the far side. Destroyed cover stays gone.</gray>"
+    opening: "<dark_purple><bold>THE EYE IS OPENING</bold></dark_purple>"
+    visible: "<red><bold><sym:warning> IT CAN SEE YOU - HIDE!</bold></red>"
+    hidden: "<green>✔ Hidden</green>"
+    open-actionbar: "<red><bold>THE EYE IS OPEN</bold></red>"
+    closed-actionbar: "<gray>The eye is closed... for now</gray>"
+    sidebar-gazes: "<gray>Gazes survived</gray> <white><gazes></white>"
+    sidebar-state: "<gray>Eye</gray> <light_purple><state></light_purple>"
+    gazed: "<white><player></white> <dark_purple>was seen by the eye</dark_purple>"
+
+  rift_run:
+    # The one instruction shown at the end of the intro and under every countdown number.
+    instruction: "<white>Find the correct rift • Run in</white>"
+    # Intro captions, in order.
+    intro-1: "<light_purple>Rifts tear open around the arena</light_purple>"
+    intro-2: "<white>The prompt names the right rift: get in it</white>"
+    intro-3: "<gray>Wrong rifts</gray> <red><bold>PULL YOU IN</bold></red>"
+    # Subtitle under ELIMINATED, per elimination cause (games.<game>.out.<cause>).
+    out:
+      rifted: "<dark_purple><bold>PULLED INTO THE VOID</bold></dark_purple>"
+      fell: "<gray>You fell</gray>"
+    name: "Rift Run"
+    title: "<gradient:#8e2de2:#4a00e0><bold>RIFT RUN</bold></gradient>"
+    icon: "<light_purple>✦</light_purple>"
+    tagline: "<gray>Find the right rift. Fast.</gray>"
+    how-to-play:
+      - "<gray>Read the prompt: ENTER, AVOID, OR...</gray>"
+      - "<gray>Be in a safe rift when time runs out</gray>"
+      - "<gray>Grey <white>?</white> rifts are fakes</gray>"
+    overtime-title: "<light_purple><bold><sym:lightning> RIFT OVERLOAD <sym:lightning></bold></light_purple>"
+    overtime-subtitle: "<gray>Shorter timers, restless rifts</gray>"
+    prompt-sub: "<gray><time>s</gray>"
+    prompt-chat: "<dark_gray>»</dark_gray> <prompt>"
+    decoy-label: "<dark_gray><bold>? ? ?</bold></dark_gray>"
+    moving: "<light_purple>The rifts are on the move - watch where they settle!</light_purple>"
+    actionbar-safe: "<green>✔ Safe</green> <dark_gray>•</dark_gray> <prompt> <white><time>s</white>"
+    actionbar-unsafe: "<red><bold>✘ NOT SAFE</bold></red> <dark_gray>•</dark_gray> <prompt> <white><time>s</white>"
+    sidebar-round: "<gray>Round</gray> <white><round></white>"
+    sidebar-level: "<gray>Level</gray> <white><level></white>"
+    rifted: "<white><player></white> <light_purple>fell into the void</light_purple>"
+
+  time_bomb:
+    # The one instruction shown at the end of the intro and under every countdown number.
+    instruction: "<white>Grab clocks • Don't hit zero</white>"
+    # Intro captions, in order.
+    intro-1: "<yellow>Your own clock is ticking down</yellow>"
+    intro-2: "<gold>Time fragments appear around the arena</gold>"
+    intro-3: "<gold><bold>+3 SECONDS</bold></gold> <gray>for every fragment you grab</gray>"
+    # Subtitle under ELIMINATED, per elimination cause (games.<game>.out.<cause>).
+    out:
+      time-up: "<red><bold>00:00</bold></red> <gray>Your time ran out</gray>"
+      fell: "<gray>You fell</gray>"
+    name: "Time Bomb"
+    title: "<gradient:#ffd23c:#ff8c00><bold>TIME BOMB</bold></gradient>"
+    icon: "<yellow><sym:timer></yellow>"
+    tagline: "<gray>Your time is running out.</gray>"
+    how-to-play:
+      - "<gray>Your personal timer drains every second</gray>"
+      - "<gray>Grab <yellow>clock fragments</yellow> for extra time</gray>"
+      - "<gray>Hit players to steal time (with cooldowns)</gray>"
+    overtime-title: "<gold><bold><sym:timer> OVERTIME</bold></gold>"
+    overtime-subtitle: "<red>TIME IS COLLAPSING</red>"
+    big-clock: "<yellow><bold><sym:timer> TIME BOMB</bold></yellow>"
+    big-clock-collapse: "<red><bold><sym:timer> TIME IS COLLAPSING</bold></red>"
+    big-clock-winner: "<gold><bold><player></bold></gold><newline><white><time>s</white>"
+    fragment: "<yellow>+<seconds>s</yellow>"
+    stole: "<green>+<seconds>s</green> <gray>stolen from <player></gray>"
+    stolen: "<red>-<seconds>s</red> <gray><player> stole your time!</gray>"
+    steal-cooldown: "<gray>You can't steal again yet.</gray>"
+    hazard: "<red><bold>Time drain zones appeared!</bold></red> <gray>Avoid the red circles.</gray>"
+    timer-ok: "<yellow><bold><sym:timer> <time> SEC</bold></yellow>"
+    timer-low: "<gold><bold><sym:timer> <time> SEC</bold></gold>"
+    timer-critical: "<red><bold><sym:timer> <time> SEC</bold></red>"
+    winner-time: "<gold><bold><sym:timer> <time> SEC</bold></gold> <gray>- the last clock ticking</gray>"
+    sidebar-entry: "<white><player></white> <yellow><time>s</yellow>"
+    time-up: "<white><player></white> <yellow>ran out of time</yellow>"
+
+# Staff visual QA (/minigame qa). Staging and development only; previews never pay or record anything.
+qa:
+  debug-prefix: "<dark_aqua>[QA]</dark_aqua> "
+  started: "<aqua>QA <white><kind></white> preview: <white><game></white> (<n>/<total>, effects <white><effects></white>). Nothing is paid or recorded.</aqua>"
+  preview-done: "<aqua>QA preview finished - returning you.</aqua>"
+  would-eliminate: "<dark_aqua>[QA]</dark_aqua> <gray>would be eliminated:</gray> <reason> <dark_gray>(not applied in QA)</dark_gray>"
+  busy: "<red>You are in a live match. Leave it first; QA previews never mix with real events.</red>"
+  cannot-start: "<red>The <game> preview could not start (needs an enabled, valid arena and a free event slot).</red>"
+  unknown-game: "<red>Unknown game. Use a game id like hotpotato, simonsays or all.</red>"
+  no-run: "<red>No QA preview is running. Open <white>/minigame qa</white>.</red>"
+  run-complete: "<aqua>That was the last game of this QA run. [REPLAY] or [STOP].</aqua>"
+  stopped: "<aqua>QA run stopped.</aqua>"
+  effects-set: "<aqua>QA previews now render on <white><profile></white>.</aqua>"
+  cleanup-ok: "<green>✔ <game>: 0 temporary entities left (cleanup verified).</green>"
+  cleanup-leftover: "<red><sym:warning> <count> temporary entities left after the preview. Run <white>/minigame qa entities</white> and report it.</red>"
+  cleaned: "<aqua>Removed <white><count></white> orphaned arcade entities (untagged entities are never touched).</aqua>"
+  nav-prefix: "<dark_aqua>[QA]</dark_aqua> <gray><game> (<n>/<total>)</gray>"
+  button-next: "<green><bold>[NEXT]</bold></green>"
+  button-replay: "<yellow><bold>[REPLAY]</bold></yellow>"
+  button-report: "<gold><bold>[REPORT ISSUE]</bold></gold>"
+  button-stop: "<red><bold>[STOP]</bold></red>"
+  reported: "<aqua>Issue saved to <white><file></white>.</aqua>"
+  sound-pack: "<aqua>Played <white><id></white> as CUSTOM <white><soundkey></white> (<ticks> ticks, vol <volume>, pitch <pitch>) <gray>[<status>]</gray>. Heard nothing? Your client does not have the pack.</aqua>"
+  sound-fallback: "<aqua>Played <white><id></white> as FALLBACK <white><soundkey></white> (vol <volume>, pitch <pitch>) <gray>[<status>]</gray> - <reason>.</aqua>"
+  sound-nothing: "<gray>No sound played yet. Open /minigame qa sounds or use /minigame qa sound <id>.</gray>"
+  sound-raw: "<aqua>Played raw sound key <white><soundkey></white>.</aqua>"
+  sound-unknown: "<red>Unknown sound '<soundkey>'. Use an id like voice.cmd_jump or a key like arcade:simon_voice.cmd_jump.</red>"
+  button-play-fallback: "<yellow>[PLAY FALLBACK]</yellow>"
+  button-play-pack: "<yellow>[PLAY PACK SOUND]</yellow>"
+  entities-header: "<aqua>Arcade temporary entities: <white><count></white> (orphaned: <white><orphans></white>)</aqua>"
+  entity-line: "<gray>- <white><type></white> session <white><session></white> <game> • <age>s • <pos> • viewers <viewers></gray>"
+  entity-orphan: "<red>- <type> session <session> ORPHAN • <age>s • <pos> • viewers <viewers></red>"
+  entities-more: "<gray>... and <count> more</gray>"

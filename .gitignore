@@ -1,0 +1,28 @@
+.gradle/
+build/
+out/
+.idea/
+*.iml
+.vscode/
+.DS_Store
+Thumbs.db
+*.log
+run/
+node_modules/
+__pycache__/
+
+# local test servers, recordings and secrets never belong in the repository
+*.tmp
+*.bak
+*.swp
+.env
+*.pem
+*.key
+recordings/
+*.mp4
+*.wav.tmp
+
+# Local tooling
+.claude/
+CLAUDE.md
+AGENTS.md

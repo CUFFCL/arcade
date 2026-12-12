@@ -1,0 +1,72 @@
+# ---------------------------------------------------------------------------
+#  Arcade - rewards
+#  Keep events fun but never more profitable than normal play.
+#  Every slot (participation, placement, winner bonus, streak) is paid exactly
+#  once per match; failed deliveries are retried when the player joins again.
+# ---------------------------------------------------------------------------
+
+currency-name: ArmorCoins
+
+# Players who leave a match early always receive nothing (no participation either)
+# and lose their event streak.
+
+# Matches that started with fewer players pay no rewards at all (anti-farming).
+min-participants: 3
+# Matches below this size pay currency and XP multiplied by small-lobby-multiplier.
+small-lobby-threshold: 6
+small-lobby-multiplier: 0.5
+
+participation:
+  currency: 100
+  battlepass-xp: 25
+
+placements:
+  1:
+    currency: 1500
+  2:
+    currency: 900
+  3:
+    currency: 500
+
+winner-bonus:
+  battlepass-xp: 150
+  tokens: 1
+  # Extra chance (0-1) for the winner to receive a cosmetic reward.
+  cosmetic-chance: 0.05
+
+# Each bundle also supports: token-chance (0-1, one extra token) and cosmetic-chance (0-1).
+
+providers:
+  # VAULT (any Vault economy), COMMAND (runs currency-command) or NONE.
+  currency: VAULT
+  currency-command: "eco give {player} {amount}"
+  # COMMAND or NONE. Other plugins can register a provider through the API instead.
+  battlepass: NONE
+  battlepass-command: "battlepass give xp {player} {amount}"
+  # INTERNAL (stored by the arcade), COMMAND or NONE.
+  tokens: INTERNAL
+  tokens-command: "tokens give {player} {amount}"
+  # COMMAND or NONE. Runs once per won cosmetic roll.
+  cosmetic: NONE
+  cosmetic-command: "crates key give {player} event 1"
+  # Attempts before a failed delivery is given up (and logged).
+  max-delivery-attempts: 3
+
+streak:
+  enabled: true
+  # The streak resets if no event is completed within this many hours.
+  expire-hours: 24
+  # Battle pass XP bonus for the Nth consecutive completed event.
+  bonus-percent:
+    1: 5
+    2: 10
+    3: 15
+  # At this streak a mystery reward is granted.
+  mystery-at: 4
+  mystery-reward:
+    tokens: 2
+    cosmetic-chance: 0.25
+  # Console commands run for the mystery reward ({player}, {uuid}).
+  mystery-commands: []
+  # RESET the streak after the mystery reward, or HOLD it at the top tier.
+  after-mystery: RESET

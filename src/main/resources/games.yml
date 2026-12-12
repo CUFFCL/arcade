@@ -1,0 +1,300 @@
+# ---------------------------------------------------------------------------
+#  Arcade - games
+#  enabled: include the game in automatic scheduling and /join
+#  weight: relative chance for the automatic scheduler (0 = never scheduled)
+#  arena-selection (optional): this game's own size ranges and rules, for example
+#    arena-selection:
+#      size-ranges:
+#        SMALL: {min-players: 2, max-players: 8}
+#        LARGE: {min-players: 20, max-players: 50}
+#      missing-size-policy: STRICT
+#  min-players / max-players: queue limits
+#  overtime-after-seconds: when overtime starts (some games also have their own
+#    sudden death, e.g. Hot Potato at two players)
+#  hard-cap-seconds: absolute limit; the match ends with a tie-break ranking
+#  tuning: game specific values; every key is optional and documented in
+#    docs/GAMES.md. Ticks are 1/20 of a second.
+# ---------------------------------------------------------------------------
+
+defaults:
+  # Applied to games that don't set these themselves.
+  enabled: true
+  hard-cap-seconds: 300
+
+games:
+  hot_potato:
+    enabled: true
+    weight: 20
+    min-players: 3
+    max-players: 40
+    overtime-after-seconds: 170
+    tuning:
+      round-seconds-base: 10
+      round-seconds-per-player: 0.1
+      round-seconds-min: 8
+      round-seconds-max: 16
+      players-per-potato: 5
+      max-holder-fraction: 0.34
+      potato-ramp-rounds: 1
+      anti-return-ticks: 25
+      intermission-ticks: 50
+      sudden-death-round-seconds: 7
+      sudden-death-anti-return-ticks: 10
+      overtime-round-seconds: 6
+      overtime-players-per-potato: 3
+      launch-radius: 7.0
+      explosion-knockback: 0.6
+
+  balley:
+    enabled: true
+    weight: 20
+    min-players: 3
+    max-players: 40
+    overtime-after-seconds: 150
+    tuning:
+      base-speed: 0.42
+      speed-increase: 0.065
+      max-speed: 1.15
+      overtime-speed-multiplier: 1.2
+      window-ticks: 7
+      window-min-distance: 3.2
+      impact-distance: 0.9
+      max-grace-ticks: 4
+      whiff-lockout-ticks: 5
+      # How sharply the ball turns towards its target (radians per tick), and how much sharper it gets for
+      # every second it has been chasing the same player, so running in circles never escapes it.
+      turn-rate: 0.2
+      turn-rate-ramp: 0.12
+      # A newly chased player cannot be hit for this many ticks: time to see it coming and react.
+      reaction-ticks: 10
+      second-ball-seconds: 75
+      second-ball-min-players: 6
+      # A big lobby keeps one more ball for each this many players (0 = off).
+      players-per-extra-ball: 12
+      respawn-delay-ticks: 30
+      intro-ticks: 60
+
+  core_collapse:
+    enabled: true
+    weight: 15
+    min-players: 2
+    max-players: 50
+    overtime-after-seconds: 150
+    tuning:
+      wave-speed: 0.32
+      wave-height: 0.75
+      wave-thickness: 0.8
+      core-radius: 2.5
+      charge-ticks: 30
+      overtime-charge-ticks: 20
+      interval-start-seconds: 4.5
+      interval-min-seconds: 3.0
+      overtime-interval-seconds: 2.4
+      overtime-speed-multiplier: 1.25
+      stage-two-seconds: 40
+      stage-three-seconds: 90
+      segments: 24
+
+  meteor_panic:
+    enabled: true
+    weight: 15
+    min-players: 2
+    max-players: 50
+    overtime-after-seconds: 160
+    tuning:
+      radius-start: 2.5
+      radius-late: 3.5
+      warning-start-ticks: 60
+      warning-min-ticks: 34
+      interval-start-seconds: 4.0
+      interval-min-seconds: 2.2
+      fall-ticks: 18
+      linger-ticks: 30
+      early-seconds: 45
+      middle-seconds: 110
+      targeted-fraction: 0.5
+      max-coverage: 0.45
+      extinction-interval-seconds: 7
+      extinction-warning-ticks: 70
+      extinction-safe-zones: 4
+      extinction-safe-radius: 3.0
+
+  pulse_tiles:
+    enabled: true
+    weight: 10
+    min-players: 2
+    max-players: 60
+    overtime-after-seconds: 150
+    tuning:
+      reveal-seconds: [5, 4, 3, 2, 1.5]
+      rounds-per-step: 2
+      final-reveal-seconds: 1.25
+      drop-ticks: 40
+      pause-ticks: 16
+      shuffle: true
+      shuffle-ticks: 14
+      final-colors: 2
+      blackout-warning-ticks: 60
+      # Every player gets a PUSH item: hit (or right click towards) another player to knock them
+      # away without damage, then it cools down. Strength is horizontal speed (0.95 moves a player
+      # about four blocks), range is how far the right-click push reaches.
+      push: true
+      push-cooldown-seconds: 30
+      push-strength: 0.95
+      push-lift: 0.38
+      push-range: 3.5
+
+  hexfall:
+    enabled: true
+    weight: 5
+    min-players: 2
+    max-players: 60
+    overtime-after-seconds: 160
+    tuning:
+      crack-delay-start-ticks: 12
+      crack-delay-min-ticks: 5
+      crack-delay-ramp-seconds: 120
+      meltdown-crack-delay-ticks: 3
+      meltdown-random-cracks-per-second: 6
+      cracked-material: RED_TERRACOTTA
+      double-jump: true
+      double-jump-uses: 1
+      restore-platform: true
+      restore-uses: 1
+      start-grace-ticks: 40
+
+  time_bomb:
+    enabled: true
+    weight: 5
+    min-players: 2
+    max-players: 50
+    overtime-after-seconds: 160
+    tuning:
+      # Fragments on the field adapt to the match: about 2-3 for two players, 6 for ten, 8 for
+      # twenty and 11 for fifty, more while clocks run low, fewer in overtime, never more than
+      # fragment-max-active or 60% of the fragment spots.
+      fragment-max-active: 16
+      start-seconds: 15
+      max-seconds: 30
+      fragment-seconds: 3.0
+      steal-seconds: 1.0
+      attacker-cooldown-ticks: 60
+      pair-cooldown-ticks: 160
+      drain-late-multiplier: 1.35
+      drain-ramp-seconds: 150
+      overtime-drain-start: 2.0
+      overtime-drain-step: 0.5
+      overtime-drain-max: 3.5
+      fragment-lifetime-start-ticks: 200
+      fragment-lifetime-end-ticks: 100
+      fragment-interval-start-ticks: 30
+      fragment-interval-end-ticks: 70
+      pickup-radius: 1.6
+      hazards-after-seconds: 90
+      hazard-interval-seconds: 15
+      hazard-duration-ticks: 160
+      hazard-radius: 3.0
+      hazard-multiplier: 2.5
+
+  simon_says:
+    enabled: true
+    weight: 15
+    min-players: 2
+    max-players: 60
+    overtime-after-seconds: 190
+    tuning:
+      phase-two-seconds: 35
+      phase-three-seconds: 80
+      phase-four-seconds: 130
+      # Strikes before elimination in early phases, and from late-phase onward.
+      strikes-early: 2
+      strikes-late: 1
+      late-phase: 4
+      # Typing: "SIMON SAYS" appears letter by letter, holds for a short beat, then the command types fast.
+      prefix-chars-per-tick: 1
+      type-beat-ticks: 5
+      type-chars-per-tick: 3
+      pause-ticks: 24
+      # Ticks to read FREEZE / STAND STILL and let go of the keys (plus the player's ping) before
+      # stillness is measured. Momentum left after that may slide out; deliberate movement fails.
+      still-grace-ticks: 12
+      # Time allowance to walk to any colour zone in the arena.
+      travel-ticks: 60
+      center-radius: 2.5
+      edge-fraction: 0.7
+      marker-radius: 2.5
+      simon-height: 7.0
+      voice: true
+      # If every remaining player fails one command (outside the final round), nobody gets a strike.
+      mercy-when-everyone-fails: true
+
+  beacon_blitz:
+    enabled: true
+    weight: 10
+    min-players: 2
+    max-players: 40
+    overtime-after-seconds: 180
+    tuning:
+      capture-radius: 3.5
+      capture-height: 3.0
+      relocate-min-seconds: 10
+      relocate-max-seconds: 20
+      relocate-warning-ticks: 60
+      target-score-base: 20
+      target-score-per-player: 0.25
+      target-score-max: 30
+      # When true, the beacon's one point per second is split between everyone in it
+      # (2 players: 0.5/s each, 4 players: 0.25/s each). When false, a shared beacon pays nobody.
+      contested-scores: true
+      overtime-capture-seconds: 5
+      knockback: 0.55
+      knockback-cooldown-ticks: 10
+
+  void_gaze:
+    enabled: true
+    weight: 10
+    min-players: 2
+    max-players: 50
+    overtime-after-seconds: 160
+    tuning:
+      idle-start-ticks: 70
+      idle-end-ticks: 30
+      warning-start-ticks: 60
+      warning-end-ticks: 30
+      open-ticks: 40
+      close-ticks: 14
+      ramp-seconds: 140
+      cone-degrees: 70
+      check-interval: 4
+      check-grace-ticks: 4
+      double-gaze-seconds: 90
+      final-sweep-degrees-per-tick: 1.1
+      eye-scale: 6.0
+      # Anti-camping (decaying cover): staying within camp-radius blocks of one spot for camp-ticks
+      # makes the cover in front of you warn, then destabilise, then vanish for cover-gone-ticks.
+      camp-radius: 5.0
+      camp-ticks: 100
+      camp-warning-ticks: 30
+      camp-destabilize-ticks: 30
+      cover-gone-ticks: 120
+      # The Eye evolves: the first 3 gazes are a fixed stare from where the arena put it; then it
+      # glides round the arena between gazes (60 degrees, from the 6th gaze 90) and sweeps to one
+      # side while open, at these speeds in blocks per tick at the arena's edge.
+      sweep-edge-speed-mid: 0.10
+      sweep-edge-speed-late: 0.16
+      # Overtime: a second Eye opens on the far side (narrower with 3 or fewer players left), and
+      # cover destroyed by camping no longer comes back, at most this many blocks.
+      overtime-second-eye: true
+      overtime-permanent-cover-blocks: 40
+
+  rift_run:
+    enabled: true
+    weight: 10
+    min-players: 2
+    max-players: 50
+    overtime-after-seconds: 160
+    tuning:
+      rift-radius: 2.0
+      pause-ticks: 30
+      time-multiplier: 1.0
+      move-settle-ticks: 20
